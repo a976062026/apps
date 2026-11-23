@@ -1,11 +1,11 @@
-# 源巡检 2026-11-16 10:44 UTC
+# 源巡检 2026-11-23 11:58 UTC
 
 ## 本轮变化
 
-- **源1**：白名单树内新增 5 目录 → ['/其他资源/01/iOS资源/IPA应用/GestaltX', '/其他资源/01/iOS资源/IPA应用/WQ Files', '/其他资源/01/iOS资源/IPA应用/WQManager', '/其他资源/01/iOS资源/IPA应用/iPadn', '/其他资源/05/签名工具/闪签']
-- **源1**：白名单缺口 6 个（含包目录，已自动补锚点）→ ['/ipa资源/Filza文件管理器（iOS26.0-27.2.2）', '/ipa资源/WQFiles文件管理器', '/ipa资源/开启监督模式（iOS27.0-27.2）', '/ipa资源/强开AI', '/ipa资源/清理缓存', '/ipa资源/聊天记录迁移']
-- **源2**：白名单树内新增 11 目录 → ['/苹果/巨魔玩家/DiPlay【让安卓车机实现CarPlay】/WQManager【应用数据备份+恢复、清理缓存】', '/苹果/巨魔玩家/DiPlay【让安卓车机实现CarPlay】/WQManager【应用数据备份+恢复、清理缓存】/更多资源', '/苹果/巨魔玩家/Erosion【沙盒逃逸的 iOS 定制工具箱】/汉化中文版', '/苹果/巨魔玩家/WQFiles【文件管理器+清理缓存垃圾】', '/苹果/巨魔玩家/WQFiles【文件管理器+清理缓存垃圾】/更多资源', '/苹果/巨魔玩家/WQToolkit【文件管理+多功能工具箱】', '/苹果/巨魔玩家/WQToolkit【文件管理+多功能工具箱】/更多资源', '/苹果/巨魔玩家/iPadn【应用降级】'] …
-- **源5**：白名单树内新增 5 目录 → ['/自签/Erosion', '/自签/GestaltX', '/自签/WQFiles', '/自签/WQFiles清理工具', '/自签/降级app/iPadn']
+- **源1**：白名单树内新增 3 目录 → ['/其他资源/01/iOS资源/IPA应用/Andarium', '/其他资源/01/iOS资源/IPA应用/ForceDuo', '/其他资源/01/iOS资源/IPA应用/twoyi两仪']
+- **源1**：白名单缺口 3 个（含包目录，已自动补锚点）→ ['/ipa资源/动态壁纸', '/ipa资源/安卓模拟器', '/ipa资源/强制适配Duo']
+- **源2**：白名单树内新增 7 目录 → ['/苹果/巨魔玩家/CarWithin【在iPhone用上CarPlay】', '/苹果/巨魔玩家/CarWithin【在iPhone用上CarPlay】/更多资源', '/苹果/巨魔玩家/LiveContainer+SideStore【二合一版本】', '/苹果/巨魔玩家/idevic_pair 配对文件生成工具', '/苹果/巨魔玩家/idevic_pair 配对文件生成工具/idevic_pair【Windows电脑版】', '/苹果/巨魔玩家/idevic_pair 配对文件生成工具/idevic_pair【macOS电脑版】', '/苹果/巨魔玩家/idevic_pair 配对文件生成工具/更多资源']
+- **源5**：白名单树内新增 15 目录 → ['/IPCC/运营商IPCC_74.0（最新）', '/IPCC/运营商IPCC_74.0（最新）/iPhone 12 系列 74.0', '/IPCC/运营商IPCC_74.0（最新）/iPhone 13 系列 74.0', '/IPCC/运营商IPCC_74.0（最新）/iPhone 14 系列 74.0', '/IPCC/运营商IPCC_74.0（最新）/iPhone 15 系列 74.0', '/IPCC/运营商IPCC_74.0（最新）/iPhone 16 系列 74.0', '/IPCC/运营商IPCC_74.0（最新）/iPhone 16e 74.0', '/IPCC/运营商IPCC_74.0（最新）/iPhone 17 系列 74.0'] …
 
 apps.json 已自动补齐锚点（只增不改），Pages 发布后生效。
 
