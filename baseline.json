@@ -93,6 +93,7 @@
    "/其他资源/01/iOS资源/IPA应用/DLiPA",
    "/其他资源/01/iOS资源/IPA应用/DarkSpeed",
    "/其他资源/01/iOS资源/IPA应用/Debs",
+   "/其他资源/01/iOS资源/IPA应用/Facet",
    "/其他资源/01/iOS资源/IPA应用/FilzaJailedDS",
    "/其他资源/01/iOS资源/IPA应用/FilzaJailedDS/专用 Tips 文件",
    "/其他资源/01/iOS资源/IPA应用/FilzaJailedDS/空音频文件",
@@ -112,15 +113,18 @@
    "/其他资源/01/iOS资源/IPA应用/OldOS",
    "/其他资源/01/iOS资源/IPA应用/PancakeStore",
    "/其他资源/01/iOS资源/IPA应用/Reloc",
+   "/其他资源/01/iOS资源/IPA应用/Reloc  Trajectory",
    "/其他资源/01/iOS资源/IPA应用/Roam Control",
    "/其他资源/01/iOS资源/IPA应用/WCDuoGlass",
    "/其他资源/01/iOS资源/IPA应用/WQ Files",
    "/其他资源/01/iOS资源/IPA应用/WQManager",
    "/其他资源/01/iOS资源/IPA应用/iPadn",
+   "/其他资源/01/iOS资源/IPA应用/iReloc",
    "/其他资源/01/iOS资源/IPA应用/twoyi两仪",
    "/其他资源/01/iOS资源/IPA应用/全局高刷",
    "/其他资源/01/iOS资源/IPA应用/歌一刀",
    "/其他资源/01/iOS资源/IPA应用/歌一刀/音源",
+   "/其他资源/01/iOS资源/IPA应用/玻璃助手",
    "/其他资源/01/iOS资源/IPA应用/虚拟定位（证书版）",
    "/其他资源/01/iOS资源/IPA应用/虚拟定位（证书版）/Jitterbug",
    "/其他资源/01/iOS资源/IPA应用/读一刀",
@@ -212,6 +216,21 @@
    "/其他资源/01/iOS资源/巨魔专用/通话录音",
    "/其他资源/01/巨魔注入/PostBox/常用越狱源",
    "/其他资源/01/越狱工具/多巴胺Dopamine/Roothide版",
+   "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥",
+   "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/APTV",
+   "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/DS Cloud",
+   "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/HDR媒体播放器",
+   "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/Infuse",
+   "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/SenPlayer",
+   "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/TBOX",
+   "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/VidHub",
+   "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/XPTV",
+   "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/YYBX全家桶",
+   "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/iBox",
+   "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/yybs全家桶",
+   "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/磁力宅播放器",
+   "/其他资源/05/日常 の 解锁 の 去广/✂️去广专区",
+   "/其他资源/05/日常 の 解锁 の 去广/🔓️破解专区",
    "/巨魔专区/120hz",
    "/巨魔专区/17.0动态壁纸",
    "/巨魔专区/17.0安装巨魔（无需电脑）",
@@ -561,28 +580,28 @@
    "/巨魔专区/静音模块",
    "/微信专区/微信砸壳/以下均为全权限官方砸壳纯净包"
   ],
-  "ipa_dirs": 384,
-  "scanned": 700,
+  "ipa_dirs": 420,
+  "scanned": 723,
   "partial": true,
-  "scanned_at": "2026-12-07 12:47"
+  "scanned_at": "2026-12-14 18:26"
  },
  "源2": {
   "dirs": [],
   "ipa_dirs": 0,
   "scanned": 22,
   "partial": false,
-  "scanned_at": "2026-12-07 12:47"
+  "scanned_at": "2026-12-14 18:26"
  },
  "源3": {
   "dirs": [],
   "ipa_dirs": 15,
   "scanned": 17,
   "partial": false,
-  "scanned_at": "2026-12-07 12:48"
+  "scanned_at": "2026-12-14 18:27"
  },
  "源4": {
   "root_entries": 12,
-  "scanned_at": "2026-12-07 12:48"
+  "scanned_at": "2026-12-14 18:27"
  },
  "源5": {
   "dirs": [
@@ -662,9 +681,11 @@
    "/Trollstore/🔕静音模块",
    "/自签/ALink Apps安卓模拟器",
    "/自签/Andarium安卓模拟器",
+   "/自签/BattLab电池分析",
    "/自签/CarWithin",
    "/自签/DouDuo（抖音第三方）",
    "/自签/Erosion",
+   "/自签/Facet",
    "/自签/FilzaEscapedDS",
    "/自签/Fliza文件管理器",
    "/自签/GBA模拟器",
@@ -677,12 +698,15 @@
    "/自签/WQFiles清理工具",
    "/自签/debs",
    "/自签/filza",
+   "/自签/hotd0g激活助手",
+   "/自签/iReloc虚拟定位",
    "/自签/全局高刷",
    "/自签/动态壁纸设置",
    "/自签/动态壁纸设置/3105（手机端）",
    "/自签/动态壁纸设置/金块（配合电脑设置iOS17.0+））",
    "/自签/听歌",
    "/自签/屏蔽更新",
+   "/自签/强制适配iPhone duo",
    "/自签/强开液态",
    "/自签/提取图标",
    "/自签/杀戮尖塔",
@@ -708,10 +732,10 @@
    "/自签/隐藏dock栏和手势/mdc0",
    "/自签/隐藏dock栏和手势/一键注销"
   ],
-  "ipa_dirs": 75,
-  "scanned": 141,
+  "ipa_dirs": 78,
+  "scanned": 146,
   "partial": false,
-  "scanned_at": "2026-12-07 12:49"
+  "scanned_at": "2026-12-14 18:27"
  },
  "源6": {
   "dirs": [
@@ -804,14 +828,26 @@
   "ipa_dirs": 15,
   "scanned": 88,
   "partial": false,
-  "scanned_at": "2026-12-07 12:50"
+  "scanned_at": "2026-12-14 18:28"
  },
  "源7": {
-  "dirs": [],
-  "ipa_dirs": 0,
-  "scanned": 4,
+  "dirs": [
+   "/Crack/醒图",
+   "/TrollStore/AppsManager",
+   "/TrollStore/AppsManager/备份专用",
+   "/WeChat/纯净版带推送",
+   "/WeChat/纯净版带推送/8067",
+   "/WeChat/纯净版带推送/8068",
+   "/WeChat/纯净版带推送/8069",
+   "/WeChat/纯净版带推送/8070",
+   "/WeChat/纯净版带推送/8071",
+   "/WeChat/纯净版带推送/8072",
+   "/WeChat/阿凡达"
+  ],
+  "ipa_dirs": 12,
+  "scanned": 15,
   "partial": false,
-  "scanned_at": "2026-12-07 12:50"
+  "scanned_at": "2026-12-14 18:28"
  },
  "微信源": {
   "dirs": [
@@ -887,6 +923,6 @@
   "ipa_dirs": 64,
   "scanned": 70,
   "partial": false,
-  "scanned_at": "2026-12-07 12:51"
+  "scanned_at": "2026-12-14 18:29"
  }
 }
