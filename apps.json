@@ -74,11 +74,6 @@
           "ipaCount": 68
         },
         {
-          "path": "/ipa资源/Telegram/第三方",
-          "title": "/ipa资源/Telegram/第三方",
-          "ipaCount": 63
-        },
-        {
           "path": "/ipa资源/小红书",
           "title": "ipa资源/小红书",
           "ipaCount": 57
@@ -112,11 +107,6 @@
           "path": "/ipa资源/Instagram",
           "title": "ipa资源/Instagram",
           "ipaCount": 38
-        },
-        {
-          "path": "/微信专区/微信砸壳/以下均为全权限官方砸壳纯净包",
-          "title": "/微信专区/微信砸壳/以下均为全权限官方砸壳纯净包",
-          "ipaCount": 37
         },
         {
           "path": "/巨魔专区",
@@ -236,11 +226,6 @@
         {
           "path": "/巨魔专区/巨魔2安装工具",
           "title": "巨魔专区/巨魔2安装工具",
-          "ipaCount": 8
-        },
-        {
-          "path": "/ipa资源/QQ/QQ砸壳",
-          "title": "/ipa资源/QQ/QQ砸壳",
           "ipaCount": 8
         },
         {
@@ -1774,11 +1759,6 @@
           "ipaCount": 1
         },
         {
-          "path": "/微信专区/微信插件/HBB无后台推送",
-          "title": "/微信专区/微信插件/HBB无后台推送",
-          "ipaCount": 1
-        },
-        {
           "path": "/ipa资源/3105"
         },
         {
@@ -1896,21 +1876,6 @@
           "ipaCount": 0
         },
         {
-          "path": "/ipa资源/Apple Watch表盘",
-          "title": "/ipa资源/Apple Watch表盘",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/OTA延迟升级",
-          "title": "/ipa资源/OTA延迟升级",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/去启动广告",
-          "title": "/ipa资源/去启动广告",
-          "ipaCount": 0
-        },
-        {
           "path": "/其他资源",
           "title": "/其他资源",
           "ipaCount": 0
@@ -1926,63 +1891,13 @@
           "ipaCount": 0
         },
         {
-          "path": "/在线砸壳",
-          "title": "/在线砸壳",
-          "ipaCount": 0
-        },
-        {
           "path": "/屏蔽系统",
           "title": "/屏蔽系统",
           "ipaCount": 0
         },
         {
-          "path": "/屏蔽系统/DNS阻断更新",
-          "title": "/屏蔽系统/DNS阻断更新",
-          "ipaCount": 0
-        },
-        {
-          "path": "/屏蔽系统/最新屏蔽更新描述文件",
-          "title": "/屏蔽系统/最新屏蔽更新描述文件",
-          "ipaCount": 0
-        },
-        {
           "path": "/巨魔专区/17.0安装巨魔（需要电脑）",
           "title": "/巨魔专区/17.0安装巨魔（需要电脑）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/巨魔专区/17.0安装巨魔（需要电脑）/Linux",
-          "title": "/巨魔专区/17.0安装巨魔（需要电脑）/Linux",
-          "ipaCount": 0
-        },
-        {
-          "path": "/巨魔专区/17.0安装巨魔（需要电脑）/Mac",
-          "title": "/巨魔专区/17.0安装巨魔（需要电脑）/Mac",
-          "ipaCount": 0
-        },
-        {
-          "path": "/巨魔专区/17.0安装巨魔（需要电脑）/Windows",
-          "title": "/巨魔专区/17.0安装巨魔（需要电脑）/Windows",
-          "ipaCount": 0
-        },
-        {
-          "path": "/巨魔专区/Nugget金块",
-          "title": "/巨魔专区/Nugget金块",
-          "ipaCount": 0
-        },
-        {
-          "path": "/巨魔专区/TrollStore魔改",
-          "title": "/巨魔专区/TrollStore魔改",
-          "ipaCount": 0
-        },
-        {
-          "path": "/巨魔专区/交互壁纸（iOS14-17）",
-          "title": "/巨魔专区/交互壁纸（iOS14-17）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/巨魔专区/偷渡17.0安装轻松签+",
-          "title": "/巨魔专区/偷渡17.0安装轻松签+",
           "ipaCount": 0
         },
         {
@@ -2016,23 +1931,8 @@
           "ipaCount": 0
         },
         {
-          "path": "/巨魔专区/巨魔历史版本",
-          "title": "/巨魔专区/巨魔历史版本",
-          "ipaCount": 0
-        },
-        {
           "path": "/巨魔专区/巨魔更换图标教程",
           "title": "/巨魔专区/巨魔更换图标教程",
-          "ipaCount": 0
-        },
-        {
-          "path": "/巨魔专区/巨魔更换图标教程/Trollstore_2.0.11",
-          "title": "/巨魔专区/巨魔更换图标教程/Trollstore_2.0.11",
-          "ipaCount": 0
-        },
-        {
-          "path": "/巨魔专区/巨魔汉化",
-          "title": "/巨魔专区/巨魔汉化",
           "ipaCount": 0
         },
         {
@@ -2041,23 +1941,8 @@
           "ipaCount": 0
         },
         {
-          "path": "/巨魔专区/微信输入法皮肤/皮肤",
-          "title": "/巨魔专区/微信输入法皮肤/皮肤",
-          "ipaCount": 0
-        },
-        {
           "path": "/巨魔专区/手表配对",
           "title": "/巨魔专区/手表配对",
-          "ipaCount": 0
-        },
-        {
-          "path": "/巨魔专区/手表配对/watched",
-          "title": "/巨魔专区/手表配对/watched",
-          "ipaCount": 0
-        },
-        {
-          "path": "/巨魔专区/静音模块",
-          "title": "/巨魔专区/静音模块",
           "ipaCount": 0
         },
         {
@@ -2068,11 +1953,6 @@
         {
           "path": "/微信专区/微信主题",
           "title": "/微信专区/微信主题",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信图标",
-          "title": "/微信专区/微信图标",
           "ipaCount": 0
         },
         {
@@ -2091,11 +1971,6 @@
           "ipaCount": 0
         },
         {
-          "path": "/微信专区/微信提示音",
-          "title": "/微信专区/微信提示音",
-          "ipaCount": 0
-        },
-        {
           "path": "/微信专区/微信插件",
           "title": "/微信专区/微信插件",
           "ipaCount": 0
@@ -2108,206 +1983,6 @@
         {
           "path": "/微信专区/微信语音包",
           "title": "/微信专区/微信语音包",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/AirBeep/iOS 18 - 26 配对专用",
-          "title": "/ipa资源/AirBeep/iOS 18 - 26 配对专用",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/AirBeep/iOS 18 - 26 配对专用/Jitterbug",
-          "title": "/ipa资源/AirBeep/iOS 18 - 26 配对专用/Jitterbug",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/AirBeep/iOS 18 - 26 配对专用/idevice_pair",
-          "title": "/ipa资源/AirBeep/iOS 18 - 26 配对专用/idevice_pair",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/AirBeep/iOS 18 - 26 配对专用/iloader",
-          "title": "/ipa资源/AirBeep/iOS 18 - 26 配对专用/iloader",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/FilzaJailedDS/专用 Tips 文件",
-          "title": "/ipa资源/FilzaJailedDS/专用 Tips 文件",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/FilzaJailedDS/空音频文件",
-          "title": "/ipa资源/FilzaJailedDS/空音频文件",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/QQ/芭比Q插件",
-          "title": "/ipa资源/QQ/芭比Q插件",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/Telegram/TG插件",
-          "title": "/ipa资源/Telegram/TG插件",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/TikTok/TikTok插件",
-          "title": "/ipa资源/TikTok/TikTok插件",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/小红书/小红书图层插件",
-          "title": "/ipa资源/小红书/小红书图层插件",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/小说听书/番茄插件",
-          "title": "/ipa资源/小说听书/番茄插件",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/小说听书/红果插件",
-          "title": "/ipa资源/小说听书/红果插件",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/微博/微博插件",
-          "title": "/ipa资源/微博/微博插件",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/抖音/抖音助手插件",
-          "title": "/ipa资源/抖音/抖音助手插件",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/抖音/抖音图层插件",
-          "title": "/ipa资源/抖音/抖音图层插件",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/抖音/抖音新款插件",
-          "title": "/ipa资源/抖音/抖音新款插件",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/抖音/抖音新款插件/抖音保存评论区表情包",
-          "title": "/ipa资源/抖音/抖音新款插件/抖音保存评论区表情包",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/抖音/抖音液态玻璃插件",
-          "title": "/ipa资源/抖音/抖音液态玻璃插件",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/抖音/抖音魔术师插件",
-          "title": "/ipa资源/抖音/抖音魔术师插件",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/抖音/豆包助手插件",
-          "title": "/ipa资源/抖音/豆包助手插件",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/歌一刀/音源",
-          "title": "/ipa资源/歌一刀/音源",
-          "ipaCount": 0
-        },
-        {
-          "path": "/ipa资源/闲鱼/闲鱼插件",
-          "title": "/ipa资源/闲鱼/闲鱼插件",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信插件/000Themelab",
-          "title": "/微信专区/微信插件/000Themelab",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信插件/AFN",
-          "title": "/微信专区/微信插件/AFN",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信插件/AFN/套壳模板",
-          "title": "/微信专区/微信插件/AFN/套壳模板",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信插件/Themelab",
-          "title": "/微信专区/微信插件/Themelab",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信插件/WCCC",
-          "title": "/微信专区/微信插件/WCCC",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信插件/WCDuoStyle",
-          "title": "/微信专区/微信插件/WCDuoStyle",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信插件/WCPulse",
-          "title": "/微信专区/微信插件/WCPulse",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信插件/WCRefine",
-          "title": "/微信专区/微信插件/WCRefine",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信插件/XOS",
-          "title": "/微信专区/微信插件/XOS",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信插件/主题盒子",
-          "title": "/微信专区/微信插件/主题盒子",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信插件/主题盒子/头像卡片",
-          "title": "/微信专区/微信插件/主题盒子/头像卡片",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信插件/主题盒子/头像遮罩",
-          "title": "/微信专区/微信插件/主题盒子/头像遮罩",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信插件/强开朋友圈点赞彩蛋8.0.80+",
-          "title": "/微信专区/微信插件/强开朋友圈点赞彩蛋8.0.80+",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信插件/微信底栏玻璃",
-          "title": "/微信专区/微信插件/微信底栏玻璃",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信插件/德发素材仓",
-          "title": "/微信专区/微信插件/德发素材仓",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信插件/液态玻璃",
-          "title": "/微信专区/微信插件/液态玻璃",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信插件/通话录音",
-          "title": "/微信专区/微信插件/通话录音",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信插件/锤子助手",
-          "title": "/微信专区/微信插件/锤子助手",
           "ipaCount": 0
         }
       ]
@@ -6007,11 +5682,6 @@
           "path": "/iOS神器/苹果/签名工具/爱思助手/Mac版/来自：快传/iOS资源/签证工具/爱思助手/Mac版",
           "title": "/iOS神器/苹果/签名工具/爱思助手/Mac版/来自：快传/iOS资源/签证工具/爱思助手/Mac版",
           "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器",
-          "title": "/iOS神器",
-          "ipaCount": 0
         }
       ]
     },
@@ -6134,16 +5804,6 @@
         {
           "path": "/苹果应用",
           "title": "/苹果应用",
-          "ipaCount": 0
-        },
-        {
-          "path": "/vip",
-          "title": "/vip",
-          "ipaCount": 0
-        },
-        {
-          "path": "/签名教程及功能演示/存档中心",
-          "title": "/签名教程及功能演示/存档中心",
           "ipaCount": 0
         }
       ]
@@ -6618,11 +6278,6 @@
           "ipaCount": 0
         },
         {
-          "path": "/插件/主题盒子",
-          "title": "/插件/主题盒子",
-          "ipaCount": 0
-        },
-        {
           "path": "/美化",
           "title": "/美化",
           "ipaCount": 0
@@ -6630,16 +6285,6 @@
         {
           "path": "/美化/主题",
           "title": "/美化/主题",
-          "ipaCount": 0
-        },
-        {
-          "path": "/美化/其他",
-          "title": "/美化/其他",
-          "ipaCount": 0
-        },
-        {
-          "path": "/美化/图标",
-          "title": "/美化/图标",
           "ipaCount": 0
         },
         {
@@ -6724,31 +6369,6 @@
           "path": "/TrollStore/AppsManager",
           "title": "TrollStore/AppsManager",
           "ipaCount": 1
-        },
-        {
-          "path": "/123",
-          "title": "/123",
-          "ipaCount": 0
-        },
-        {
-          "path": "/Crack/醒图",
-          "title": "/Crack/醒图",
-          "ipaCount": 0
-        },
-        {
-          "path": "/Sharelist",
-          "title": "/Sharelist",
-          "ipaCount": 0
-        },
-        {
-          "path": "/shadowro",
-          "title": "/shadowro",
-          "ipaCount": 0
-        },
-        {
-          "path": "/小火箭",
-          "title": "/小火箭",
-          "ipaCount": 0
         }
       ]
     },
@@ -7025,11 +6645,6 @@
         {
           "path": "/测试",
           "title": "/测试",
-          "ipaCount": 0
-        },
-        {
-          "path": "/测试/勿下-作者测试用的",
-          "title": "/测试/勿下-作者测试用的",
           "ipaCount": 0
         }
       ]
