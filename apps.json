@@ -1896,18 +1896,8 @@
           "ipaCount": 0
         },
         {
-          "path": "/巨魔专区/17.0安装巨魔（需要电脑）",
-          "title": "/巨魔专区/17.0安装巨魔（需要电脑）",
-          "ipaCount": 0
-        },
-        {
           "path": "/巨魔专区/圈x资源",
           "title": "/巨魔专区/圈x资源",
-          "ipaCount": 0
-        },
-        {
-          "path": "/巨魔专区/圈x资源/scriptable",
-          "title": "/巨魔专区/圈x资源/scriptable",
           "ipaCount": 0
         },
         {
@@ -1931,16 +1921,6 @@
           "ipaCount": 0
         },
         {
-          "path": "/巨魔专区/巨魔更换图标教程",
-          "title": "/巨魔专区/巨魔更换图标教程",
-          "ipaCount": 0
-        },
-        {
-          "path": "/巨魔专区/微信输入法皮肤",
-          "title": "/巨魔专区/微信输入法皮肤",
-          "ipaCount": 0
-        },
-        {
           "path": "/巨魔专区/手表配对",
           "title": "/巨魔专区/手表配对",
           "ipaCount": 0
@@ -1951,18 +1931,8 @@
           "ipaCount": 0
         },
         {
-          "path": "/微信专区/微信主题",
-          "title": "/微信专区/微信主题",
-          "ipaCount": 0
-        },
-        {
           "path": "/微信专区/微信多开",
           "title": "/微信专区/微信多开",
-          "ipaCount": 0
-        },
-        {
-          "path": "/微信专区/微信字体",
-          "title": "/微信专区/微信字体",
           "ipaCount": 0
         },
         {
@@ -3519,18 +3489,8 @@
           "ipaCount": 0
         },
         {
-          "path": "/iOS神器/苹果/IOS屏蔽系统更新",
-          "title": "/iOS神器/苹果/IOS屏蔽系统更新",
-          "ipaCount": 0
-        },
-        {
           "path": "/iOS神器/苹果/misakaX【 TrollRestore终极工具】",
           "title": "/iOS神器/苹果/misakaX【 TrollRestore终极工具】",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/UTM SE【虚拟机文件】",
-          "title": "/iOS神器/苹果/UTM SE【虚拟机文件】",
           "ipaCount": 0
         },
         {
@@ -3584,11 +3544,6 @@
           "ipaCount": 0
         },
         {
-          "path": "/iOS神器/电脑/游戏",
-          "title": "/iOS神器/电脑/游戏",
-          "ipaCount": 0
-        },
-        {
           "path": "/iOS神器/电脑/影音娱乐",
           "title": "/iOS神器/电脑/影音娱乐",
           "ipaCount": 0
@@ -3596,16 +3551,6 @@
         {
           "path": "/iOS神器/电脑/实用工具",
           "title": "/iOS神器/电脑/实用工具",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/外区应用",
-          "title": "/iOS神器/电脑/外区应用",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/在线观影网站",
-          "title": "/iOS神器/电脑/在线观影网站",
           "ipaCount": 0
         },
         {
@@ -3724,21 +3669,6 @@
           "ipaCount": 0
         },
         {
-          "path": "/iOS神器/苹果/App图标合集/微信图标",
-          "title": "/iOS神器/苹果/App图标合集/微信图标",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/App图标合集/钱包卡片",
-          "title": "/iOS神器/苹果/App图标合集/钱包卡片",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/App图标合集/小可爱图标",
-          "title": "/iOS神器/苹果/App图标合集/小可爱图标",
-          "ipaCount": 0
-        },
-        {
           "path": "/iOS神器/苹果/实用工具/蜗牛云盘",
           "title": "/iOS神器/苹果/实用工具/蜗牛云盘",
           "ipaCount": 0
@@ -3784,161 +3714,6 @@
           "ipaCount": 0
         },
         {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iOS_iPadOS 15（4张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iOS_iPadOS 15（4张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iOS 11（22张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iOS 11（22张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iOS 10（15张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iOS 10（15张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iOS 14（22张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iOS 14（22张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iOS 17（4张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iOS 17（4张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iOS 12（24张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iOS 12（24张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iOS 16（2张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iOS 16（2张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iOS 13（8张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iOS 13（8张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iOS 26 系统壁纸",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iOS 26 系统壁纸",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iOS 3（19张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iOS 3（19张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iOS 9（28张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iOS 9（28张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iOS 5（34张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iOS 5（34张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iOS 4（30张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iOS 4（30张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iPad 10 2022（8张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iPad 10 2022（8张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iOS 8（43张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iOS 8（43张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iOS 7（27张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iOS 7（27张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iOS 6（23张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iOS 6（23张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iPad mini 6（8张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iPad mini 6（8张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iPad Air 2020（10张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iPad Air 2020（10张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iPad Air 3（1张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iPad Air 3（1张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iPad Air 2022（10张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iPad Air 2022（10张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iPad Pro 2020（8张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iPad Pro 2020（8张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iPad Air 2024",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iPad Air 2024",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iPhone 11 Pro（8张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iPhone 11 Pro（8张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iPad Pro 2018（8张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iPad Pro 2018（8张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iPad Pro 2022（8张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iPad Pro 2022（8张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iPad Pro 2021（8张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iPad Pro 2021（8张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iPhone 12 Pro（8张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iPhone 12 Pro（8张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iPhone 11（12张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iPhone 11（12张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iPad Pro 2024",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iPad Pro 2024",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iPhone 12（12张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iPhone 12（12张）",
-          "ipaCount": 0
-        },
-        {
           "path": "/iOS神器/苹果/iPhone历代壁纸/iPhone 13（12张）",
           "title": "/iOS神器/苹果/iPhone历代壁纸/iPhone 13（12张）",
           "ipaCount": 0
@@ -3946,11 +3721,6 @@
         {
           "path": "/iOS神器/苹果/iPhone历代壁纸/iPhone 14 Pro（4张）",
           "title": "/iOS神器/苹果/iPhone历代壁纸/iPhone 14 Pro（4张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/iPhone 13 Pro（10张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/iPhone 13 Pro（10张）",
           "ipaCount": 0
         },
         {
@@ -4011,11 +3781,6 @@
         {
           "path": "/iOS神器/苹果/iPhone历代壁纸/iPod touch（20张）",
           "title": "/iOS神器/苹果/iPhone历代壁纸/iPod touch（20张）",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/苹果/iPhone历代壁纸/Safari（9张）",
-          "title": "/iOS神器/苹果/iPhone历代壁纸/Safari（9张）",
           "ipaCount": 0
         },
         {
@@ -4211,96 +3976,6 @@
         {
           "path": "/iOS神器/苹果/微信/语音包",
           "title": "/iOS神器/苹果/微信/语音包",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/游戏/黑神话—悟空【修改器】",
-          "title": "/iOS神器/电脑/游戏/黑神话—悟空【修改器】",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/影音娱乐/社交软件",
-          "title": "/iOS神器/电脑/影音娱乐/社交软件",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/影音娱乐/音乐视频",
-          "title": "/iOS神器/电脑/影音娱乐/音乐视频",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/PDF工具",
-          "title": "/iOS神器/电脑/实用工具/PDF工具",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/VMware虚拟机",
-          "title": "/iOS神器/电脑/实用工具/VMware虚拟机",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/视频下载&搬运",
-          "title": "/iOS神器/电脑/实用工具/视频下载&搬运",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/《小工具》",
-          "title": "/iOS神器/电脑/实用工具/《小工具》",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/思维导图",
-          "title": "/iOS神器/电脑/实用工具/思维导图",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/XMind——思维导图",
-          "title": "/iOS神器/电脑/实用工具/XMind——思维导图",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/百度网盘",
-          "title": "/iOS神器/电脑/实用工具/百度网盘",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/百度文库下载器",
-          "title": "/iOS神器/电脑/实用工具/百度文库下载器",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/Adobe 全家桶2023",
-          "title": "/iOS神器/电脑/实用工具/Adobe 全家桶2023",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/微信对话生成器",
-          "title": "/iOS神器/电脑/实用工具/微信对话生成器",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/剪映专业版",
-          "title": "/iOS神器/电脑/实用工具/剪映专业版",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/WPS",
-          "title": "/iOS神器/电脑/实用工具/WPS",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/文字转语音",
-          "title": "/iOS神器/电脑/实用工具/文字转语音",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/搜狗输入法",
-          "title": "/iOS神器/电脑/实用工具/搜狗输入法",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/外区应用/CapCut剪映国际版",
-          "title": "/iOS神器/电脑/外区应用/CapCut剪映国际版",
           "ipaCount": 0
         },
         {
@@ -5094,61 +4769,6 @@
           "ipaCount": 0
         },
         {
-          "path": "/iOS神器/电脑/影音娱乐/音乐视频/爱奇艺",
-          "title": "/iOS神器/电脑/影音娱乐/音乐视频/爱奇艺",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/影音娱乐/音乐视频/腾讯视频",
-          "title": "/iOS神器/电脑/影音娱乐/音乐视频/腾讯视频",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/影音娱乐/音乐视频/网易云音乐",
-          "title": "/iOS神器/电脑/影音娱乐/音乐视频/网易云音乐",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/影音娱乐/音乐视频/酷我音乐",
-          "title": "/iOS神器/电脑/影音娱乐/音乐视频/酷我音乐",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/影音娱乐/音乐视频/QQ音乐",
-          "title": "/iOS神器/电脑/影音娱乐/音乐视频/QQ音乐",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/视频下载&搬运/4K视频下载器",
-          "title": "/iOS神器/电脑/实用工具/视频下载&搬运/4K视频下载器",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/视频下载&搬运/闪豆视频下载器",
-          "title": "/iOS神器/电脑/实用工具/视频下载&搬运/闪豆视频下载器",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/视频下载&搬运/微信视频号下载器",
-          "title": "/iOS神器/电脑/实用工具/视频下载&搬运/微信视频号下载器",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/视频下载&搬运/迅雷11",
-          "title": "/iOS神器/电脑/实用工具/视频下载&搬运/迅雷11",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/Adobe 全家桶2023/Adobe PS 2023",
-          "title": "/iOS神器/电脑/实用工具/Adobe 全家桶2023/Adobe PS 2023",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/Adobe 全家桶2023/Adobe PR 2023",
-          "title": "/iOS神器/电脑/实用工具/Adobe 全家桶2023/Adobe PR 2023",
-          "ipaCount": 0
-        },
-        {
           "path": "/iOS神器/苹果/巨魔玩家/DiPlay【让安卓车机实现CarPlay】/WQManager【应用数据备份+恢复、清理缓存】/更多资源",
           "title": "/iOS神器/苹果/巨魔玩家/DiPlay【让安卓车机实现CarPlay】/WQManager【应用数据备份+恢复、清理缓存】/更多资源",
           "ipaCount": 0
@@ -5596,11 +5216,6 @@
         {
           "path": "/iOS神器/苹果/微信/语音包/wechat助手-语音包合集/软妹怼人40个",
           "title": "/iOS神器/苹果/微信/语音包/wechat助手-语音包合集/软妹怼人40个",
-          "ipaCount": 0
-        },
-        {
-          "path": "/iOS神器/电脑/实用工具/Adobe 全家桶2023/Adobe PR 2023/Adobe Pr 2023 主体部分（PPRO）",
-          "title": "/iOS神器/电脑/实用工具/Adobe 全家桶2023/Adobe PR 2023/Adobe Pr 2023 主体部分（PPRO）",
           "ipaCount": 0
         },
         {
