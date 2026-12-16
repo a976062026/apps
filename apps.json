@@ -5782,23 +5782,8 @@
           "ipaCount": 0
         },
         {
-          "path": "/其它/微信提示音",
-          "title": "/其它/微信提示音",
-          "ipaCount": 0
-        },
-        {
-          "path": "/其它/微信气泡",
-          "title": "/其它/微信气泡",
-          "ipaCount": 0
-        },
-        {
           "path": "/可在线安装",
           "title": "/可在线安装",
-          "ipaCount": 0
-        },
-        {
-          "path": "/签名教程及功能演示",
-          "title": "/签名教程及功能演示",
           "ipaCount": 0
         },
         {
@@ -5855,28 +5840,13 @@
           "ipaCount": 0
         },
         {
-          "path": "/iOS资源/美化包",
-          "title": "/iOS资源/美化包",
-          "ipaCount": 0
-        },
-        {
           "path": "/安装巨魔",
           "title": "/安装巨魔",
           "ipaCount": 0
         },
         {
-          "path": "/安装巨魔/TrollRestore安装",
-          "title": "/安装巨魔/TrollRestore安装",
-          "ipaCount": 0
-        },
-        {
           "path": "/安装巨魔/全能签+＆轻松签+安装",
           "title": "/安装巨魔/全能签+＆轻松签+安装",
-          "ipaCount": 0
-        },
-        {
-          "path": "/安装巨魔/巨魔原版-汉化版-增强版",
-          "title": "/安装巨魔/巨魔原版-汉化版-增强版",
           "ipaCount": 0
         },
         {
@@ -5897,16 +5867,6 @@
         {
           "path": "/签名工具/证书签名工具",
           "title": "/签名工具/证书签名工具",
-          "ipaCount": 0
-        },
-        {
-          "path": "/精选壁纸",
-          "title": "/精选壁纸",
-          "ipaCount": 0
-        },
-        {
-          "path": "/精选壁纸/iPhone 12~17 系列内部结构壁纸",
-          "title": "/精选壁纸/iPhone 12~17 系列内部结构壁纸",
           "ipaCount": 0
         }
       ]
@@ -6271,36 +6231,6 @@
           "path": "/巨魔/巨魔安装器/安装器",
           "title": "巨魔/巨魔安装器/安装器",
           "ipaCount": 1
-        },
-        {
-          "path": "/插件",
-          "title": "/插件",
-          "ipaCount": 0
-        },
-        {
-          "path": "/美化",
-          "title": "/美化",
-          "ipaCount": 0
-        },
-        {
-          "path": "/美化/主题",
-          "title": "/美化/主题",
-          "ipaCount": 0
-        },
-        {
-          "path": "/美化/字体",
-          "title": "/美化/字体",
-          "ipaCount": 0
-        },
-        {
-          "path": "/美化/气泡",
-          "title": "/美化/气泡",
-          "ipaCount": 0
-        },
-        {
-          "path": "/美化/键盘",
-          "title": "/美化/键盘",
-          "ipaCount": 0
         }
       ]
     },
@@ -6641,11 +6571,6 @@
         },
         {
           "path": "/HBB赞助版/安装包/8075"
-        },
-        {
-          "path": "/测试",
-          "title": "/测试",
-          "ipaCount": 0
         }
       ]
     }
