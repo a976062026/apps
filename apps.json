@@ -74,6 +74,11 @@
           "ipaCount": 68
         },
         {
+          "path": "/ipa资源/Telegram/第三方",
+          "title": "/ipa资源/Telegram/第三方",
+          "ipaCount": 63
+        },
+        {
           "path": "/ipa资源/小红书",
           "title": "ipa资源/小红书",
           "ipaCount": 57
@@ -107,6 +112,11 @@
           "path": "/ipa资源/Instagram",
           "title": "ipa资源/Instagram",
           "ipaCount": 38
+        },
+        {
+          "path": "/微信专区/微信砸壳/以下均为全权限官方砸壳纯净包",
+          "title": "/微信专区/微信砸壳/以下均为全权限官方砸壳纯净包",
+          "ipaCount": 37
         },
         {
           "path": "/巨魔专区",
@@ -226,6 +236,11 @@
         {
           "path": "/巨魔专区/巨魔2安装工具",
           "title": "巨魔专区/巨魔2安装工具",
+          "ipaCount": 8
+        },
+        {
+          "path": "/ipa资源/QQ/QQ砸壳",
+          "title": "/ipa资源/QQ/QQ砸壳",
           "ipaCount": 8
         },
         {
@@ -1756,6 +1771,11 @@
         {
           "path": "/巨魔专区/重启工具",
           "title": "/巨魔专区/重启工具",
+          "ipaCount": 1
+        },
+        {
+          "path": "/微信专区/微信插件/HBB无后台推送",
+          "title": "/微信专区/微信插件/HBB无后台推送",
           "ipaCount": 1
         },
         {
@@ -5493,6 +5513,11 @@
       "isEnabled": true,
       "presetDirs": [
         {
+          "path": "/ipa资源/iOS应用",
+          "title": "/ipa资源/iOS应用",
+          "ipaCount": 76
+        },
+        {
           "path": "/Trollstore",
           "title": "Trollstore",
           "ipaCount": 54
@@ -5538,6 +5563,11 @@
           "ipaCount": 8
         },
         {
+          "path": "/自签/降级app/iPadn",
+          "title": "/自签/降级app/iPadn",
+          "ipaCount": 8
+        },
+        {
           "path": "/签名工具",
           "title": "签名工具",
           "ipaCount": 7
@@ -5548,8 +5578,18 @@
           "ipaCount": 7
         },
         {
+          "path": "/自签/强开液态",
+          "title": "/自签/强开液态",
+          "ipaCount": 7
+        },
+        {
           "path": "/Trollstore/巨魔网速显示",
           "title": "Trollstore/巨魔网速显示",
+          "ipaCount": 6
+        },
+        {
+          "path": "/自签/禁提示音/Airbeep",
+          "title": "/自签/禁提示音/Airbeep",
           "ipaCount": 6
         },
         {
@@ -5560,6 +5600,26 @@
         {
           "path": "/越狱工具/unc0ver",
           "title": "越狱工具/unc0ver",
+          "ipaCount": 5
+        },
+        {
+          "path": "/ipa资源/iOS游戏",
+          "title": "/ipa资源/iOS游戏",
+          "ipaCount": 5
+        },
+        {
+          "path": "/自签/Facet",
+          "title": "/自签/Facet",
+          "ipaCount": 5
+        },
+        {
+          "path": "/自签/GestaltX",
+          "title": "/自签/GestaltX",
+          "ipaCount": 5
+        },
+        {
+          "path": "/自签/WQFiles",
+          "title": "/自签/WQFiles",
           "ipaCount": 5
         },
         {
@@ -5575,6 +5635,11 @@
         {
           "path": "/Trollstore/虚拟dw",
           "title": "Trollstore/虚拟dw",
+          "ipaCount": 4
+        },
+        {
+          "path": "/自签/WQFiles清理工具",
+          "title": "/自签/WQFiles清理工具",
           "ipaCount": 4
         },
         {
@@ -5610,6 +5675,11 @@
         {
           "path": "/自签/隐藏dock栏和手势/mdc0",
           "title": "自签/隐藏dock栏和手势/mdc0",
+          "ipaCount": 3
+        },
+        {
+          "path": "/自签/ALink Apps安卓模拟器",
+          "title": "/自签/ALink Apps安卓模拟器",
           "ipaCount": 3
         },
         {
@@ -5670,6 +5740,31 @@
         {
           "path": "/Trollstore/通话录音/AudioRecorder",
           "title": "Trollstore/通话录音/AudioRecorder",
+          "ipaCount": 2
+        },
+        {
+          "path": "/VX",
+          "title": "/VX",
+          "ipaCount": 2
+        },
+        {
+          "path": "/自签/Andarium安卓模拟器",
+          "title": "/自签/Andarium安卓模拟器",
+          "ipaCount": 2
+        },
+        {
+          "path": "/自签/CarWithin",
+          "title": "/自签/CarWithin",
+          "ipaCount": 2
+        },
+        {
+          "path": "/自签/DouDuo（抖音第三方）",
+          "title": "/自签/DouDuo（抖音第三方）",
+          "ipaCount": 2
+        },
+        {
+          "path": "/自签/MiniWatts充电信息",
+          "title": "/自签/MiniWatts充电信息",
           "ipaCount": 2
         },
         {
@@ -5765,6 +5860,41 @@
         {
           "path": "/Trollstore/TrollFools巨魔应用注入器/巨魔注入器SLP修改版",
           "title": "Trollstore/TrollFools巨魔应用注入器/巨魔注入器SLP修改版",
+          "ipaCount": 1
+        },
+        {
+          "path": "/Trollstore/手表配对/Zomigle",
+          "title": "/Trollstore/手表配对/Zomigle",
+          "ipaCount": 1
+        },
+        {
+          "path": "/自签/BattLab电池分析",
+          "title": "/自签/BattLab电池分析",
+          "ipaCount": 1
+        },
+        {
+          "path": "/自签/Erosion",
+          "title": "/自签/Erosion",
+          "ipaCount": 1
+        },
+        {
+          "path": "/自签/hotd0g激活助手",
+          "title": "/自签/hotd0g激活助手",
+          "ipaCount": 1
+        },
+        {
+          "path": "/自签/placard交互壁纸",
+          "title": "/自签/placard交互壁纸",
+          "ipaCount": 1
+        },
+        {
+          "path": "/自签/强制适配iPhone duo",
+          "title": "/自签/强制适配iPhone duo",
+          "ipaCount": 1
+        },
+        {
+          "path": "/自签/漫画",
+          "title": "/自签/漫画",
           "ipaCount": 1
         },
         {
