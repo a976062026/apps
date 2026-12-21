@@ -1,0 +1,5144 @@
+{
+  "抖音": {
+    "category": "短视频",
+    "summary": "抖音是字节跳动推出的短视频社交平台，提供音乐、舞蹈、生活、搞笑等海量短视频内容。",
+    "features": [
+      "海量短视频与直播",
+      "智能推荐与同城内容",
+      "拍摄、剪辑与特效工具"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合刷视频与记录生活的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "朗文家": {
+    "category": "工具",
+    "summary": "「朗文家」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：朗文家",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "DocumentsPro": {
+    "category": "工具",
+    "summary": "文件与文档管理工具，支持浏览、编辑与整理各类文件。",
+    "features": [
+      "文件浏览与管理",
+      "文档查看编辑",
+      "分类整理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "支付宝": {
+    "category": "支付",
+    "summary": "支付宝是蚂蚁集团推出的移动支付与理财平台，支持付款、转账、缴费、理财与生活服务。",
+    "features": [
+      "扫码付款与转账",
+      "水电缴费、信用卡还款",
+      "余额宝与理财服务"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合日常支付与理财用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "闲鱼": {
+    "category": "工具",
+    "summary": "「闲鱼」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：闲鱼",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "挖财记账": {
+    "category": "效率",
+    "summary": "日常效率工具，用于记录、记账、计算或时间管理。",
+    "features": [
+      "记录与管理",
+      "快捷高效",
+      "日常实用"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "BiliBili哔哩国际": {
+    "category": "社交",
+    "summary": "社交与通讯应用，支持消息沟通、内容分享与社交互动。",
+    "features": [
+      "即时消息沟通",
+      "内容与动态分享",
+      "社交互动"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "雷电云手机": {
+    "category": "工具",
+    "summary": "「雷电云手机」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：雷电云手机",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "YouTube": {
+    "category": "视频",
+    "summary": "YouTube 是全球最大的视频分享平台，涵盖音乐、教程、Vlog、直播等海量内容。",
+    "features": [
+      "海量视频内容",
+      "订阅与推荐",
+      "创作与直播"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合浏览全球视频内容的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "红果短剧": {
+    "category": "视频",
+    "summary": "视频播放应用，支持在线点播、本地播放与多种格式。",
+    "features": [
+      "视频点播与播放",
+      "多格式支持",
+      "播放列表与收藏"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「红果短剧」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TikTok": {
+    "category": "短视频",
+    "summary": "TikTok 是抖音的海外版本，面向全球用户的短视频社交平台，内容丰富多元。",
+    "features": [
+      "全球短视频与直播",
+      "创意特效与音乐",
+      "创作者社区"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合浏览海外短视频内容的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "X": {
+    "category": "社交",
+    "summary": "X（原 Twitter）是全球实时社交平台，可发布短内容、关注热点与互动。",
+    "features": [
+      "实时动态与热点",
+      "关注与转发",
+      "多媒体内容"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合获取实时资讯的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "小红书": {
+    "category": "生活",
+    "summary": "小红书是生活方式分享与消费决策平台，用户可浏览图文/视频笔记、种草好物与攻略。",
+    "features": [
+      "图文与视频种草笔记",
+      "美妆、穿搭、旅行攻略",
+      "好物分享与Community交流"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合关注生活方式与消费攻略的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "微信": {
+    "category": "社交",
+    "summary": "微信是腾讯推出的即时通讯应用，支持文字、语音、视频通话、朋友圈与小程序，是国内最常用的社交与支付工具之一。",
+    "features": [
+      "文字/语音/视频多种沟通方式",
+      "朋友圈、公众号与小程序生态",
+      "微信支付、转账与的生活服务"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合日常沟通、社交与移动支付的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "英雄大亨@小昕": {
+    "category": "工具",
+    "summary": "「英雄大亨@小昕Crack」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：英雄大亨@小昕Crack",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "随心K": {
+    "category": "工具",
+    "summary": "「随心K（」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：随心K（",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "screenshotx": {
+    "category": "工具",
+    "summary": "分屏与多开工具，支持应用双开、多窗口或小窗模式。",
+    "features": [
+      "应用多开/分身",
+      "分屏与小窗",
+      "多任务处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「screenshotx（带壳截图App）」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "misaka": {
+    "category": "工具",
+    "summary": "「misaka」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：misaka",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Instagram": {
+    "category": "社交",
+    "summary": "Instagram 是 Meta 旗下的图片与短视频社交平台，可分享照片、Reels 与限时动态。",
+    "features": [
+      "图片与短视频分享",
+      "Stories 限时动态",
+      "关注与探索"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合视觉社交用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "QQ": {
+    "category": "社交",
+    "summary": "QQ 是腾讯推出的即时通讯软件，支持在线聊天、文件传输、QQ 空间与群聊，是老牌的社交工具。",
+    "features": [
+      "多人聊天与超大群组",
+      "文件互传与闪传",
+      "QQ 空间与个性化装扮"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合学生与多群组社交用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "快手": {
+    "category": "短视频",
+    "summary": "快手是一款短视频与直播社区应用，以真实生活和草根创作者内容见长。",
+    "features": [
+      "短视频与直播",
+      "同城与关注流",
+      "拍摄与快手小店"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合喜欢生活化内容的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "SOUL": {
+    "category": "社交",
+    "summary": "社交与通讯应用，支持消息沟通、内容分享与社交互动。",
+    "features": [
+      "即时消息沟通",
+      "内容与动态分享",
+      "社交互动"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "IPA下载器": {
+    "category": "工具",
+    "summary": "「IPA下载器」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：IPA下载器",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "高德": {
+    "category": "地图",
+    "summary": "高德地图是阿里旗下导航应用，提供驾车、公交、步行路线规划与实时路况。",
+    "features": [
+      "精准导航与路况",
+      "公共交通查询",
+      "附近生活服务"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合日常出行导航",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "橘汁ys": {
+    "category": "工具",
+    "summary": "「橘汁ys」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：橘汁ys",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Shad": {
+    "category": "工具",
+    "summary": "「Shad」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Shad",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Apps": {
+    "category": "工具",
+    "summary": "「AppsDump3」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：AppsDump3",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Helium": {
+    "category": "工具",
+    "summary": "「Helium」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Helium",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "百度地图": {
+    "category": "地图",
+    "summary": "百度地图是常用的导航与位置服务应用，提供路线规划、实时公交与地点搜索。",
+    "features": [
+      "导航与实时路况",
+      "公交地铁查询",
+      "地点搜索与收藏"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合出行导航用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "番石榴": {
+    "category": "工具",
+    "summary": "「番石榴」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：番石榴",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "小影": {
+    "category": "工具",
+    "summary": "「小影」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：小影",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "lara": {
+    "category": "工具",
+    "summary": "「lara」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：lara",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "AppStorePlus应用降级": {
+    "category": "工具",
+    "summary": "应用版本管理/降级工具，可安装或切换到 App 的历史版本。",
+    "features": [
+      "安装应用历史版本",
+      "版本管理",
+      "兼容旧版本需求"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「AppStorePlus应用降级」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Telegram": {
+    "category": "社交",
+    "summary": "Telegram 是注重速度与安全的即时通讯应用，支持超大群、频道与端到端加密 secret chat。",
+    "features": [
+      "快速消息与超大群",
+      "频道与机器人",
+      "云同步与加密"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合注重隐私与群组的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "Debs": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「Debs」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "dirtyZero": {
+    "category": "工具",
+    "summary": "「dirtyZero」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：dirtyZero",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "王者视距": {
+    "category": "游戏",
+    "summary": "游戏应用，提供休闲或竞技娱乐体验。",
+    "features": [
+      "游戏娱乐",
+      "关卡与任务",
+      "社交互动"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Deb提取": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「Deb提取」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "CallAssist": {
+    "category": "工具",
+    "summary": "铃声与来电管理工具，支持自定义铃声、来电识别与通话增强。",
+    "features": [
+      "自定义来电铃声",
+      "来电识别与拦截",
+      "通话体验增强"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「CallAssist」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "iPadn": {
+    "category": "工具",
+    "summary": "「iPadn」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：iPadn",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "ShadowLoc": {
+    "category": "工具",
+    "summary": "「ShadowLoc」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：ShadowLoc",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Picasso": {
+    "category": "工具",
+    "summary": "「Picasso」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Picasso",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "皮皮虾": {
+    "category": "工具",
+    "summary": "「皮皮虾」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：皮皮虾",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "CarApp": {
+    "category": "工具",
+    "summary": "「CarApp」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：CarApp",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "iDevice": {
+    "category": "工具",
+    "summary": "「iDevice」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：iDevice",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollDecrypt巨魔砸壳": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollDecrypt巨魔砸壳」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "全局高刷120hz": {
+    "category": "工具",
+    "summary": "「全局高刷120hz」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：全局高刷120hz",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "LCSign": {
+    "category": "签名",
+    "summary": "LCSign 是 IPA 签名与安装工具，支持自定义证书签名。",
+    "features": [
+      "IPA 签名",
+      "证书配置",
+      "应用安装"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合自签用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "CowabungaV": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「CowabungaV」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Blacklist": {
+    "category": "工具",
+    "summary": "「Blacklist」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Blacklist",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollSpeed": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollSpeed（网速悬浮）」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "搜狗输入法": {
+    "category": "输入法",
+    "summary": "搜狗输入法是主流的中文输入法，词库丰富，支持拼音、手写与语音输入。",
+    "features": [
+      "海量词库与联想",
+      "语音与手写输入",
+      "皮肤与表情"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合中文打字用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "IPCC": {
+    "category": "工具",
+    "summary": "「IPCC」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：IPCC",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "真后台ImmortalizerTS": {
+    "category": "工具",
+    "summary": "「真后台ImmortalizerTS」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：真后台ImmortalizerTS",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Cyanide": {
+    "category": "越狱",
+    "summary": "Cyanide 是 iOS 越狱/降级相关的工具，用于系统版本管理与降级操作。",
+    "features": [
+      "系统降级辅助",
+      "SHSH 相关",
+      "越狱工具链"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合iOS 降级研究用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "FilzaJailedDS": {
+    "category": "AI",
+    "summary": "AI 助手应用，支持问答、写作、创作与智能对话。",
+    "features": [
+      "AI 对话问答",
+      "写作与创作辅助",
+      "智能信息处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "法克工具箱": {
+    "category": "工具",
+    "summary": "「法克工具箱」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：法克工具箱",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "[官方]巨魔分屏": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「[官方]巨魔分屏」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "ChargeLimiter": {
+    "category": "工具",
+    "summary": "电池状态与充电管理工具，可查看电量、健康度或设置充电限制。",
+    "features": [
+      "电池状态与信息",
+      "充电管理与提醒",
+      "健康度查看"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「ChargeLimiter」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "DumpDecrypter砸壳": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「DumpDecrypter砸壳」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "应用降级": {
+    "category": "工具",
+    "summary": "应用降级工具，帮助安装 App 的旧版本。",
+    "features": [
+      "降版本安装",
+      "版本管理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要旧版应用的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "TrollNFC": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollNFC」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "OTADisabler": {
+    "category": "越狱",
+    "summary": "OTADisabler 用于关闭系统 OTA 更新，防止误升级。",
+    "features": [
+      "禁用系统更新",
+      "移除更新包"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合保留当前 iOS 版本的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "全能签+": {
+    "category": "签名",
+    "summary": "IPA 签名与安装工具，支持使用自定义证书对应用进行重签名后安装。",
+    "features": [
+      "IPA 重签名",
+      "证书与描述文件管理",
+      "应用安装与分发"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「全能签+」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollCM": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollCM」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "‎WhatsApp多开": {
+    "category": "工具",
+    "summary": "分屏与多开工具，支持应用双开、多窗口或小窗模式。",
+    "features": [
+      "应用多开/分身",
+      "分屏与小窗",
+      "多任务处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「‎WhatsApp多开」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "MultiWin": {
+    "category": "工具",
+    "summary": "分屏与多开工具，支持应用双开、多窗口或小窗模式。",
+    "features": [
+      "应用多开/分身",
+      "分屏与小窗",
+      "多任务处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「MultiWin」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "kfun": {
+    "category": "工具",
+    "summary": "「kfun」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：kfun",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "淘宝": {
+    "category": "工具",
+    "summary": "「淘宝」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：淘宝",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Filza": {
+    "category": "越狱",
+    "summary": "Filza 是越狱/iOS 设备上强大的文件管理器，可浏览、编辑、解压系统文件与管理应用。",
+    "features": [
+      "完整文件系统浏览",
+      "文件编辑、解压与权限管理",
+      "应用与安装包管理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合越狱用户进行文件管理",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "LingDongGG": {
+    "category": "工具",
+    "summary": "「LingDongGG」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：LingDongGG",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollOpen": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollOpen」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "图标库": {
+    "category": "美化",
+    "summary": "壁纸与图标美化工具，提供动态壁纸、图标主题与桌面定制。",
+    "features": [
+      "动态/静态壁纸",
+      "图标与主题替换",
+      "桌面个性化"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「图标库」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "H5GG": {
+    "category": "工具",
+    "summary": "「H5GG」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：H5GG",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "WriteNowLite": {
+    "category": "工具",
+    "summary": "「WriteNowLite」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：WriteNowLite",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "剪切板CopyLog": {
+    "category": "工具",
+    "summary": "「剪切板CopyLog」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：剪切板CopyLog",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Residue": {
+    "category": "工具",
+    "summary": "系统清理工具，用于清理缓存、垃圾文件与残留数据。",
+    "features": [
+      "缓存与垃圾清理",
+      "残留文件扫描",
+      "释放存储空间"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「Residue」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Zomigle": {
+    "category": "工具",
+    "summary": "「Zomigle」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Zomigle",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "新文件管理Fila": {
+    "category": "工具",
+    "summary": "文件与文档管理工具，支持浏览、编辑与整理各类文件。",
+    "features": [
+      "文件浏览与管理",
+      "文档查看编辑",
+      "分类整理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "蜂窝切换器": {
+    "category": "网络",
+    "summary": "网络工具，提供代理配置、网络测速、流量监控或连接管理。",
+    "features": [
+      "网络配置与代理",
+      "测速与流量监控",
+      "连接管理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「蜂窝切换器」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "DarkSpeed": {
+    "category": "网络",
+    "summary": "网络工具，提供代理配置、网络测速、流量监控或连接管理。",
+    "features": [
+      "网络配置与代理",
+      "测速与流量监控",
+      "连接管理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「DarkSpeed」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "CarWall": {
+    "category": "工具",
+    "summary": "「CarWall」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：CarWall",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Tonedit": {
+    "category": "工具",
+    "summary": "「Tonedit」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Tonedit",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Fontfix": {
+    "category": "工具",
+    "summary": "「Fontfix」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Fontfix",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Fastclean": {
+    "category": "工具",
+    "summary": "系统清理工具，用于清理缓存、垃圾文件与残留数据。",
+    "features": [
+      "缓存与垃圾清理",
+      "残留文件扫描",
+      "释放存储空间"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「Fastclean」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "宝宝巴士": {
+    "category": "工具",
+    "summary": "「宝宝巴士」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：宝宝巴士",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollInstallerDark": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollInstallerDark」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "FilzaJailed": {
+    "category": "越狱",
+    "summary": "Filza 的非越狱版本，通过 TrollStore 安装，可管理应用沙盒与部分系统目录。",
+    "features": [
+      "免越狱文件管理",
+      "应用沙盒访问",
+      " IPA 安装与管理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合 TrollStore 用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "AppsManager": {
+    "category": "工具",
+    "summary": "文件与文档管理工具，支持浏览、编辑与整理各类文件。",
+    "features": [
+      "文件浏览与管理",
+      "文档查看编辑",
+      "分类整理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollAgent": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollAgent」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollHaper插件开发工具": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollHaper插件开发工具」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "iOSspeed": {
+    "category": "网络",
+    "summary": "网络工具，提供代理配置、网络测速、流量监控或连接管理。",
+    "features": [
+      "网络配置与代理",
+      "测速与流量监控",
+      "连接管理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「iOSspeed」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "QPEhelper": {
+    "category": "工具",
+    "summary": "「QPEhelper」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：QPEhelper",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "iGBA": {
+    "category": "工具",
+    "summary": "「iGBA」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：iGBA",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "NiceCaller": {
+    "category": "工具",
+    "summary": "铃声与来电管理工具，支持自定义铃声、来电识别与通话增强。",
+    "features": [
+      "自定义来电铃声",
+      "来电识别与拦截",
+      "通话体验增强"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「NiceCaller」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Delta": {
+    "category": "工具",
+    "summary": "「Delta」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Delta",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "RingTonesManager铃声助手": {
+    "category": "工具",
+    "summary": "铃声与来电管理工具，支持自定义铃声、来电识别与通话增强。",
+    "features": [
+      "自定义来电铃声",
+      "来电识别与拦截",
+      "通话体验增强"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「RingTonesManager铃声助手」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "MuteOTA": {
+    "category": "越狱",
+    "summary": "MuteOTA 用于屏蔽 iOS 系统更新提醒与 OTA 升级。",
+    "features": [
+      "屏蔽 OTA 更新",
+      "移除更新提醒",
+      "节省存储"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合想停留在当前系统的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "WeChat": {
+    "category": "社交",
+    "summary": "微信（WeChat）是腾讯推出的即时通讯应用，支持聊天、语音视频通话、朋友圈与小程序，集社交与移动支付于一体。",
+    "features": [
+      "即时消息与高清语音视频通话",
+      "朋友圈、公众号与小程序",
+      "微信支付与生活服务"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要中文社交与支付的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "Asspp爱啪思道": {
+    "category": "工具",
+    "summary": "「Asspp爱啪思道」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Asspp爱啪思道",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "全局高刷": {
+    "category": "工具",
+    "summary": "「全局高刷」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：全局高刷",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "3105": {
+    "category": "工具",
+    "summary": "「3105」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：3105",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "DLiPA": {
+    "category": "工具",
+    "summary": "「DLiPA」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：DLiPA",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "AppRetro": {
+    "category": "工具",
+    "summary": "「AppRetro」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：AppRetro",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "CyMusic": {
+    "category": "音乐",
+    "summary": "音乐播放与下载应用，提供在线听歌、本地播放与音频管理。",
+    "features": [
+      "在线/本地音乐播放",
+      "歌单与音频管理",
+      "音乐下载"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「CyMusic」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "读一刀": {
+    "category": "阅读",
+    "summary": "小说/漫画阅读应用，提供海量书源与舒适的阅读体验。",
+    "features": [
+      "海量书源与分类",
+      "阅读设置与书签",
+      "离线缓存"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「读一刀」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "歌一刀": {
+    "category": "工具",
+    "summary": "「歌一刀」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：歌一刀",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "IconLib": {
+    "category": "美化",
+    "summary": "壁纸与图标美化工具，提供动态壁纸、图标主题与桌面定制。",
+    "features": [
+      "动态/静态壁纸",
+      "图标与主题替换",
+      "桌面个性化"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「IconLib」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "SpeedGG": {
+    "category": "网络",
+    "summary": "网络工具，提供代理配置、网络测速、流量监控或连接管理。",
+    "features": [
+      "网络配置与代理",
+      "测速与流量监控",
+      "连接管理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「SpeedGG」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "AppStore++": {
+    "category": "越狱",
+    "summary": "AppStore++ 是越狱插件，可强制降级/安装 App Store 应用的任意历史版本。",
+    "features": [
+      "应用版本降级",
+      "安装旧版 App",
+      "版本管理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要旧版应用的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "Loon": {
+    "category": "网络",
+    "summary": "网络工具，提供代理配置、网络测速、流量监控或连接管理。",
+    "features": [
+      "网络配置与代理",
+      "测速与流量监控",
+      "连接管理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「Loon」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "DowngradeApp": {
+    "category": "工具",
+    "summary": "应用版本管理/降级工具，可安装或切换到 App 的历史版本。",
+    "features": [
+      "安装应用历史版本",
+      "版本管理",
+      "兼容旧版本需求"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「DowngradeApp」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Quantumult": {
+    "category": "网络",
+    "summary": "Quantumult 是 iOS 网络工具，支持代理、规则与抓包等高级功能。",
+    "features": [
+      "代理与规则",
+      "抓包调试",
+      "网络加速"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合网络调试用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "TheBall": {
+    "category": "工具",
+    "summary": "「TheBall」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：TheBall",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "WiFiList": {
+    "category": "网络",
+    "summary": "网络工具，提供代理配置、网络测速、流量监控或连接管理。",
+    "features": [
+      "网络配置与代理",
+      "测速与流量监控",
+      "连接管理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「WiFiList」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollCarApp": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollCarApp」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "iOSCleanPro": {
+    "category": "工具",
+    "summary": "系统清理工具，用于清理缓存、垃圾文件与残留数据。",
+    "features": [
+      "缓存与垃圾清理",
+      "残留文件扫描",
+      "释放存储空间"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「iOSCleanPro」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "ProcFlowGG": {
+    "category": "工具",
+    "summary": "「ProcFlowGG」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：ProcFlowGG",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "分屏": {
+    "category": "工具",
+    "summary": "分屏。分屏与多开工具，支持应用双开、多窗口或小窗模式。",
+    "features": [
+      "应用多开/分身",
+      "分屏与小窗",
+      "多任务处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「分屏」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "26BatteryStatus": {
+    "category": "工具",
+    "summary": "电池状态与充电管理工具，可查看电量、健康度或设置充电限制。",
+    "features": [
+      "电池状态与信息",
+      "充电管理与提醒",
+      "健康度查看"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「26BatteryStatus」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "FocusIcon": {
+    "category": "美化",
+    "summary": "壁纸与图标美化工具，提供动态壁纸、图标主题与桌面定制。",
+    "features": [
+      "动态/静态壁纸",
+      "图标与主题替换",
+      "桌面个性化"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「FocusIcon」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "AppManager": {
+    "category": "工具",
+    "summary": "文件与文档管理工具，支持浏览、编辑与整理各类文件。",
+    "features": [
+      "文件浏览与管理",
+      "文档查看编辑",
+      "分类整理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Mugunghwa": {
+    "category": "工具",
+    "summary": "「Mugunghwa」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Mugunghwa",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "虚拟定位": {
+    "category": "工具",
+    "summary": "虚拟定位工具，可模拟设备地理位置（仅供开发测试使用）。",
+    "features": [
+      "模拟地理位置",
+      "位置共享测试"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合开发与测试场景",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "iBox": {
+    "category": "工具",
+    "summary": "「iBox」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：iBox",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Minecraft我的世界": {
+    "category": "游戏",
+    "summary": "我的世界（Minecraft）是风靡全球的沙盒建造游戏，可自由探索与创造。",
+    "features": [
+      "沙盒建造与生存",
+      "多人联机",
+      "模组与地图"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合沙盒游戏爱好者",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "MilkCap一键修改": {
+    "category": "工具",
+    "summary": "「MilkCap一键修改」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：MilkCap一键修改",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "LiveContainer": {
+    "category": "AI",
+    "summary": "AI 助手应用，支持问答、写作、创作与智能对话。",
+    "features": [
+      "AI 对话问答",
+      "写作与创作辅助",
+      "智能信息处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Respring一键注销": {
+    "category": "工具",
+    "summary": "「Respring一键注销」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Respring一键注销",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollInstallerX": {
+    "category": "越狱",
+    "summary": "TrollInstallerX 是 TrollStore 安装器的增强版本，适配更多 iOS 版本与设备。",
+    "features": [
+      "安装 TrollStore",
+      "多版本适配",
+      "漏洞利用"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合适配新系统的巨魔用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "TrollFools": {
+    "category": "越狱",
+    "summary": "TrollFools 是 TrollStore 生态的注入工具，可向已安装应用注入 dylib 与 tweak。",
+    "features": [
+      "注入动态库与插件",
+      "免越狱生效",
+      "管理已注入的应用"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合 TrollStore 与越狱爱好者",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "PostBox": {
+    "category": "工具",
+    "summary": "「PostBox」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：PostBox",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "全能签": {
+    "category": "签名",
+    "summary": "全能签是功能全面的 iOS 签名工具，支持 IPA 重签、多证书与在线安装。",
+    "features": [
+      "IPA 重签名",
+      "多证书管理",
+      "在线签名安装"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合签名分发需求",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "轻松签": {
+    "category": "签名",
+    "summary": "轻松签是 iOS 签名工具，支持 IPA 签名、安装与多证书管理。",
+    "features": [
+      "IPA 签名安装",
+      "多证书管理",
+      "一键签名"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合自签应用的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "Feather": {
+    "category": "工具",
+    "summary": "「Feather」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Feather",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Relaxin": {
+    "category": "工具",
+    "summary": "「Relaxin」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Relaxin",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "心浪Xina": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「心浪Xina」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "牛磺酸Taurine": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「牛磺酸Taurine」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "unc0ver": {
+    "category": "越狱",
+    "summary": "unc0ver 是经典的 iOS 越狱工具，支持多个 iOS 版本的一键越狱。",
+    "features": [
+      "一键越狱",
+      "Cydia 与包管理",
+      "支持多版本 iOS"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合老版本 iOS 越狱用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "Fishing": {
+    "category": "工具",
+    "summary": "「Fishing」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Fishing",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "哔哩哔哩": {
+    "category": "视频",
+    "summary": "哔哩哔哩（B站）是知名的视频社区，涵盖动画、游戏、番剧、知识、生活等多元内容。",
+    "features": [
+      "番剧、国创与纪录片",
+      "UP 主视频与弹幕互动",
+      "直播与会员内容"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合二次元与多元视频爱好者",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "高德地图": {
+    "category": "地图",
+    "summary": "高德地图提供驾车、公交、步行等导航服务与实时交通信息。",
+    "features": [
+      "多方式路线规划",
+      "实时路况与限行",
+      "地点搜索"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合出行导航用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "元书输入法": {
+    "category": "输入法",
+    "summary": "元书输入法是一款中文输入法应用，提供拼音输入与个性化词库。",
+    "features": [
+      "中文拼音输入",
+      "词库与联想",
+      "个性化设置"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合中文输入场景",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "微信微商": {
+    "category": "社交",
+    "summary": "社交与通讯应用，支持消息沟通、内容分享与社交互动。",
+    "features": [
+      "即时消息沟通",
+      "内容与动态分享",
+      "社交互动"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "管替": {
+    "category": "工具",
+    "summary": "「管替」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：管替",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "61": {
+    "category": "工具",
+    "summary": "「61」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：61",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "微信QY": {
+    "category": "社交",
+    "summary": "社交与通讯应用，支持消息沟通、内容分享与社交互动。",
+    "features": [
+      "即时消息沟通",
+      "内容与动态分享",
+      "社交互动"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "微信Plus": {
+    "category": "社交",
+    "summary": "社交与通讯应用，支持消息沟通、内容分享与社交互动。",
+    "features": [
+      "即时消息沟通",
+      "内容与动态分享",
+      "社交互动"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "57": {
+    "category": "工具",
+    "summary": "「57」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：57",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "企业微信": {
+    "category": "办公",
+    "summary": "企业微信是腾讯推出的企业沟通与办公平台，可与微信互通，支持客户联系与内部协作。",
+    "features": [
+      "与微信客户互通",
+      "企业通讯录与审批",
+      "会议与文档协作"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合企业对外沟通与管理",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "TIM": {
+    "category": "社交",
+    "summary": "TIM 是腾讯面向办公场景推出的 QQ 版本，界面简洁，主打高效沟通与协作。",
+    "features": [
+      "简洁的办公向聊天界面",
+      "文档与日程协作",
+      "与 QQ 账号互通"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合轻办公沟通场景",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "汽水音乐": {
+    "category": "音乐",
+    "summary": "汽水音乐是字节跳动推出的音乐应用，主打年轻化曲库与个性化推荐。",
+    "features": [
+      "潮流曲库与推荐",
+      "短视频配乐",
+      "简洁播放体验"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合年轻音乐用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "Spotify": {
+    "category": "音乐",
+    "summary": "Spotify 是全球流媒体音乐平台，曲库海量，支持歌单与播客。",
+    "features": [
+      "海量正版音乐",
+      "个性化歌单",
+      "播客内容"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合流媒体听歌",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "Listenify": {
+    "category": "音乐",
+    "summary": "音乐播放与下载应用，提供在线听歌、本地播放与音频管理。",
+    "features": [
+      "在线/本地音乐播放",
+      "歌单与音频管理",
+      "音乐下载"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「Listenify」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "音乐下载器和播放器": {
+    "category": "音乐",
+    "summary": "音乐播放与下载应用，提供在线听歌、本地播放与音频管理。",
+    "features": [
+      "在线/本地音乐播放",
+      "歌单与音频管理",
+      "音乐下载"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「音乐下载器和播放器」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "XPTV": {
+    "category": "视频",
+    "summary": "视频播放应用，支持在线点播、本地播放与多种格式。",
+    "features": [
+      "视频点播与播放",
+      "多格式支持",
+      "播放列表与收藏"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「XPTV」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "APTV": {
+    "category": "视频",
+    "summary": "视频播放应用，支持在线点播、本地播放与多种格式。",
+    "features": [
+      "视频点播与播放",
+      "多格式支持",
+      "播放列表与收藏"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「APTV」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "VidHub": {
+    "category": "视频",
+    "summary": "视频播放应用，支持在线点播、本地播放与多种格式。",
+    "features": [
+      "视频点播与播放",
+      "多格式支持",
+      "播放列表与收藏"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「VidHub」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Infuse": {
+    "category": "视频",
+    "summary": "Infuse 是强大的视频播放器，支持多种格式与在线存储，播放体验优秀。",
+    "features": [
+      "多格式视频播放",
+      "网络存储挂载",
+      "字幕与元数据"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合本地与网络视频播放",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "foxok": {
+    "category": "工具",
+    "summary": "「foxok」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：foxok",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "DS": {
+    "category": "工具",
+    "summary": "「DS」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：DS",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Lenna": {
+    "category": "工具",
+    "summary": "「Lenna」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Lenna",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "tBox": {
+    "category": "工具",
+    "summary": "「tBox」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：tBox",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "磁力宅播放器": {
+    "category": "音乐",
+    "summary": "音乐播放与下载应用，提供在线听歌、本地播放与音频管理。",
+    "features": [
+      "在线/本地音乐播放",
+      "歌单与音频管理",
+      "音乐下载"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「磁力宅播放器」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "SenPlayer": {
+    "category": "音乐",
+    "summary": "音乐播放与下载应用，提供在线听歌、本地播放与音频管理。",
+    "features": [
+      "在线/本地音乐播放",
+      "歌单与音频管理",
+      "音乐下载"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「SenPlayer」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "iPlayer": {
+    "category": "音乐",
+    "summary": "音乐播放与下载应用，提供在线听歌、本地播放与音频管理。",
+    "features": [
+      "在线/本地音乐播放",
+      "歌单与音频管理",
+      "音乐下载"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「iPlayer」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "红果漫剧": {
+    "category": "视频",
+    "summary": "视频播放应用，支持在线点播、本地播放与多种格式。",
+    "features": [
+      "视频点播与播放",
+      "多格式支持",
+      "播放列表与收藏"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「红果漫剧」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "番茄小说": {
+    "category": "阅读",
+    "summary": "小说/漫画阅读应用，提供海量书源与舒适的阅读体验。",
+    "features": [
+      "海量书源与分类",
+      "阅读设置与书签",
+      "离线缓存"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「番茄小说」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Yomu": {
+    "category": "阅读",
+    "summary": "小说/漫画阅读应用，提供海量书源与舒适的阅读体验。",
+    "features": [
+      "海量书源与分类",
+      "阅读设置与书签",
+      "离线缓存"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「Yomu」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "万能签+【支持A12": {
+    "category": "签名",
+    "summary": "IPA 签名与安装工具，支持使用自定义证书对应用进行重签名后安装。",
+    "features": [
+      "IPA 重签名",
+      "证书与描述文件管理",
+      "应用安装与分发"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「万能签+【支持A12」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "轻松签+": {
+    "category": "签名",
+    "summary": "IPA 签名与安装工具，支持使用自定义证书对应用进行重签名后安装。",
+    "features": [
+      "IPA 重签名",
+      "证书与描述文件管理",
+      "应用安装与分发"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「轻松签+」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Forward.": {
+    "category": "工具",
+    "summary": "「Forward.」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Forward.",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Swiftgram": {
+    "category": "工具",
+    "summary": "「Swiftgram」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Swiftgram",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "伪装计算机": {
+    "category": "工具",
+    "summary": "「伪装计算机」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：伪装计算机",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "WhatsApp": {
+    "category": "社交",
+    "summary": "WhatsApp 是 Meta 旗下的即时通讯应用，支持文字、语音、视频通话与端到端加密。",
+    "features": [
+      "加密消息",
+      "语音视频通话",
+      "状态与群组"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合国际沟通用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "Pinterest": {
+    "category": "生活",
+    "summary": "Pinterest 是图片收藏与灵感发现平台，可创建画板收集感兴趣的图片。",
+    "features": [
+      "图片收藏与画板",
+      "灵感发现",
+      "购物与推荐"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合收集灵感的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "Twitch": {
+    "category": "工具",
+    "summary": "「Twitch」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Twitch",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Apollo": {
+    "category": "工具",
+    "summary": "「Apollo」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Apollo",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Threads": {
+    "category": "社交",
+    "summary": "Threads 是 Meta 推出的文字社交应用，与 Instagram 打通，主打轻对话。",
+    "features": [
+      "文字动态分享",
+      "与 Instagram 联动",
+      "兴趣社区"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合轻量社交用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "Discord": {
+    "category": "社交",
+    "summary": "Discord 是面向社区的语音、文字与视频聊天平台，广泛用于游戏与兴趣社群。",
+    "features": [
+      "语音频道与服务器",
+      "文字聊天与表情",
+      "屏幕共享"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合游戏与社群用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "ChatGPT": {
+    "category": "AI",
+    "summary": "ChatGPT 是 OpenAI 推出的 AI 对话助手，支持问答、写作、翻译与代码辅助。",
+    "features": [
+      "AI 对话问答",
+      "写作与翻译",
+      "代码与问题解决"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要 AI 辅助的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "DeepSeek": {
+    "category": "AI",
+    "summary": "DeepSeek 是深度求索推出的 AI 助手，擅长中文问答、推理与代码。",
+    "features": [
+      "中文 AI 对话",
+      "深度推理",
+      "代码与写作"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合 AI 问答与推理",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "Gemini": {
+    "category": "AI",
+    "summary": "Gemini 是 Google 推出的 AI 助手，支持多模态对话、问答与创作。",
+    "features": [
+      "AI 对话与问答",
+      "多模态理解",
+      "创作辅助"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合 AI 助手需求",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "仅支持": {
+    "category": "工具",
+    "summary": "「（仅支持」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：（仅支持",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollGames": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollGames」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "IPCCInstaller": {
+    "category": "工具",
+    "summary": "「IPCCInstaller」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：IPCCInstaller",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Santander": {
+    "category": "工具",
+    "summary": "「Santander」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Santander",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "SuperIcons": {
+    "category": "美化",
+    "summary": "壁纸与图标美化工具，提供动态壁纸、图标主题与桌面定制。",
+    "features": [
+      "动态/静态壁纸",
+      "图标与主题替换",
+      "桌面个性化"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「SuperIcons」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Reveil": {
+    "category": "工具",
+    "summary": "「Reveil」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Reveil",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "RebootTools": {
+    "category": "工具",
+    "summary": "「RebootTools」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：RebootTools",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "ResolutionSetter修改分辨率": {
+    "category": "工具",
+    "summary": "「ResolutionSetter修改分辨率」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：ResolutionSetter修改分辨率",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "和平已适应新版本": {
+    "category": "工具",
+    "summary": "应用版本管理/降级工具，可安装或切换到 App 的历史版本。",
+    "features": [
+      "安装应用历史版本",
+      "版本管理",
+      "兼容旧版本需求"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「和平已适应新版本」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollHelper64e": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollHelper64e」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollHelper": {
+    "category": "越狱",
+    "summary": "TrollHelper 是巨魔生态的辅助工具，提供安装与管理相关功能。",
+    "features": [
+      "辅助安装",
+      "环境检测",
+      "巨魔工具集成"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合 TrollStore 用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "NSKSignInstall": {
+    "category": "签名",
+    "summary": "IPA 签名与安装工具，支持使用自定义证书对应用进行重签名后安装。",
+    "features": [
+      "IPA 重签名",
+      "证书与描述文件管理",
+      "应用安装与分发"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「NSKSignInstall」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "ESign": {
+    "category": "签名",
+    "summary": "ESign 是 iOS 应用签名工具，可对 IPA 进行重签名与安装。",
+    "features": [
+      "IPA 重签名",
+      "证书管理",
+      "应用安装"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合开发者与签名需求用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "ESign+": {
+    "category": "签名",
+    "summary": "IPA 签名与安装工具，支持使用自定义证书对应用进行重签名后安装。",
+    "features": [
+      "IPA 重签名",
+      "证书与描述文件管理",
+      "应用安装与分发"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「ESign+」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "活字印刷免授权版": {
+    "category": "工具",
+    "summary": "「活字印刷免授权版」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：活字印刷免授权版",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "roothide": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「roothide」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "QUIC": {
+    "category": "网络",
+    "summary": "网络工具，提供代理配置、网络测速、流量监控或连接管理。",
+    "features": [
+      "网络配置与代理",
+      "测速与流量监控",
+      "连接管理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「QUIC」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "CellularInfo": {
+    "category": "网络",
+    "summary": "网络工具，提供代理配置、网络测速、流量监控或连接管理。",
+    "features": [
+      "网络配置与代理",
+      "测速与流量监控",
+      "连接管理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「CellularInfo」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "3106": {
+    "category": "工具",
+    "summary": "「3106」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：3106",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "InjectWe": {
+    "category": "工具",
+    "summary": "「InjectWe」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：InjectWe",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "MiniWatts": {
+    "category": "工具",
+    "summary": "电池状态与充电管理工具，可查看电量、健康度或设置充电限制。",
+    "features": [
+      "电池状态与信息",
+      "充电管理与提醒",
+      "健康度查看"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「MiniWatts」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "AirBeep": {
+    "category": "AI",
+    "summary": "AI 助手应用，支持问答、写作、创作与智能对话。",
+    "features": [
+      "AI 对话问答",
+      "写作与创作辅助",
+      "智能信息处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "airbeep": {
+    "category": "AI",
+    "summary": "AI 助手应用，支持问答、写作、创作与智能对话。",
+    "features": [
+      "AI 对话问答",
+      "写作与创作辅助",
+      "智能信息处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Husk": {
+    "category": "工具",
+    "summary": "「Husk(iOS运行安卓应用)」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Husk(iOS运行安卓应用)",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "微博": {
+    "category": "资讯",
+    "summary": "微博是新浪推出的社交媒体平台，可关注热点、明星与达人，发布短内容互动。",
+    "features": [
+      "热点热搜与话题",
+      "关注大V与媒体",
+      "图文视频发布与互动"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合追热点与关注公众人物的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "WQFiles": {
+    "category": "工具",
+    "summary": "文件与文档管理工具，支持浏览、编辑与整理各类文件。",
+    "features": [
+      "文件浏览与管理",
+      "文档查看编辑",
+      "分类整理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Regitela": {
+    "category": "工具",
+    "summary": "「Regitela」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Regitela",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "GestaltX": {
+    "category": "工具",
+    "summary": "「GestaltX」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：GestaltX",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "聊天记录迁移": {
+    "category": "社交",
+    "summary": "社交与通讯应用，支持消息沟通、内容分享与社交互动。",
+    "features": [
+      "即时消息沟通",
+      "内容与动态分享",
+      "社交互动"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "开幕Camlo动态壁纸": {
+    "category": "美化",
+    "summary": "壁纸与图标美化工具，提供动态壁纸、图标主题与桌面定制。",
+    "features": [
+      "动态/静态壁纸",
+      "图标与主题替换",
+      "桌面个性化"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「开幕Camlo动态壁纸」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "ALink": {
+    "category": "工具",
+    "summary": "「ALink」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：ALink",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "ForceDuo": {
+    "category": "工具",
+    "summary": "「ForceDuo」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：ForceDuo",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Reloc": {
+    "category": "工具",
+    "summary": "「Reloc」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Reloc",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "玻璃助手": {
+    "category": "AI",
+    "summary": "AI 助手应用，支持问答、写作、创作与智能对话。",
+    "features": [
+      "AI 对话问答",
+      "写作与创作辅助",
+      "智能信息处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "大师兄": {
+    "category": "工具",
+    "summary": "「大师兄」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：大师兄",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "大侠立志传": {
+    "category": "游戏",
+    "summary": "游戏应用，提供休闲或竞技娱乐体验。",
+    "features": [
+      "游戏娱乐",
+      "关卡与任务",
+      "社交互动"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "讯飞输入法": {
+    "category": "输入法",
+    "summary": "讯飞输入法以语音识别见长，支持方言识别、拼音与手写输入。",
+    "features": [
+      "精准语音输入",
+      "方言识别",
+      "拼音手写与皮肤"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合语音输入用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "樱花动漫": {
+    "category": "视频",
+    "summary": "视频播放应用，支持在线点播、本地播放与多种格式。",
+    "features": [
+      "视频点播与播放",
+      "多格式支持",
+      "播放列表与收藏"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「樱花动漫」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "熊猫吃短信": {
+    "category": "工具",
+    "summary": "「熊猫吃短信」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：熊猫吃短信",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "阿里巴巴": {
+    "category": "工具",
+    "summary": "「阿里巴巴」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：阿里巴巴",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "水态簿": {
+    "category": "工具",
+    "summary": "「水态簿」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：水态簿",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Fila": {
+    "category": "工具",
+    "summary": "「Fila」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Fila",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "cymusic": {
+    "category": "音乐",
+    "summary": "音乐播放与下载应用，提供在线听歌、本地播放与音频管理。",
+    "features": [
+      "在线/本地音乐播放",
+      "歌单与音频管理",
+      "音乐下载"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「cymusic」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "黄柚水印": {
+    "category": "工具",
+    "summary": "图像与扫描工具，支持截图、文字识别、水印处理或拍摄增强。",
+    "features": [
+      "截图与长图",
+      "OCR 识别",
+      "图像编辑处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "BatteryInfo": {
+    "category": "工具",
+    "summary": "电池状态与充电管理工具，可查看电量、健康度或设置充电限制。",
+    "features": [
+      "电池状态与信息",
+      "充电管理与提醒",
+      "健康度查看"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「BatteryInfo」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "网易云音乐": {
+    "category": "音乐",
+    "summary": "网易云音乐是一款主打歌单与社区氛围的音乐播放应用，拥有海量曲库与个性化推荐。",
+    "features": [
+      "海量曲库与高清音质",
+      "个性歌单与每日推荐",
+      "乐评与音乐社区"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合爱听歌与看乐评的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "CarWithin": {
+    "category": "工具",
+    "summary": "「CarWithin」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：CarWithin",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "WPS": {
+    "category": "办公",
+    "summary": "WPS Office 是金山办公推出的移动办公套件，支持文档、表格、PPT 的查看与编辑。",
+    "features": [
+      "文档/表格/PPT 编辑",
+      "PDF 阅读与转换",
+      "云文档同步"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合移动办公用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "今日头条": {
+    "category": "资讯",
+    "summary": "今日头条是一款基于兴趣推荐的新闻资讯应用，聚合图文、视频与热点内容。",
+    "features": [
+      "个性化兴趣推荐",
+      "图文与短视频资讯",
+      "热点追踪与评论互动"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合碎片化阅读资讯的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "剪映国外版": {
+    "category": "工具",
+    "summary": "「剪映国外版」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：剪映国外版",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Shadowrocket": {
+    "category": "网络",
+    "summary": "Shadowrocket 是 iOS 上知名的网络代理工具，支持多种协议配置。",
+    "features": [
+      "多协议代理配置",
+      "规则与分流",
+      "流量统计"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合网络代理配置用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "Facet": {
+    "category": "工具",
+    "summary": "「Facet」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Facet",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Erosion": {
+    "category": "工具",
+    "summary": "「Erosion」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Erosion",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "快手极速版": {
+    "category": "社交",
+    "summary": "社交与通讯应用，支持消息沟通、内容分享与社交互动。",
+    "features": [
+      "即时消息沟通",
+      "内容与动态分享",
+      "社交互动"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "燃烧的蔬菜4": {
+    "category": "游戏",
+    "summary": "游戏应用，提供休闲或竞技娱乐体验。",
+    "features": [
+      "游戏娱乐",
+      "关卡与任务",
+      "社交互动"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "DumpDecrypter": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「DumpDecrypter」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "FilzaSlop": {
+    "category": "工具",
+    "summary": "「FilzaSlop」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：FilzaSlop",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Unsharp": {
+    "category": "工具",
+    "summary": "「Unsharp」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Unsharp",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "狐猴浏览器": {
+    "category": "工具",
+    "summary": "「狐猴浏览器」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：狐猴浏览器",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Uni": {
+    "category": "工具",
+    "summary": "「Uni」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Uni",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollCM触摸轨迹": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollCM触摸轨迹」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollLEDs": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollLEDs」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "百度网盘": {
+    "category": "工具",
+    "summary": "百度网盘是云存储服务应用，支持文件备份、分享与在线预览。",
+    "features": [
+      "云端存储与备份",
+      "文件分享与转存",
+      "在线预览与播放"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合大文件存储与分享",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "Uiharux": {
+    "category": "工具",
+    "summary": "「Uiharux」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Uiharux",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "提取App": {
+    "category": "工具",
+    "summary": "「提取App」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：提取App",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Doodle": {
+    "category": "工具",
+    "summary": "「Doodle」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Doodle",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Alook": {
+    "category": "工具",
+    "summary": "「Alook」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Alook",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "酷安": {
+    "category": "工具",
+    "summary": "「酷安」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：酷安",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "SimpleLive直播聚合": {
+    "category": "工具",
+    "summary": "「SimpleLive直播聚合」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：SimpleLive直播聚合",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "蛋花小说": {
+    "category": "阅读",
+    "summary": "小说/漫画阅读应用，提供海量书源与舒适的阅读体验。",
+    "features": [
+      "海量书源与分类",
+      "阅读设置与书签",
+      "离线缓存"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「蛋花小说」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "AppStorePlus": {
+    "category": "越狱",
+    "summary": "AppStore++ 类工具，支持下载与安装 App 的历史版本。",
+    "features": [
+      "应用版本降级",
+      "历史版本下载"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合应用降级需求",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "AnimationSpeed": {
+    "category": "网络",
+    "summary": "网络工具，提供代理配置、网络测速、流量监控或连接管理。",
+    "features": [
+      "网络配置与代理",
+      "测速与流量监控",
+      "连接管理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「AnimationSpeed」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "AudioRecorder": {
+    "category": "音乐",
+    "summary": "音乐播放与下载应用，提供在线听歌、本地播放与音频管理。",
+    "features": [
+      "在线/本地音乐播放",
+      "歌单与音频管理",
+      "音乐下载"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「AudioRecorder」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Blossom": {
+    "category": "工具",
+    "summary": "「Blossom」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Blossom",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "iMemScan": {
+    "category": "工具",
+    "summary": "图像与扫描工具，支持截图、文字识别、水印处理或拍摄增强。",
+    "features": [
+      "截图与长图",
+      "OCR 识别",
+      "图像编辑处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollSIMSwitcher": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollSIMSwitcher」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollVNC": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollVNC」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "ProKnockout": {
+    "category": "创作",
+    "summary": "ProKnockout 是图片编辑与抠图工具，支持人像抠图、修图与拼图。",
+    "features": [
+      "智能抠图",
+      "图片编辑",
+      "拼图与海报"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合图片处理用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "GTA：Vice": {
+    "category": "游戏",
+    "summary": "游戏应用，提供休闲或竞技娱乐体验。",
+    "features": [
+      "游戏娱乐",
+      "关卡与任务",
+      "社交互动"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "CyanideX": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「CyanideX」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "DJ多多": {
+    "category": "工具",
+    "summary": "「DJ多多」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：DJ多多",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "LiveContainer+SideStore": {
+    "category": "AI",
+    "summary": "AI 助手应用，支持问答、写作、创作与智能对话。",
+    "features": [
+      "AI 对话问答",
+      "写作与创作辅助",
+      "智能信息处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "mdc0": {
+    "category": "工具",
+    "summary": "「mdc0」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：mdc0",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "AirliftSilence": {
+    "category": "AI",
+    "summary": "AI 助手应用，支持问答、写作、创作与智能对话。",
+    "features": [
+      "AI 对话问答",
+      "写作与创作辅助",
+      "智能信息处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "AlDente": {
+    "category": "工具",
+    "summary": "「AlDente」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：AlDente",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "DebManager": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「DebManager」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "CopyLog": {
+    "category": "工具",
+    "summary": "「CopyLog」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：CopyLog",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "GestaltEdit": {
+    "category": "工具",
+    "summary": "「GestaltEdit」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：GestaltEdit",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "mdcX": {
+    "category": "工具",
+    "summary": "「mdcX」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：mdcX",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Repo4Tweak": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「Repo4Tweak」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollAppDuplicator": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollAppDuplicator」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "一键注销": {
+    "category": "工具",
+    "summary": "「一键注销」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：一键注销",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollInstallerMDC": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollInstallerMDC」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollStarTE": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollStarTE」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "一键修改": {
+    "category": "工具",
+    "summary": "「一键修改」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：一键修改",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "twoyi": {
+    "category": "工具",
+    "summary": "分屏与多开工具，支持应用双开、多窗口或小窗模式。",
+    "features": [
+      "应用多开/分身",
+      "分屏与小窗",
+      "多任务处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「twoyi」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "AI": {
+    "category": "AI",
+    "summary": "AI。AI 助手应用，支持问答、写作、创作与智能对话。",
+    "features": [
+      "AI 对话问答",
+      "写作与创作辅助",
+      "智能信息处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TIM官替": {
+    "category": "工具",
+    "summary": "「TIM官替」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：TIM官替",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "剪映国际版": {
+    "category": "工具",
+    "summary": "「剪映国际版（解除pro）」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：剪映国际版（解除pro）",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "迅雷": {
+    "category": "下载",
+    "summary": "迅雷是老牌下载工具，支持资源高速下载与云盘服务。",
+    "features": [
+      "高速下载加速",
+      "磁力/BT 任务",
+      "云盘与离线下载"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合下载资源的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "AirTroller": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「AirTroller」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Grok": {
+    "category": "AI",
+    "summary": "Grok 是 xAI 推出的 AI 助手，接入 X 平台，支持实时信息与幽默对话。",
+    "features": [
+      "AI 对话",
+      "实时信息",
+      "创意回答"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合 AI 助手需求",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "VidList": {
+    "category": "视频",
+    "summary": "视频播放应用，支持在线点播、本地播放与多种格式。",
+    "features": [
+      "视频点播与播放",
+      "多格式支持",
+      "播放列表与收藏"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「VidList」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "WQManager": {
+    "category": "工具",
+    "summary": "文件与文档管理工具，支持浏览、编辑与整理各类文件。",
+    "features": [
+      "文件浏览与管理",
+      "文档查看编辑",
+      "分类整理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "EnsWilde": {
+    "category": "工具",
+    "summary": "「EnsWilde」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：EnsWilde",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "CellularInfo蜂窝数据信息": {
+    "category": "网络",
+    "summary": "网络工具，提供代理配置、网络测速、流量监控或连接管理。",
+    "features": [
+      "网络配置与代理",
+      "测速与流量监控",
+      "连接管理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「CellularInfo蜂窝数据信息」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Henge": {
+    "category": "工具",
+    "summary": "「Henge」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Henge",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "再安装": {
+    "category": "工具",
+    "summary": "「再安装」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：再安装",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "酷狗概念版": {
+    "category": "工具",
+    "summary": "「酷狗概念版」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：酷狗概念版",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "JitterbugLite": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「JitterbugLite」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "CarMovie": {
+    "category": "视频",
+    "summary": "视频播放应用，支持在线点播、本地播放与多种格式。",
+    "features": [
+      "视频点播与播放",
+      "多格式支持",
+      "播放列表与收藏"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「CarMovie」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "djay": {
+    "category": "工具",
+    "summary": "「djay」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：djay",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "经纬有方": {
+    "category": "工具",
+    "summary": "「经纬有方」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：经纬有方",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "BattLab": {
+    "category": "工具",
+    "summary": "「BattLab」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：BattLab",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "SideInstaller": {
+    "category": "工具",
+    "summary": "「SideInstaller」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：SideInstaller",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Legizmo": {
+    "category": "越狱",
+    "summary": "Legizmo 是让旧设备在较新 iOS 上使用 Apple Watch 配对等功能的工具。",
+    "features": [
+      "Apple Watch 配对",
+      "跨版本功能支持"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合旧设备搭配新手表的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "batteried": {
+    "category": "工具",
+    "summary": "「batteried」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：batteried",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "prefs": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「prefs」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "ClearResidue": {
+    "category": "工具",
+    "summary": "系统清理工具，用于清理缓存、垃圾文件与残留数据。",
+    "features": [
+      "缓存与垃圾清理",
+      "残留文件扫描",
+      "释放存储空间"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「ClearResidue」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Derootifier转无根": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「Derootifier转无根」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "ImmortalizerTS": {
+    "category": "工具",
+    "summary": "「ImmortalizerTS」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：ImmortalizerTS",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "InjectWeChat": {
+    "category": "AI",
+    "summary": "AI 助手应用，支持问答、写作、创作与智能对话。",
+    "features": [
+      "AI 对话问答",
+      "写作与创作辅助",
+      "智能信息处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "NoCameraSound": {
+    "category": "工具",
+    "summary": "图像与扫描工具，支持截图、文字识别、水印处理或拍摄增强。",
+    "features": [
+      "截图与长图",
+      "OCR 识别",
+      "图像编辑处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "PerfScan": {
+    "category": "工具",
+    "summary": "图像与扫描工具，支持截图、文字识别、水印处理或拍摄增强。",
+    "features": [
+      "截图与长图",
+      "OCR 识别",
+      "图像编辑处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "purekfd": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「purekfd」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "RingTonesManager": {
+    "category": "工具",
+    "summary": "铃声与来电管理工具，支持自定义铃声、来电识别与通话增强。",
+    "features": [
+      "自定义来电铃声",
+      "来电识别与拦截",
+      "通话体验增强"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「RingTonesManager」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "schemeshare": {
+    "category": "工具",
+    "summary": "「schemeshare」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：schemeshare",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "RespringApp": {
+    "category": "工具",
+    "summary": "「RespringApp」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：RespringApp",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Serotonin": {
+    "category": "越狱",
+    "summary": "Serotonin 是 iOS 越狱注入工具，通过 TrollStore 为应用注入 tweak。",
+    "features": [
+      "插件注入",
+      "免越狱 tweak",
+      "与 TrollStore 配合"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合越狱插件用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "org.resonance.store": {
+    "category": "工具",
+    "summary": "「org.resonance.store」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：org.resonance.store",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollClear": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollClear」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollMisaka": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollMisaka」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollWatcherlite": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「TrollWatcherlite」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Wi": {
+    "category": "工具",
+    "summary": "「Wi」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Wi",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "WQToolkit": {
+    "category": "工具",
+    "summary": "「WQToolkit」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：WQToolkit",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "XTools": {
+    "category": "工具",
+    "summary": "「XTools」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：XTools",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Tips": {
+    "category": "工具",
+    "summary": "「Tips」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Tips",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "EnableQUIC": {
+    "category": "网络",
+    "summary": "网络工具，提供代理配置、网络测速、流量监控或连接管理。",
+    "features": [
+      "网络配置与代理",
+      "测速与流量监控",
+      "连接管理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「EnableQUIC」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "巨魔分屏": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「巨魔分屏」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "蓝牙开关": {
+    "category": "工具",
+    "summary": "快捷蓝牙开关工具，一键控制蓝牙状态。",
+    "features": [
+      "快捷开关蓝牙",
+      "状态栏快捷操作"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要快速切换蓝牙的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "脱壳降级工具": {
+    "category": "工具",
+    "summary": "应用版本管理/降级工具，可安装或切换到 App 的历史版本。",
+    "features": [
+      "安装应用历史版本",
+      "版本管理",
+      "兼容旧版本需求"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「脱壳降级工具」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "网络测速": {
+    "category": "工具",
+    "summary": "网络测速工具，可测试当前网络的下载、上传速度与延迟。",
+    "features": [
+      "下载/上传测速",
+      "延迟与丢包测试",
+      "网络信息查看"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合检测网络质量",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "铃声管理": {
+    "category": "工具",
+    "summary": "铃声与来电管理工具，支持自定义铃声、来电识别与通话增强。",
+    "features": [
+      "自定义来电铃声",
+      "来电识别与拦截",
+      "通话体验增强"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「铃声管理」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "a": {
+    "category": "工具",
+    "summary": "「a」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：a",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Bili": {
+    "category": "视频",
+    "summary": "哔哩哔哩国际版/第三方客户端，可浏览 B 站视频、番剧与弹幕内容。",
+    "features": [
+      "视频与番剧浏览",
+      "弹幕互动",
+      "轻量第三方体验"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合海外访问 B 站内容的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "小米计算器": {
+    "category": "效率",
+    "summary": "日常效率工具，用于记录、记账、计算或时间管理。",
+    "features": [
+      "记录与管理",
+      "快捷高效",
+      "日常实用"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "应用锁": {
+    "category": "工具",
+    "summary": "「应用锁」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：应用锁",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "解析抖音无水印视频": {
+    "category": "视频",
+    "summary": "视频播放应用，支持在线点播、本地播放与多种格式。",
+    "features": [
+      "视频点播与播放",
+      "多格式支持",
+      "播放列表与收藏"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「解析抖音无水印视频」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "AdGuard": {
+    "category": "工具",
+    "summary": "AdGuard 是广告拦截与隐私保护工具，可拦截应用与浏览器广告。",
+    "features": [
+      "广告拦截",
+      "隐私保护",
+      "过滤规则"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合去广告与隐私用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "ProCCD": {
+    "category": "工具",
+    "summary": "「ProCCD」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：ProCCD",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "PoPo日记": {
+    "category": "效率",
+    "summary": "日常效率工具，用于记录、记账、计算或时间管理。",
+    "features": [
+      "记录与管理",
+      "快捷高效",
+      "日常实用"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "天天计算器": {
+    "category": "效率",
+    "summary": "日常效率工具，用于记录、记账、计算或时间管理。",
+    "features": [
+      "记录与管理",
+      "快捷高效",
+      "日常实用"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "威锋": {
+    "category": "工具",
+    "summary": "「威锋」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：威锋",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "拦截猫": {
+    "category": "工具",
+    "summary": "「拦截猫」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：拦截猫",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "小象超市": {
+    "category": "工具",
+    "summary": "「小象超市」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：小象超市",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "拒之": {
+    "category": "工具",
+    "summary": "「拒之」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：拒之",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "滚动截屏Pro": {
+    "category": "工具",
+    "summary": "滚动截屏工具，支持长页面完整截图与图片编辑。",
+    "features": [
+      "长截屏拼接",
+      "截屏编辑与标注",
+      "图片保存分享"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要长图截图的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "百度贴吧": {
+    "category": "社交",
+    "summary": "社交与通讯应用，支持消息沟通、内容分享与社交互动。",
+    "features": [
+      "即时消息沟通",
+      "内容与动态分享",
+      "社交互动"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "盒马": {
+    "category": "工具",
+    "summary": "「盒马」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：盒马",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "美颜相机": {
+    "category": "工具",
+    "summary": "图像与扫描工具，支持截图、文字识别、水印处理或拍摄增强。",
+    "features": [
+      "截图与长图",
+      "OCR 识别",
+      "图像编辑处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "知乎": {
+    "category": "资讯",
+    "summary": "知乎是中文问答社区，汇聚各领域专业回答与深度文章，可提问、回答与收藏。",
+    "features": [
+      "高质量问答与专栏",
+      "盐选内容与电子书",
+      "话题讨论与关注"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合深度阅读与知识分享的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "腾讯新闻": {
+    "category": "工具",
+    "summary": "「腾讯新闻」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：腾讯新闻",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "超级应用锁": {
+    "category": "工具",
+    "summary": "「超级应用锁」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：超级应用锁",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "钉钉": {
+    "category": "办公",
+    "summary": "钉钉是阿里巴巴推出的企业协同办公平台，支持打卡、审批、群聊与视频会议。",
+    "features": [
+      "考勤打卡与审批",
+      "组织通讯录",
+      "视频会议与钉钉文档"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合企业团队协作",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "LocalDevVPN": {
+    "category": "网络",
+    "summary": "网络工具，提供代理配置、网络测速、流量监控或连接管理。",
+    "features": [
+      "网络配置与代理",
+      "测速与流量监控",
+      "连接管理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「LocalDevVPN」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "AdGuardPro": {
+    "category": "工具",
+    "summary": "「AdGuardPro」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：AdGuardPro",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Picsart": {
+    "category": "创作",
+    "summary": "Picsart 是功能丰富的照片与视频编辑应用，提供海量特效与模板。",
+    "features": [
+      "照片编辑与特效",
+      "拼贴与模板",
+      "绘画工具"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合创意图片编辑",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "Stash": {
+    "category": "网络",
+    "summary": "网络工具，提供代理配置、网络测速、流量监控或连接管理。",
+    "features": [
+      "网络配置与代理",
+      "测速与流量监控",
+      "连接管理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「Stash」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "王者荣耀视距": {
+    "category": "游戏",
+    "summary": "游戏应用，提供休闲或竞技娱乐体验。",
+    "features": [
+      "游戏娱乐",
+      "关卡与任务",
+      "社交互动"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "1.1.1.1": {
+    "category": "工具",
+    "summary": "「1.1.1.1」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：1.1.1.1",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "快连": {
+    "category": "工具",
+    "summary": "「快连」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：快连",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TulingX": {
+    "category": "工具",
+    "summary": "「TulingX」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：TulingX",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "AssppPro": {
+    "category": "工具",
+    "summary": "「AssppPro」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：AssppPro",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "爱啪思道AssppPro改版": {
+    "category": "工具",
+    "summary": "「爱啪思道AssppPro改版」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：爱啪思道AssppPro改版",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollDecrypt": {
+    "category": "越狱",
+    "summary": "TrollDecrypt 是 IPA 砸壳工具，可解密 App Store 应用便于分析与修改。",
+    "features": [
+      "应用砸壳解密",
+      "导出可读 IPA",
+      "越狱/TrollStore 环境"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合应用分析与逆向爱好者",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "Filos": {
+    "category": "工具",
+    "summary": "「Filos」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Filos",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Nugget": {
+    "category": "越狱",
+    "summary": "Nugget 是 iOS 个性化工具，支持修改系统外观、字体、壁纸与各种视觉选项。",
+    "features": [
+      "系统外观定制",
+      "字体与壁纸修改",
+      "免越狱部分功能"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合深度美化用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "BlackHole": {
+    "category": "工具",
+    "summary": "「BlackHole」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：BlackHole",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "洛雪音乐": {
+    "category": "音乐",
+    "summary": "音乐播放与下载应用，提供在线听歌、本地播放与音频管理。",
+    "features": [
+      "在线/本地音乐播放",
+      "歌单与音频管理",
+      "音乐下载"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「洛雪音乐」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "墨迹天气": {
+    "category": "天气",
+    "summary": "墨迹天气是天气查询应用，提供实时天气、预报与空气质量信息。",
+    "features": [
+      "实时天气与预报",
+      "空气质量与生活指数",
+      "灾害预警"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合关注天气的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "笔趣书阁": {
+    "category": "阅读",
+    "summary": "小说/漫画阅读应用，提供海量书源与舒适的阅读体验。",
+    "features": [
+      "海量书源与分类",
+      "阅读设置与书签",
+      "离线缓存"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「笔趣书阁」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "今日水印相机": {
+    "category": "工具",
+    "summary": "图像与扫描工具，支持截图、文字识别、水印处理或拍摄增强。",
+    "features": [
+      "截图与长图",
+      "OCR 识别",
+      "图像编辑处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "抖音pro": {
+    "category": "社交",
+    "summary": "社交与通讯应用，支持消息沟通、内容分享与社交互动。",
+    "features": [
+      "即时消息沟通",
+      "内容与动态分享",
+      "社交互动"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "小账本": {
+    "category": "效率",
+    "summary": "日常效率工具，用于记录、记账、计算或时间管理。",
+    "features": [
+      "记录与管理",
+      "快捷高效",
+      "日常实用"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "剪映": {
+    "category": "创作",
+    "summary": "剪映是字节跳动推出的视频剪辑工具，操作简单，功能强大，适合短视频创作。",
+    "features": [
+      "视频剪辑与拼接",
+      "字幕、贴纸与特效",
+      "一键成片模板"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合短视频创作者",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "闲鱼分身": {
+    "category": "工具",
+    "summary": "分屏与多开工具，支持应用双开、多窗口或小窗模式。",
+    "features": [
+      "应用多开/分身",
+      "分屏与小窗",
+      "多任务处理"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「闲鱼分身」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "网易云音乐Pro": {
+    "category": "音乐",
+    "summary": "音乐播放与下载应用，提供在线听歌、本地播放与音频管理。",
+    "features": [
+      "在线/本地音乐播放",
+      "歌单与音频管理",
+      "音乐下载"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「网易云音乐Pro」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "植物大战僵尸杂交版": {
+    "category": "游戏",
+    "summary": "植物大战僵尸杂交版是经典塔防游戏的玩家改版，加入杂交植物玩法。",
+    "features": [
+      "塔防策略",
+      "杂交植物新玩法",
+      "关卡挑战"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合塔防游戏爱好者",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "巨魔": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「巨魔」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Asspp应用降级": {
+    "category": "工具",
+    "summary": "应用版本管理/降级工具，可安装或切换到 App 的历史版本。",
+    "features": [
+      "安装应用历史版本",
+      "版本管理",
+      "兼容旧版本需求"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「Asspp应用降级」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Xina2.kfd.": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「Xina2.kfd.」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Taurine.": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「Taurine.」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "清除残留": {
+    "category": "工具",
+    "summary": "系统清理工具，用于清理缓存、垃圾文件与残留数据。",
+    "features": [
+      "缓存与垃圾清理",
+      "残留文件扫描",
+      "释放存储空间"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「清除残留」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TS": {
+    "category": "工具",
+    "summary": "「TS」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：TS",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Shu": {
+    "category": "工具",
+    "summary": "「Shu」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Shu",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "PureKFD": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「PureKFD」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Cowabunga": {
+    "category": "越狱",
+    "summary": "Cowabunga 是一款 iOS 系统美化工具，可自定义控制中心、主题、图标与系统外观。",
+    "features": [
+      "系统界面美化",
+      "控制中心自定义",
+      "主题与图标"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合喜欢个性化 iOS 的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "NathanLR": {
+    "category": "工具",
+    "summary": "「NathanLR」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：NathanLR",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Chimera": {
+    "category": "越狱",
+    "summary": "Chimera 是 iOS 12 时代的越狱工具，提供稳定越狱与包管理。",
+    "features": [
+      "iOS 12 越狱",
+      "Chimera 商店",
+      "稳定越狱环境"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合 iOS 12 设备用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "彩虹氛围灯": {
+    "category": "游戏",
+    "summary": "游戏应用，提供休闲或竞技娱乐体验。",
+    "features": [
+      "游戏娱乐",
+      "关卡与任务",
+      "社交互动"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "TrollInstaller": {
+    "category": "越狱",
+    "summary": "TrollInstaller 是 TrollStore 安装器，利用漏洞在支持的 iOS 版本上安装巨魔商店。",
+    "features": [
+      "一键安装 TrollStore",
+      "漏洞利用",
+      "支持特定 iOS 版本"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合想安装巨魔商店的用户",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "respringapp一键注销": {
+    "category": "工具",
+    "summary": "「respringapp一键注销」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：respringapp一键注销",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Coda": {
+    "category": "工具",
+    "summary": "「Coda」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Coda",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "SlayTheSpire2": {
+    "category": "游戏",
+    "summary": "杀戮尖塔2 是热门策略卡牌肉鸽游戏的续作，构筑卡组挑战地牢。",
+    "features": [
+      "卡牌构筑",
+      "肉鸽随机",
+      "策略战斗"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合卡牌策略玩家",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "Pocket": {
+    "category": "工具",
+    "summary": "「Pocket」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Pocket",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "me.baba.trollwatcher.lite": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「me.baba.trollwatcher.lite」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Fugu15": {
+    "category": "越狱",
+    "summary": "Fugu15 是面向 iOS 15 的越狱开发工具，支持 A12+ 设备的越狱研究。",
+    "features": [
+      "iOS 15 越狱",
+      "A12+ 支持",
+      "开发者导向"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合越狱研究者",
+    "aiGenerated": false,
+    "source": "curated"
+  },
+  "RootHide": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「RootHide」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Odyssey": {
+    "category": "越狱",
+    "summary": "面向 iOS 越狱与 TrollStore 生态的工具，用于系统定制、插件注入、应用管理或环境配置。",
+    "features": [
+      "越狱/TrollStore 环境辅助",
+      "系统与应用管理",
+      "适合越狱与折腾用户"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合需要「Odyssey」相关功能的用户。",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "Locus": {
+    "category": "工具",
+    "summary": "「Locus」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：Locus",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "MemModify江湖修改器": {
+    "category": "工具",
+    "summary": "「MemModify江湖修改器」是一款 iOS 应用，提供相关功能与服务。",
+    "features": [
+      "应用名称：MemModify江湖修改器",
+      "来自公开网盘资源",
+      "具体功能以应用内说明为准"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "微信w": {
+    "category": "社交",
+    "summary": "社交与通讯应用，支持消息沟通、内容分享与社交互动。",
+    "features": [
+      "即时消息沟通",
+      "内容与动态分享",
+      "社交互动"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "定位类应用请遵守平台规则",
+    "aiGenerated": true,
+    "source": "rule"
+  },
+  "酷我音乐": {
+    "category": "音乐",
+    "summary": "酷我音乐是在线音乐应用，提供歌曲、广播、有声书与 MV 内容。",
+    "features": [
+      "在线音乐与电台",
+      "有声书与广播",
+      "无损音质"
+    ],
+    "whatsnew": "版本更新，优化体验并修复已知问题。",
+    "suitable": "适合综合音频娱乐用户",
+    "aiGenerated": false,
+    "source": "curated"
+  }
+}
