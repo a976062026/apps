@@ -1,4 +1,6384 @@
 {
+  "/其他资源/03/抖音_41.6.0_多功能插件.ipa": {
+    "file": "270f0b67.png",
+    "name": "抖音",
+    "source": "源1"
+  },
+  "/其他资源/03": {
+    "file": "270f0b67.png",
+    "name": "抖音",
+    "source": "源1"
+  },
+  "/ipa资源/破姐应用⑤/朗文家_3.6.03.ipa": {
+    "file": "59487e72.png",
+    "name": "朗文家",
+    "source": "源1"
+  },
+  "/ipa资源/破姐应用⑤": {
+    "file": "59487e72.png",
+    "name": "朗文家",
+    "source": "源1"
+  },
+  "/ipa资源/破姐应用②/DocumentsPro_8.13.ipa": {
+    "file": "1012f483.png",
+    "name": "DocumentsPro",
+    "source": "源1"
+  },
+  "/ipa资源/破姐应用②": {
+    "file": "1012f483.png",
+    "name": "DocumentsPro",
+    "source": "源1"
+  },
+  "/ipa资源/破姐应用③/支付宝_10.7.36_步数.ipa": {
+    "file": "57a184ba.png",
+    "name": "支付宝",
+    "source": "源1"
+  },
+  "/ipa资源/破姐应用③": {
+    "file": "57a184ba.png",
+    "name": "支付宝",
+    "source": "源1"
+  },
+  "/ipa资源/破姐应用④/闲鱼_7.24.50_去广告.ipa": {
+    "file": "170a78bc.png",
+    "name": "闲鱼",
+    "source": "源1"
+  },
+  "/ipa资源/破姐应用④": {
+    "file": "170a78bc.png",
+    "name": "闲鱼",
+    "source": "源1"
+  },
+  "/ipa资源/破姐应用①/挖财记账_7.1.0破解会员.ipa": {
+    "file": "c9ac173e.png",
+    "name": "挖财记账",
+    "source": "源1"
+  },
+  "/ipa资源/破姐应用①": {
+    "file": "c9ac173e.png",
+    "name": "挖财记账",
+    "source": "源1"
+  },
+  "/ipa资源/破姐应用⑥/BiliBili哔哩国际_6.8.0_BBB0.3 .ipa": {
+    "file": "7d64c72f.png",
+    "name": "BiliBili哔哩国际",
+    "source": "源1"
+  },
+  "/ipa资源/破姐应用⑥": {
+    "file": "7d64c72f.png",
+    "name": "BiliBili哔哩国际",
+    "source": "源1"
+  },
+  "/ipa资源/纯净砸壳/雷电云手机.ipa": {
+    "file": "90b3eb68.png",
+    "name": "雷电云手机",
+    "source": "源1"
+  },
+  "/ipa资源/纯净砸壳": {
+    "file": "90b3eb68.png",
+    "name": "雷电云手机",
+    "source": "源1"
+  },
+  "/ipa资源/YouTube/YouTube_21.42.4_YTLPlus6.0b2_iOS17.0+.ipa": {
+    "file": "889b0cf1.png",
+    "name": "YouTube",
+    "source": "源1"
+  },
+  "/ipa资源/YouTube": {
+    "file": "889b0cf1.png",
+    "name": "YouTube",
+    "source": "源1"
+  },
+  "/ipa资源/抖音/抖音_41.5.0_折腾版1213.ipa": {
+    "file": "ceac469e.png",
+    "name": "抖音",
+    "source": "源1"
+  },
+  "/ipa资源/抖音": {
+    "file": "ceac469e.png",
+    "name": "抖音",
+    "source": "源1"
+  },
+  "/ipa资源/小说听书/红果短剧_7.4.7_Plus.ipa": {
+    "file": "c328f544.png",
+    "name": "红果短剧",
+    "source": "源1"
+  },
+  "/ipa资源/小说听书": {
+    "file": "c328f544.png",
+    "name": "红果短剧",
+    "source": "源1"
+  },
+  "/ipa资源/TikTok/TikTok_47.4.0_A+R.ipa": {
+    "file": "de9d6eaf.png",
+    "name": "TikTok",
+    "source": "源1"
+  },
+  "/ipa资源/TikTok": {
+    "file": "de9d6eaf.png",
+    "name": "TikTok",
+    "source": "源1"
+  },
+  "/ipa资源/X（推特）/X_Twitter_12.35_NFX7.2.ipa": {
+    "file": "994cc7d6.png",
+    "name": "X",
+    "source": "源1"
+  },
+  "/ipa资源/X（推特）": {
+    "file": "994cc7d6.png",
+    "name": "X",
+    "source": "源1"
+  },
+  "/ipa资源/小红书/小红书_9.58.1_红薯液态1.8 .ipa": {
+    "file": "dafed10b.png",
+    "name": "小红书",
+    "source": "源1"
+  },
+  "/ipa资源/小红书": {
+    "file": "dafed10b.png",
+    "name": "小红书",
+    "source": "源1"
+  },
+  "/微信专区/微信砸壳/微信_8.0.81.ipa": {
+    "file": "0132aada.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/微信专区/微信砸壳": {
+    "file": "0132aada.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/ipa资源/游戏娱乐/英雄大亨@小昕Crack_2.3.0.ipa": {
+    "file": "7ebbeceb.png",
+    "name": "英雄大亨@小昕Crack",
+    "source": "源1"
+  },
+  "/ipa资源/游戏娱乐": {
+    "file": "7ebbeceb.png",
+    "name": "英雄大亨@小昕Crack",
+    "source": "源1"
+  },
+  "/ipa资源/音乐/随心K（1.20.18）.ipa": {
+    "file": "6cf4d59b.png",
+    "name": "随心K（",
+    "source": "源1"
+  },
+  "/ipa资源/音乐": {
+    "file": "6cf4d59b.png",
+    "name": "随心K（",
+    "source": "源1"
+  },
+  "/ipa资源/作图工具/screenshotx（带壳截图App）.ipa": {
+    "file": "9e0f5e39.png",
+    "name": "screenshotx（带壳截图App）",
+    "source": "源1"
+  },
+  "/ipa资源/作图工具": {
+    "file": "9e0f5e39.png",
+    "name": "screenshotx（带壳截图App）",
+    "source": "源1"
+  },
+  "/ipa资源/misaka（15.0-16.7.2）/misaka-v8.1.0.ipa": {
+    "file": "9ad467b0.png",
+    "name": "misaka",
+    "source": "源1"
+  },
+  "/ipa资源/misaka（15.0-16.7.2）": {
+    "file": "9ad467b0.png",
+    "name": "misaka",
+    "source": "源1"
+  },
+  "/ipa资源/Instagram/Instagram_452_Ryuk145_iOS16.3+.ipa": {
+    "file": "e669d5e1.png",
+    "name": "Instagram",
+    "source": "源1"
+  },
+  "/ipa资源/Instagram": {
+    "file": "e669d5e1.png",
+    "name": "Instagram",
+    "source": "源1"
+  },
+  "/巨魔专区/SuperVIP8.4.5.ipa": {
+    "file": "bfe9353d.png",
+    "name": "SuperVIP",
+    "source": "源1"
+  },
+  "/巨魔专区": {
+    "file": "bfe9353d.png",
+    "name": "SuperVIP",
+    "source": "源1"
+  },
+  "/ipa资源/QQ/QQ_9.3.85_折腾版 .ipa": {
+    "file": "85f58756.png",
+    "name": "QQ",
+    "source": "源1"
+  },
+  "/ipa资源/QQ": {
+    "file": "85f58756.png",
+    "name": "QQ",
+    "source": "源1"
+  },
+  "/ipa资源/快手/快手_14.11.20_赛博版 .ipa": {
+    "file": "d9d0e5b9.png",
+    "name": "快手",
+    "source": "源1"
+  },
+  "/ipa资源/快手": {
+    "file": "d9d0e5b9.png",
+    "name": "快手",
+    "source": "源1"
+  },
+  "/ipa资源/soul/SOUL_6.34.0_解锁私聊限制防撤回.ipa": {
+    "file": "b2717655.png",
+    "name": "SOUL",
+    "source": "源1"
+  },
+  "/ipa资源/soul": {
+    "file": "b2717655.png",
+    "name": "SOUL",
+    "source": "源1"
+  },
+  "/ipa资源/其他工具/IPA下载器_1.2.ipa": {
+    "file": "0604b86e.png",
+    "name": "IPA下载器",
+    "source": "源1"
+  },
+  "/ipa资源/其他工具": {
+    "file": "0604b86e.png",
+    "name": "IPA下载器",
+    "source": "源1"
+  },
+  "/ipa资源/高德地图/高德_16.23.1_TC.ipa": {
+    "file": "9c42ea6b.png",
+    "name": "高德",
+    "source": "源1"
+  },
+  "/ipa资源/高德地图": {
+    "file": "9c42ea6b.png",
+    "name": "高德",
+    "source": "源1"
+  },
+  "/ipa资源/free/橘汁ys_1.1.8去广告 首页点击考点专练 下拉找到备考随手记 输入jz666666 点击保存 大退重新打开即可.ipa": {
+    "file": "86a2ff27.png",
+    "name": "橘汁ys",
+    "source": "源1"
+  },
+  "/ipa资源/free": {
+    "file": "86a2ff27.png",
+    "name": "橘汁ys",
+    "source": "源1"
+  },
+  "/巨魔专区/代理工具/Shad_2.2.90.ipa": {
+    "file": "ca62d4ba.png",
+    "name": "Shad",
+    "source": "源1"
+  },
+  "/巨魔专区/代理工具": {
+    "file": "ca62d4ba.png",
+    "name": "Shad",
+    "source": "源1"
+  },
+  "/巨魔专区/砸壳工具/AppDump3/AppsDump3_4.0.9.tipa": {
+    "file": "076240d3.png",
+    "name": "AppsDump3",
+    "source": "源1"
+  },
+  "/巨魔专区/砸壳工具/AppDump3": {
+    "file": "076240d3.png",
+    "name": "AppsDump3",
+    "source": "源1"
+  },
+  "/巨魔专区/状态栏/Helium_3.2.5.tipa": {
+    "file": "e17a0e63.png",
+    "name": "Helium",
+    "source": "源1"
+  },
+  "/巨魔专区/状态栏": {
+    "file": "e17a0e63.png",
+    "name": "Helium",
+    "source": "源1"
+  },
+  "/ipa资源/百度地图/百度地图_21.20.30_TC.ipa": {
+    "file": "2cce018d.png",
+    "name": "百度地图",
+    "source": "源1"
+  },
+  "/ipa资源/百度地图": {
+    "file": "2cce018d.png",
+    "name": "百度地图",
+    "source": "源1"
+  },
+  "/巨魔专区/科学上网/番石榴_无限重置两天.ipa": {
+    "file": "30365fb5.png",
+    "name": "番石榴",
+    "source": "源1"
+  },
+  "/巨魔专区/科学上网": {
+    "file": "30365fb5.png",
+    "name": "番石榴",
+    "source": "源1"
+  },
+  "/ipa资源/视频剪辑/小影_9.9.0_破解VIP.ipa": {
+    "file": "7924baa7.png",
+    "name": "小影",
+    "source": "源1"
+  },
+  "/ipa资源/视频剪辑": {
+    "file": "7924baa7.png",
+    "name": "小影",
+    "source": "源1"
+  },
+  "/ipa资源/lara（iOS16.0-26.0.1）/lara_0.2-0528中文版_解密来了.ipa": {
+    "file": "970c996f.png",
+    "name": "lara",
+    "source": "源1"
+  },
+  "/ipa资源/lara（iOS16.0-26.0.1）": {
+    "file": "970c996f.png",
+    "name": "lara",
+    "source": "源1"
+  },
+  "/巨魔专区/降级工具/AppStorePlus应用降级_2.3.6-1.tipa": {
+    "file": "6ce8e3e1.png",
+    "name": "AppStorePlus应用降级",
+    "source": "源1"
+  },
+  "/巨魔专区/降级工具": {
+    "file": "6ce8e3e1.png",
+    "name": "AppStorePlus应用降级",
+    "source": "源1"
+  },
+  "/ipa资源/Telegram/Telegram_13.5_Lead204fix .ipa": {
+    "file": "c8ee140a.png",
+    "name": "Telegram",
+    "source": "源1"
+  },
+  "/ipa资源/Telegram": {
+    "file": "c8ee140a.png",
+    "name": "Telegram",
+    "source": "源1"
+  },
+  "/ipa资源/下载deb提取dylib/Debs_7.1.ipa": {
+    "file": "bab7ea0e.png",
+    "name": "Debs",
+    "source": "源1"
+  },
+  "/ipa资源/下载deb提取dylib": {
+    "file": "bab7ea0e.png",
+    "name": "Debs",
+    "source": "源1"
+  },
+  "/ipa资源/隐藏dock和小横条和文件夹背景/dirtyZero_1.4中文版.ipa": {
+    "file": "40098699.png",
+    "name": "dirtyZero",
+    "source": "源1"
+  },
+  "/ipa资源/隐藏dock和小横条和文件夹背景": {
+    "file": "40098699.png",
+    "name": "dirtyZero",
+    "source": "源1"
+  },
+  "/巨魔专区/王者视距/王者视距_S45.ipa": {
+    "file": "94de217e.png",
+    "name": "王者视距",
+    "source": "源1"
+  },
+  "/巨魔专区/王者视距": {
+    "file": "94de217e.png",
+    "name": "王者视距",
+    "source": "源1"
+  },
+  "/巨魔专区/下载deb提取dylib/Deb提取_3.1.ipa": {
+    "file": "8274e327.png",
+    "name": "Deb提取",
+    "source": "源1"
+  },
+  "/巨魔专区/下载deb提取dylib": {
+    "file": "8274e327.png",
+    "name": "Deb提取",
+    "source": "源1"
+  },
+  "/巨魔专区/电话助手/CallAssist_TrollStore17_103.tipa": {
+    "file": "9748845c.png",
+    "name": "CallAssist",
+    "source": "源1"
+  },
+  "/巨魔专区/电话助手": {
+    "file": "9748845c.png",
+    "name": "CallAssist",
+    "source": "源1"
+  },
+  "/ipa资源/降级APP/iPadn-2.3.4-unsigned.ipa": {
+    "file": "55a388be.png",
+    "name": "iPadn",
+    "source": "源1"
+  },
+  "/ipa资源/降级APP": {
+    "file": "55a388be.png",
+    "name": "iPadn",
+    "source": "源1"
+  },
+  "/巨魔专区/虚拟定位/ShadowLoc_2.8.0_虚拟位置.tipa": {
+    "file": "e24e2e76.png",
+    "name": "ShadowLoc",
+    "source": "源1"
+  },
+  "/巨魔专区/虚拟定位": {
+    "file": "e24e2e76.png",
+    "name": "ShadowLoc",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔2安装工具/Picasso_v3.1.ipa": {
+    "file": "5e902a6e.png",
+    "name": "Picasso",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔2安装工具": {
+    "file": "5e902a6e.png",
+    "name": "Picasso",
+    "source": "源1"
+  },
+  "/ipa资源/皮皮虾/皮皮虾_4.9.0_图层103.ipa": {
+    "file": "89739d81.png",
+    "name": "皮皮虾",
+    "source": "源1"
+  },
+  "/ipa资源/皮皮虾": {
+    "file": "89739d81.png",
+    "name": "皮皮虾",
+    "source": "源1"
+  },
+  "/巨魔专区/提取car文件/CarApp_4.0_TrollStore.tipa": {
+    "file": "e6682db3.png",
+    "name": "CarApp",
+    "source": "源1"
+  },
+  "/巨魔专区/提取car文件": {
+    "file": "e6682db3.png",
+    "name": "CarApp",
+    "source": "源1"
+  },
+  "/巨魔专区/隐藏dock和小横条和文件夹背景/iDevice_ZH-1.ipa": {
+    "file": "532dee42.png",
+    "name": "iDevice",
+    "source": "源1"
+  },
+  "/巨魔专区/隐藏dock和小横条和文件夹背景": {
+    "file": "532dee42.png",
+    "name": "iDevice",
+    "source": "源1"
+  },
+  "/巨魔专区/砸壳工具/TrollDecrypt/TrollDecrypt巨魔砸壳_1.2.tipa": {
+    "file": "d7c3b542.png",
+    "name": "TrollDecrypt巨魔砸壳",
+    "source": "源1"
+  },
+  "/巨魔专区/砸壳工具/TrollDecrypt": {
+    "file": "d7c3b542.png",
+    "name": "TrollDecrypt巨魔砸壳",
+    "source": "源1"
+  },
+  "/ipa资源/全局高刷/全局高刷120hz_1.1.2.ipa": {
+    "file": "a4be4eb6.png",
+    "name": "全局高刷120hz",
+    "source": "源1"
+  },
+  "/ipa资源/全局高刷": {
+    "file": "a4be4eb6.png",
+    "name": "全局高刷120hz",
+    "source": "源1"
+  },
+  "/ipa资源/签名工具/LCSign-1.6-2.ipa": {
+    "file": "681b1e53.png",
+    "name": "LCSign",
+    "source": "源1"
+  },
+  "/ipa资源/签名工具": {
+    "file": "681b1e53.png",
+    "name": "LCSign",
+    "source": "源1"
+  },
+  "/ipa资源/奶牛（15-15.7.1  16-16.1.2）/CowabungaV10.10.ipa": {
+    "file": "40e0a6bc.png",
+    "name": "CowabungaV",
+    "source": "源1"
+  },
+  "/ipa资源/奶牛（15-15.7.1  16-16.1.2）": {
+    "file": "40e0a6bc.png",
+    "name": "CowabungaV",
+    "source": "源1"
+  },
+  "/ipa资源/不限制/Blacklist_1.0_修复证书闪退或不再可用.ipa": {
+    "file": "228d5f9a.png",
+    "name": "Blacklist",
+    "source": "源1"
+  },
+  "/ipa资源/不限制": {
+    "file": "228d5f9a.png",
+    "name": "Blacklist",
+    "source": "源1"
+  },
+  "/巨魔专区/悬浮网速/TrollSpeed（网速悬浮）_2.0-13.tipa": {
+    "file": "749557f6.png",
+    "name": "TrollSpeed（网速悬浮）",
+    "source": "源1"
+  },
+  "/巨魔专区/悬浮网速": {
+    "file": "749557f6.png",
+    "name": "TrollSpeed（网速悬浮）",
+    "source": "源1"
+  },
+  "/巨魔专区/输入法内购/搜狗输入法_12.10.1_20250526_233536.ipa": {
+    "file": "02eafd13.png",
+    "name": "搜狗输入法",
+    "source": "源1"
+  },
+  "/巨魔专区/输入法内购": {
+    "file": "02eafd13.png",
+    "name": "搜狗输入法",
+    "source": "源1"
+  },
+  "/巨魔专区/IPCC/IPCC Replacer/IPCC Replacer巨魔版3.0.7.tipa": {
+    "file": "f230c379.png",
+    "name": "IPCC",
+    "source": "源1"
+  },
+  "/巨魔专区/IPCC/IPCC Replacer": {
+    "file": "f230c379.png",
+    "name": "IPCC",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔真后台/真后台ImmortalizerTS_1.0b.tipa": {
+    "file": "65a708f5.png",
+    "name": "真后台ImmortalizerTS",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔真后台": {
+    "file": "65a708f5.png",
+    "name": "真后台ImmortalizerTS",
+    "source": "源1"
+  },
+  "/ipa资源/cyanide（iOS17.0-18.7.1  26.0-26.0.1）/Cyanide-1.2.24.ipa": {
+    "file": "7c5c9712.png",
+    "name": "Cyanide",
+    "source": "源1"
+  },
+  "/ipa资源/cyanide（iOS17.0-18.7.1  26.0-26.0.1）": {
+    "file": "7c5c9712.png",
+    "name": "Cyanide",
+    "source": "源1"
+  },
+  "/ipa资源/Filza（iOS17.0-26.0.1）/FilzaJailedDS_2.2.ipa": {
+    "file": "43b030fd.png",
+    "name": "FilzaJailedDS",
+    "source": "源1"
+  },
+  "/ipa资源/Filza（iOS17.0-26.0.1）": {
+    "file": "43b030fd.png",
+    "name": "FilzaJailedDS",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔小扫把/法克工具箱 v1.8.4.tipa": {
+    "file": "0b295e13.png",
+    "name": "法克工具箱",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔小扫把": {
+    "file": "0b295e13.png",
+    "name": "法克工具箱",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔版分屏/[官方]巨魔分屏_免费版2038年到期.tipa": {
+    "file": "ea0ca2d9.png",
+    "name": "[官方]巨魔分屏",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔版分屏": {
+    "file": "ea0ca2d9.png",
+    "name": "[官方]巨魔分屏",
+    "source": "源1"
+  },
+  "/巨魔专区/电池充电保护/ChargeLimiter_1.6.tipa": {
+    "file": "3301b5b5.png",
+    "name": "ChargeLimiter",
+    "source": "源1"
+  },
+  "/巨魔专区/电池充电保护": {
+    "file": "3301b5b5.png",
+    "name": "ChargeLimiter",
+    "source": "源1"
+  },
+  "/巨魔专区/砸壳工具/全权限砸壳/DumpDecrypter砸壳_1.4-9-2.tipa": {
+    "file": "1593984f.png",
+    "name": "DumpDecrypter砸壳",
+    "source": "源1"
+  },
+  "/巨魔专区/砸壳工具/全权限砸壳": {
+    "file": "1593984f.png",
+    "name": "DumpDecrypter砸壳",
+    "source": "源1"
+  },
+  "/ipa资源/应用降级（iOS17.0-18.7.1  26.0-26.0.1）/应用降级_1.0.11.ipa": {
+    "file": "7014cea4.png",
+    "name": "应用降级",
+    "source": "源1"
+  },
+  "/ipa资源/应用降级（iOS17.0-18.7.1  26.0-26.0.1）": {
+    "file": "7014cea4.png",
+    "name": "应用降级",
+    "source": "源1"
+  },
+  "/巨魔专区/NFC读取写入（不支持加密）/TrollNFC_1.2-657.tipa": {
+    "file": "eb0b620f.png",
+    "name": "TrollNFC",
+    "source": "源1"
+  },
+  "/巨魔专区/NFC读取写入（不支持加密）": {
+    "file": "eb0b620f.png",
+    "name": "TrollNFC",
+    "source": "源1"
+  },
+  "/巨魔专区/屏蔽系统更新/OTADisabler_1.2.0.tipa": {
+    "file": "1e487d88.png",
+    "name": "OTADisabler",
+    "source": "源1"
+  },
+  "/巨魔专区/屏蔽系统更新": {
+    "file": "1e487d88.png",
+    "name": "OTADisabler",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔2版全能签+/改权限/全能签+_20250529_112632.ipa": {
+    "file": "8a383221.png",
+    "name": "全能签+",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔2版全能签+/改权限": {
+    "file": "8a383221.png",
+    "name": "全能签+",
+    "source": "源1"
+  },
+  "/巨魔专区/触摸轨迹/TrollCM_1.1.4.tipa": {
+    "file": "dc3f9b06.png",
+    "name": "TrollCM",
+    "source": "源1"
+  },
+  "/巨魔专区/触摸轨迹": {
+    "file": "dc3f9b06.png",
+    "name": "TrollCM",
+    "source": "源1"
+  },
+  "/ipa资源/whatsapp/‎WhatsApp多开_26.32.75.ipa": {
+    "file": "168356dc.png",
+    "name": "‎WhatsApp多开",
+    "source": "源1"
+  },
+  "/ipa资源/whatsapp": {
+    "file": "168356dc.png",
+    "name": "‎WhatsApp多开",
+    "source": "源1"
+  },
+  "/ipa资源/支付宝/支付宝_12.12.12_收能量.ipa": {
+    "file": "cd3909ca.png",
+    "name": "支付宝",
+    "source": "源1"
+  },
+  "/ipa资源/支付宝": {
+    "file": "cd3909ca.png",
+    "name": "支付宝",
+    "source": "源1"
+  },
+  "/ipa资源/分屏（iOS17.0-18.7.1  26.0-26.0.1）/MultiWin-1.0.2.ipa": {
+    "file": "6a531035.png",
+    "name": "MultiWin",
+    "source": "源1"
+  },
+  "/ipa资源/分屏（iOS17.0-18.7.1  26.0-26.0.1）": {
+    "file": "6a531035.png",
+    "name": "MultiWin",
+    "source": "源1"
+  },
+  "/ipa资源/kfun修改器（iOS17.0-18.7.1  26.0-26.0.1）/kfun-zeroxjf_1.0.13-0514中文版.ipa": {
+    "file": "11f10022.png",
+    "name": "kfun",
+    "source": "源1"
+  },
+  "/ipa资源/kfun修改器（iOS17.0-18.7.1  26.0-26.0.1）": {
+    "file": "11f10022.png",
+    "name": "kfun",
+    "source": "源1"
+  },
+  "/ipa资源/淘宝/淘宝_10.36.0注入优惠券及比价.ipa": {
+    "file": "c24daa3e.png",
+    "name": "淘宝",
+    "source": "源1"
+  },
+  "/ipa资源/淘宝": {
+    "file": "c24daa3e.png",
+    "name": "淘宝",
+    "source": "源1"
+  },
+  "/巨魔专区/Filza破解完整版/Filza_5.0.1_破解版.ipa": {
+    "file": "e1eb4f83.png",
+    "name": "Filza",
+    "source": "源1"
+  },
+  "/巨魔专区/Filza破解完整版": {
+    "file": "e1eb4f83.png",
+    "name": "Filza",
+    "source": "源1"
+  },
+  "/巨魔专区/灵动岛美化/LingDongGG3.00.ipa": {
+    "file": "f17ad544.png",
+    "name": "LingDongGG",
+    "source": "源1"
+  },
+  "/巨魔专区/灵动岛美化": {
+    "file": "f17ad544.png",
+    "name": "LingDongGG",
+    "source": "源1"
+  },
+  "/巨魔专区/快捷跳转应用工具/TrollOpen_free_1.4.0.ipa": {
+    "file": "8f7411c1.png",
+    "name": "TrollOpen",
+    "source": "源1"
+  },
+  "/巨魔专区/快捷跳转应用工具": {
+    "file": "8f7411c1.png",
+    "name": "TrollOpen",
+    "source": "源1"
+  },
+  "/巨魔专区/图标库/图标库2.3.ipa": {
+    "file": "f7d01452.png",
+    "name": "图标库",
+    "source": "源1"
+  },
+  "/巨魔专区/图标库": {
+    "file": "f7d01452.png",
+    "name": "图标库",
+    "source": "源1"
+  },
+  "/巨魔专区/H5GG/H5GG_7.9_画中画版_巨魔2.tipa": {
+    "file": "5be7cff9.png",
+    "name": "H5GG",
+    "source": "源1"
+  },
+  "/巨魔专区/H5GG": {
+    "file": "5be7cff9.png",
+    "name": "H5GG",
+    "source": "源1"
+  },
+  "/巨魔专区/妙写/WriteNowLite_1.9.3.tipa": {
+    "file": "39e75310.png",
+    "name": "WriteNowLite",
+    "source": "源1"
+  },
+  "/巨魔专区/妙写": {
+    "file": "39e75310.png",
+    "name": "WriteNowLite",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔剪贴板/剪切板CopyLog_1.7_汉化.tipa": {
+    "file": "c72bdb19.png",
+    "name": "剪切板CopyLog",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔剪贴板": {
+    "file": "c72bdb19.png",
+    "name": "剪切板CopyLog",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔清除残留/Residue_1.1.tipa": {
+    "file": "9c1ef26e.png",
+    "name": "Residue",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔清除残留": {
+    "file": "9c1ef26e.png",
+    "name": "Residue",
+    "source": "源1"
+  },
+  "/巨魔专区/手表配对/Zomigle/Zomigle_beta_手表配对.tipa": {
+    "file": "0583e268.png",
+    "name": "Zomigle",
+    "source": "源1"
+  },
+  "/巨魔专区/手表配对/Zomigle": {
+    "file": "0583e268.png",
+    "name": "Zomigle",
+    "source": "源1"
+  },
+  "/巨魔专区/新文件管理器Fila/新文件管理Fila_0.2.0_签名版.ipa": {
+    "file": "83dc3b67.png",
+    "name": "新文件管理Fila",
+    "source": "源1"
+  },
+  "/巨魔专区/新文件管理器Fila": {
+    "file": "83dc3b67.png",
+    "name": "新文件管理Fila",
+    "source": "源1"
+  },
+  "/巨魔专区/蜂窝切换器/蜂窝切换器_1.2.tipa": {
+    "file": "76c6ec9d.png",
+    "name": "蜂窝切换器",
+    "source": "源1"
+  },
+  "/巨魔专区/蜂窝切换器": {
+    "file": "76c6ec9d.png",
+    "name": "蜂窝切换器",
+    "source": "源1"
+  },
+  "/ipa资源/网速显示（支持iOS 16.x iOS17.0-18.6 iOS 26.0-26.0.1）/DarkSpeed_1.0-1.ipa": {
+    "file": "97945138.png",
+    "name": "DarkSpeed",
+    "source": "源1"
+  },
+  "/ipa资源/网速显示（支持iOS 16.x iOS17.0-18.6 iOS 26.0-26.0.1）": {
+    "file": "97945138.png",
+    "name": "DarkSpeed",
+    "source": "源1"
+  },
+  "/ipa资源/小车投屏壁纸（iOS17.0-18.7.1  26.0-26.0.1）/CarWall_1.6-修复版.ipa": {
+    "file": "9e435225.png",
+    "name": "CarWall",
+    "source": "源1"
+  },
+  "/ipa资源/小车投屏壁纸（iOS17.0-18.7.1  26.0-26.0.1）": {
+    "file": "9e435225.png",
+    "name": "CarWall",
+    "source": "源1"
+  },
+  "/ipa资源/Tonedit（iOS17.0-18.7.1  26.0-26.0.1）/Tonedit_1.4.0.ipa": {
+    "file": "80fc53a8.png",
+    "name": "Tonedit",
+    "source": "源1"
+  },
+  "/ipa资源/Tonedit（iOS17.0-18.7.1  26.0-26.0.1）": {
+    "file": "80fc53a8.png",
+    "name": "Tonedit",
+    "source": "源1"
+  },
+  "/ipa资源/Fontfix（iOS17.0-18.7.1  26.0-26.0.1）/Fontfix_1.8.1.ipa": {
+    "file": "fa83fe4d.png",
+    "name": "Fontfix",
+    "source": "源1"
+  },
+  "/ipa资源/Fontfix（iOS17.0-18.7.1  26.0-26.0.1）": {
+    "file": "fa83fe4d.png",
+    "name": "Fontfix",
+    "source": "源1"
+  },
+  "/ipa资源/Cyanide（iOS17.0-18.7.1 26.0-26.0.1）/Cyanide_1.0.26_汉化.ipa": {
+    "file": "4118ab84.png",
+    "name": "Cyanide",
+    "source": "源1"
+  },
+  "/ipa资源/Cyanide（iOS17.0-18.7.1 26.0-26.0.1）": {
+    "file": "4118ab84.png",
+    "name": "Cyanide",
+    "source": "源1"
+  },
+  "/ipa资源/清理缓存工具（iOS17.0-18.7.1 iOS26.0-26.0.1）/Fastclean_1.6-安全版本.ipa": {
+    "file": "2c7e3499.png",
+    "name": "Fastclean",
+    "source": "源1"
+  },
+  "/ipa资源/清理缓存工具（iOS17.0-18.7.1 iOS26.0-26.0.1）": {
+    "file": "2c7e3499.png",
+    "name": "Fastclean",
+    "source": "源1"
+  },
+  "/ipa资源/宝宝巴士/宝宝巴士_8.7.32_Pro.ipa": {
+    "file": "3d739235.png",
+    "name": "宝宝巴士",
+    "source": "源1"
+  },
+  "/ipa资源/宝宝巴士": {
+    "file": "3d739235.png",
+    "name": "宝宝巴士",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔安装工具（iOS15.7.2-15.8.x）/TrollInstallerDark_1.0.ipa": {
+    "file": "67a71588.png",
+    "name": "TrollInstallerDark",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔安装工具（iOS15.7.2-15.8.x）": {
+    "file": "67a71588.png",
+    "name": "TrollInstallerDark",
+    "source": "源1"
+  },
+  "/巨魔专区/17.0安装巨魔（无需电脑）/FilzaJailed_2.1.ipa": {
+    "file": "60209ef0.png",
+    "name": "FilzaJailed",
+    "source": "源1"
+  },
+  "/巨魔专区/17.0安装巨魔（无需电脑）": {
+    "file": "60209ef0.png",
+    "name": "FilzaJailed",
+    "source": "源1"
+  },
+  "/巨魔专区/Apps Manager/AppsManager_1.8.3_支持巨魔2.ipa": {
+    "file": "c72e9949.png",
+    "name": "AppsManager",
+    "source": "源1"
+  },
+  "/巨魔专区/Apps Manager": {
+    "file": "c72e9949.png",
+    "name": "AppsManager",
+    "source": "源1"
+  },
+  "/巨魔专区/区域截图/TrollAgent_1.4.ipa": {
+    "file": "bd6eece3.png",
+    "name": "TrollAgent",
+    "source": "源1"
+  },
+  "/巨魔专区/区域截图": {
+    "file": "bd6eece3.png",
+    "name": "TrollAgent",
+    "source": "源1"
+  },
+  "/巨魔专区/插件开发工具/TrollHaper插件开发工具.ipa": {
+    "file": "feee7e9c.png",
+    "name": "TrollHaper插件开发工具",
+    "source": "源1"
+  },
+  "/巨魔专区/插件开发工具": {
+    "file": "feee7e9c.png",
+    "name": "TrollHaper插件开发工具",
+    "source": "源1"
+  },
+  "/巨魔专区/ui动画加速/iOSspeed3.0正式版.tipa": {
+    "file": "c77360f4.png",
+    "name": "iOSspeed",
+    "source": "源1"
+  },
+  "/巨魔专区/ui动画加速": {
+    "file": "c77360f4.png",
+    "name": "iOSspeed",
+    "source": "源1"
+  },
+  "/巨魔专区/QPE助手（卡贴机专用）/QPEhelper-1.1-cracked.ipa": {
+    "file": "5a57ceb2.png",
+    "name": "QPEhelper",
+    "source": "源1"
+  },
+  "/巨魔专区/QPE助手（卡贴机专用）": {
+    "file": "5a57ceb2.png",
+    "name": "QPEhelper",
+    "source": "源1"
+  },
+  "/巨魔专区/iGBA游戏模拟器/iGBA_1.0.9_去广告.ipa": {
+    "file": "7d5646ba.png",
+    "name": "iGBA",
+    "source": "源1"
+  },
+  "/巨魔专区/iGBA游戏模拟器": {
+    "file": "7d5646ba.png",
+    "name": "iGBA",
+    "source": "源1"
+  },
+  "/巨魔专区/通话录音/NiceCaller_1.0.1.1（需付费）.ipa": {
+    "file": "199d11be.png",
+    "name": "NiceCaller",
+    "source": "源1"
+  },
+  "/巨魔专区/通话录音": {
+    "file": "199d11be.png",
+    "name": "NiceCaller",
+    "source": "源1"
+  },
+  "/巨魔专区/Delta游戏模拟器/Delta_1.5_Feng汉化版.ipa": {
+    "file": "c39240f8.png",
+    "name": "Delta",
+    "source": "源1"
+  },
+  "/巨魔专区/Delta游戏模拟器": {
+    "file": "c39240f8.png",
+    "name": "Delta",
+    "source": "源1"
+  },
+  "/巨魔专区/铃声助手/RingTonesManager铃声助手_1.1-4.ipa": {
+    "file": "e8949881.png",
+    "name": "RingTonesManager铃声助手",
+    "source": "源1"
+  },
+  "/巨魔专区/铃声助手": {
+    "file": "e8949881.png",
+    "name": "RingTonesManager铃声助手",
+    "source": "源1"
+  },
+  "/屏蔽系统/iOS15.0-18.7.1 26.0-26.0.1（不支持iPhone17）/MuteOTA_2.4.ipa": {
+    "file": "d4186c3f.png",
+    "name": "MuteOTA",
+    "source": "源1"
+  },
+  "/屏蔽系统/iOS15.0-18.7.1 26.0-26.0.1（不支持iPhone17）": {
+    "file": "d4186c3f.png",
+    "name": "MuteOTA",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8076/WeChat_8076_官替_免费版_v918.ipa": {
+    "file": "cb970656.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8076": {
+    "file": "cb970656.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8070/WeChat_8070_官替_免费版_v917.ipa": {
+    "file": "bd9cbec9.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8070": {
+    "file": "bd9cbec9.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8062/WeChat_8062_mm_(自签只支持开发证书)_免费版_v917.ipa": {
+    "file": "c9dc71ba.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8062": {
+    "file": "c9dc71ba.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8069/WeChat_8069_mm_(自签只支持开发证书)_免费版_v917.ipa": {
+    "file": "c6b39448.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8069": {
+    "file": "c6b39448.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8050/WeChat_8050_mm_(自签只支持开发证书)_免费版_v917.ipa": {
+    "file": "8f9d17f8.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8050": {
+    "file": "8f9d17f8.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8052/WeChat_8052_qy_免费版_v917.ipa": {
+    "file": "505e59c4.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8052": {
+    "file": "505e59c4.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8049/WeChat_8049_mm_(自签只支持开发证书)_免费版_v917.ipa": {
+    "file": "be1d86cc.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8049": {
+    "file": "be1d86cc.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8056/WeChat_8056_官替_免费版_v917.ipa": {
+    "file": "3baafe59.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8056": {
+    "file": "3baafe59.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8051/WeChat_8051_官替_免费版_v917.ipa": {
+    "file": "3010d64f.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8051": {
+    "file": "3010d64f.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8071/WeChat_8071_mm_(自签只支持开发证书)_免费版_v917.ipa": {
+    "file": "732d4ef6.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8071": {
+    "file": "732d4ef6.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8058/WeChat_8058_mm_(自签只支持开发证书)_免费版_v917.ipa": {
+    "file": "676e6408.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8058": {
+    "file": "676e6408.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8055/WeChat_8055_mm_(自签只支持开发证书)_免费版_v917.ipa": {
+    "file": "d67fe782.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8055": {
+    "file": "d67fe782.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8068/WeChat_8068_官替_免费版_v917.ipa": {
+    "file": "883e069b.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8068": {
+    "file": "883e069b.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8053/WeChat_8053_wx_免费版_v917.ipa": {
+    "file": "655c9d6d.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8053": {
+    "file": "655c9d6d.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8066/WeChat_8066_wx_免费版_v917.ipa": {
+    "file": "e8bc6fb1.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8066": {
+    "file": "e8bc6fb1.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8063/WeChat_8063_官替_免费版_v917.ipa": {
+    "file": "7ca3de91.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8063": {
+    "file": "7ca3de91.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8065/WeChat_8065_mm_(自签只支持开发证书)_免费版_v917.ipa": {
+    "file": "5acaee40.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8065": {
+    "file": "5acaee40.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8072/WeChat_8072_qy_免费版_v917.ipa": {
+    "file": "30dfe840.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8072": {
+    "file": "30dfe840.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8060/WeChat_8060_wx_免费版_v917.ipa": {
+    "file": "c27e59a5.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8060": {
+    "file": "c27e59a5.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8057/WeChat_8057_官替_免费版_v917.ipa": {
+    "file": "3dfd065b.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8057": {
+    "file": "3dfd065b.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8061/WeChat_8061_mm_(自签只支持开发证书)_免费版_v917.ipa": {
+    "file": "eee24838.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8061": {
+    "file": "eee24838.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8074/WeChat_8074_qy_免费版_v917.ipa": {
+    "file": "92f49a44.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8074": {
+    "file": "92f49a44.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8073/WeChat_8073_wx_免费版_v917.ipa": {
+    "file": "45de2be9.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8073": {
+    "file": "45de2be9.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8075/WeChat_8075_官替_免费版_v917.ipa": {
+    "file": "c936e6d3.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8075": {
+    "file": "c936e6d3.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8067/WeChat_8067_官替_免费版_v917.ipa": {
+    "file": "85ebfe99.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8067": {
+    "file": "85ebfe99.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8054/WeChat_8054_mm_(自签只支持开发证书)_免费版_v917.ipa": {
+    "file": "fb85be00.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8054": {
+    "file": "fb85be00.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8059/WeChat_8059_mm_(自签只支持开发证书)_免费版_v917.ipa": {
+    "file": "42688d8a.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8059": {
+    "file": "42688d8a.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8064/WeChat_8064_mm_(自签只支持开发证书)_免费版_v917.ipa": {
+    "file": "7fd0c4be.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8064": {
+    "file": "7fd0c4be.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/功能多开/需要后台常驻/微信_8.0.81xx1214.ipa": {
+    "file": "cc875f8f.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/功能多开/需要后台常驻": {
+    "file": "cc875f8f.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/功能多开/划掉后台还有推送/微信_8.0.81mm1214.ipa": {
+    "file": "bda83491.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/功能多开/划掉后台还有推送": {
+    "file": "bda83491.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/Asspp爱啪思道/Asspp爱啪思道_4.2.2_原版_iOS17+.ipa": {
+    "file": "bf250876.png",
+    "name": "Asspp爱啪思道",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/Asspp爱啪思道": {
+    "file": "bf250876.png",
+    "name": "Asspp爱啪思道",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/全局高刷/全局高刷_1.1.2.ipa": {
+    "file": "f914cf42.png",
+    "name": "全局高刷",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/全局高刷": {
+    "file": "f914cf42.png",
+    "name": "全局高刷",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/FilzaJailedDS/FilzaJailedDS_2.2.ipa": {
+    "file": "9ce47972.png",
+    "name": "FilzaJailedDS",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/FilzaJailedDS": {
+    "file": "9ce47972.png",
+    "name": "FilzaJailedDS",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/MuteOTA/MuteOTA_1.2-24.ipa": {
+    "file": "9eb952e0.png",
+    "name": "MuteOTA",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/MuteOTA": {
+    "file": "9eb952e0.png",
+    "name": "MuteOTA",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/3105/3105_1.1.1.ipa": {
+    "file": "bfeaf861.png",
+    "name": "3105",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/3105": {
+    "file": "bfeaf861.png",
+    "name": "3105",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/Debs/Debs_8.0.ipa": {
+    "file": "5566d144.png",
+    "name": "Debs",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/Debs": {
+    "file": "5566d144.png",
+    "name": "Debs",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/DarkSpeed/DarkSpeed_1.0-1.ipa": {
+    "file": "4b9c9f85.png",
+    "name": "DarkSpeed",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/DarkSpeed": {
+    "file": "4b9c9f85.png",
+    "name": "DarkSpeed",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/DLiPA/DLiPA_1.4.ipa": {
+    "file": "4da283e7.png",
+    "name": "DLiPA",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/DLiPA": {
+    "file": "4da283e7.png",
+    "name": "DLiPA",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/AppRetro证书版/AppRetro_1.0_证书版.ipa": {
+    "file": "91a627fc.png",
+    "name": "AppRetro",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/AppRetro证书版": {
+    "file": "91a627fc.png",
+    "name": "AppRetro",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/Cymusic音乐/CyMusic_1.2.0.ipa": {
+    "file": "4ec6b95f.png",
+    "name": "CyMusic",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/Cymusic音乐": {
+    "file": "4ec6b95f.png",
+    "name": "CyMusic",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/读一刀/读一刀_1.3.1.ipa": {
+    "file": "2ce9cacf.png",
+    "name": "读一刀",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/读一刀": {
+    "file": "2ce9cacf.png",
+    "name": "读一刀",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/歌一刀/歌一刀_2.2.0.ipa": {
+    "file": "de6db1f0.png",
+    "name": "歌一刀",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/歌一刀": {
+    "file": "de6db1f0.png",
+    "name": "歌一刀",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/IconLib/IconLib_1.2.ipa": {
+    "file": "879b8c59.png",
+    "name": "IconLib",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/IconLib": {
+    "file": "879b8c59.png",
+    "name": "IconLib",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用/YouTube Music_9.50.2_iOS16+_设置.ipa": {
+    "file": "b072e050.png",
+    "name": "YouTube",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/IPA应用": {
+    "file": "b072e050.png",
+    "name": "YouTube",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/SpeedGG-z/SpeedGG_z_3.9.2.ipa": {
+    "file": "388d93d6.png",
+    "name": "SpeedGG",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/SpeedGG-z": {
+    "file": "388d93d6.png",
+    "name": "SpeedGG",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/AppStore++/AppStore++_2.3.15-7.tipa": {
+    "file": "3707bd7f.png",
+    "name": "AppStore++",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/AppStore++": {
+    "file": "3707bd7f.png",
+    "name": "AppStore++",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/Loon/Loon_3.5.2.tipa": {
+    "file": "34b51526.png",
+    "name": "Loon",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/Loon": {
+    "file": "34b51526.png",
+    "name": "Loon",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/DowngradeApp/DowngradeApp_1.2-2.tipa": {
+    "file": "9a228dca.png",
+    "name": "DowngradeApp",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/DowngradeApp": {
+    "file": "9a228dca.png",
+    "name": "DowngradeApp",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/Quantumult X/Quantumult  X_1.6.0.ipa": {
+    "file": "436b7be9.png",
+    "name": "Quantumult",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/Quantumult X": {
+    "file": "436b7be9.png",
+    "name": "Quantumult",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/TheBall-z/TheBall_z_3.6.ipa": {
+    "file": "b18aeaa1.png",
+    "name": "TheBall",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/TheBall-z": {
+    "file": "b18aeaa1.png",
+    "name": "TheBall",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/WiFiList/WiFiList_1.0.ipa": {
+    "file": "8802c56f.png",
+    "name": "WiFiList",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/WiFiList": {
+    "file": "8802c56f.png",
+    "name": "WiFiList",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/TrollCarApp/TrollCarApp_3.2.tipa": {
+    "file": "7c3cec8f.png",
+    "name": "TrollCarApp",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/TrollCarApp": {
+    "file": "7c3cec8f.png",
+    "name": "TrollCarApp",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/iOSCleanPro/iOSCleanPro_1.5.ipa": {
+    "file": "b5ccf8f8.png",
+    "name": "iOSCleanPro",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/iOSCleanPro": {
+    "file": "b5ccf8f8.png",
+    "name": "iOSCleanPro",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/ProcFlowGG/ProcFlowGG_1.1.0.ipa": {
+    "file": "fe892512.png",
+    "name": "ProcFlowGG",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/ProcFlowGG": {
+    "file": "fe892512.png",
+    "name": "ProcFlowGG",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/巨魔分屏/分屏_2.0Free_2038年到期.ipa": {
+    "file": "0c076f5c.png",
+    "name": "分屏",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/巨魔分屏": {
+    "file": "0c076f5c.png",
+    "name": "分屏",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/LingDongGG/LingDongGG_3.2.tipa": {
+    "file": "63bae8cd.png",
+    "name": "LingDongGG",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/LingDongGG": {
+    "file": "63bae8cd.png",
+    "name": "LingDongGG",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/26BatteryStatus/26BatteryStatus_1.1.ipa": {
+    "file": "46efad48.png",
+    "name": "26BatteryStatus",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/26BatteryStatus": {
+    "file": "46efad48.png",
+    "name": "26BatteryStatus",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/FocusIcon/FocusIcon_1.0.ipa": {
+    "file": "addb20f3.png",
+    "name": "FocusIcon",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/FocusIcon": {
+    "file": "addb20f3.png",
+    "name": "FocusIcon",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/应用分屏/分屏_1.1.ipa": {
+    "file": "73b83634.png",
+    "name": "分屏",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/应用分屏": {
+    "file": "73b83634.png",
+    "name": "分屏",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/H5GG/H5GG_游戏修改器.ipa": {
+    "file": "72bf2af1.png",
+    "name": "H5GG",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/H5GG": {
+    "file": "72bf2af1.png",
+    "name": "H5GG",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/Filza/Filza_5.0.1-b2_NoUrlScheme.tipa": {
+    "file": "0cfdedaf.png",
+    "name": "Filza",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/Filza": {
+    "file": "0cfdedaf.png",
+    "name": "Filza",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/AppsManager/AppManager_1.8_应用备份恢复.tipa": {
+    "file": "de5cb9d0.png",
+    "name": "AppManager",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/AppsManager": {
+    "file": "de5cb9d0.png",
+    "name": "AppManager",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/Mugunghwa/Mugunghwa_3.0.2_更换主题，角标，全面屏手势等.ipa": {
+    "file": "2c354488.png",
+    "name": "Mugunghwa",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/Mugunghwa": {
+    "file": "2c354488.png",
+    "name": "Mugunghwa",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/虚拟定位/虚拟定位_1.3.7.ipa": {
+    "file": "2225775b.png",
+    "name": "虚拟定位",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/虚拟定位": {
+    "file": "2225775b.png",
+    "name": "虚拟定位",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/iBox_2.4.3_巨魔版.ipa": {
+    "file": "c01f46d9.png",
+    "name": "iBox",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/巨魔专用": {
+    "file": "c01f46d9.png",
+    "name": "iBox",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/iOS游戏/Minecraft我的世界_1.26.10.ipa": {
+    "file": "37ca6430.png",
+    "name": "Minecraft我的世界",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/iOS游戏": {
+    "file": "37ca6430.png",
+    "name": "Minecraft我的世界",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/免越狱专用2/dirtyZero/dirtyZero_2.0.ipa": {
+    "file": "9d88aa08.png",
+    "name": "dirtyZero",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/免越狱专用2/dirtyZero": {
+    "file": "9d88aa08.png",
+    "name": "dirtyZero",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/免越狱专用2/MilkCap一键修改/MilkCap一键修改_0.5.9.ipa": {
+    "file": "def12c6e.png",
+    "name": "MilkCap一键修改",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/免越狱专用2/MilkCap一键修改": {
+    "file": "def12c6e.png",
+    "name": "MilkCap一键修改",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/免越狱专用2/iDevice/iDevice_ZH_1.5.0.ipa": {
+    "file": "8f1c9de3.png",
+    "name": "iDevice",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/免越狱专用2/iDevice": {
+    "file": "8f1c9de3.png",
+    "name": "iDevice",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/免越狱专用2/LiveContainer分屏/LiveContainer_3.4.52.ipa": {
+    "file": "1b26c6e0.png",
+    "name": "LiveContainer",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/免越狱专用2/LiveContainer分屏": {
+    "file": "1b26c6e0.png",
+    "name": "LiveContainer",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/免越狱专用2/Respring一键注销_1.0.ipa": {
+    "file": "82e2e08f.png",
+    "name": "Respring一键注销",
+    "source": "源1"
+  },
+  "/其他资源/01/iOS资源/免越狱专用2": {
+    "file": "82e2e08f.png",
+    "name": "Respring一键注销",
+    "source": "源1"
+  },
+  "/其他资源/01/安装巨魔/TrollInstallerX安装/TrollInstallerX_1.0.3（12.20签名 直接安装）@com.Alfie.TrollInstallerX.ipa": {
+    "file": "aac825bf.png",
+    "name": "TrollInstallerX",
+    "source": "源1"
+  },
+  "/其他资源/01/安装巨魔/TrollInstallerX安装": {
+    "file": "aac825bf.png",
+    "name": "TrollInstallerX",
+    "source": "源1"
+  },
+  "/其他资源/01/安装巨魔/TrollInstallerDark安装/TrollInstallerDark_1.0（12.20签名 直接安装）@dev.rockylabs.TrollInstaller.ipa": {
+    "file": "30402197.png",
+    "name": "TrollInstallerDark",
+    "source": "源1"
+  },
+  "/其他资源/01/安装巨魔/TrollInstallerDark安装": {
+    "file": "30402197.png",
+    "name": "TrollInstallerDark",
+    "source": "源1"
+  },
+  "/其他资源/01/安装巨魔/全能签+＆轻松签+安装/修改权限安装方法/全能签+_7.7.3.1.ipa": {
+    "file": "b6524428.png",
+    "name": "全能签+",
+    "source": "源1"
+  },
+  "/其他资源/01/安装巨魔/全能签+＆轻松签+安装/修改权限安装方法": {
+    "file": "b6524428.png",
+    "name": "全能签+",
+    "source": "源1"
+  },
+  "/其他资源/01/巨魔注入/TrollFools/SLP版/TrollFools-SLP版_3.7-1.6.1.tipa": {
+    "file": "4f5039a4.png",
+    "name": "TrollFools",
+    "source": "源1"
+  },
+  "/其他资源/01/巨魔注入/TrollFools/SLP版": {
+    "file": "4f5039a4.png",
+    "name": "TrollFools",
+    "source": "源1"
+  },
+  "/其他资源/01/巨魔注入/PostBox/PostBox-0.8.1.ipa": {
+    "file": "b3cb8234.png",
+    "name": "PostBox",
+    "source": "源1"
+  },
+  "/其他资源/01/巨魔注入/PostBox": {
+    "file": "b3cb8234.png",
+    "name": "PostBox",
+    "source": "源1"
+  },
+  "/其他资源/01/签名工具/证书签名工具/全能签/全能签_27.3.ipa": {
+    "file": "b61061cd.png",
+    "name": "全能签",
+    "source": "源1"
+  },
+  "/其他资源/01/签名工具/证书签名工具/全能签": {
+    "file": "b61061cd.png",
+    "name": "全能签",
+    "source": "源1"
+  },
+  "/其他资源/01/签名工具/证书签名工具/轻松签/轻松签_5.0.2.ipa": {
+    "file": "f7ab7262.png",
+    "name": "轻松签",
+    "source": "源1"
+  },
+  "/其他资源/01/签名工具/证书签名工具/轻松签": {
+    "file": "f7ab7262.png",
+    "name": "轻松签",
+    "source": "源1"
+  },
+  "/其他资源/01/签名工具/证书签名工具/LCSign/LCSign_1.6-3.ipa": {
+    "file": "8e39c6d6.png",
+    "name": "LCSign",
+    "source": "源1"
+  },
+  "/其他资源/01/签名工具/证书签名工具/LCSign": {
+    "file": "8e39c6d6.png",
+    "name": "LCSign",
+    "source": "源1"
+  },
+  "/其他资源/01/签名工具/证书签名工具/Feather/Feather_2.8.2_iOS16+.ipa": {
+    "file": "d550e251.png",
+    "name": "Feather",
+    "source": "源1"
+  },
+  "/其他资源/01/签名工具/证书签名工具/Feather": {
+    "file": "d550e251.png",
+    "name": "Feather",
+    "source": "源1"
+  },
+  "/其他资源/01/越狱工具/松弛素Relaxin/Relaxin_0.5.7（12.20签名 直接安装）@com.aapl.relaxin.ipa": {
+    "file": "c9739369.png",
+    "name": "Relaxin",
+    "source": "源1"
+  },
+  "/其他资源/01/越狱工具/松弛素Relaxin": {
+    "file": "c9739369.png",
+    "name": "Relaxin",
+    "source": "源1"
+  },
+  "/其他资源/01/越狱工具/心浪Xina/心浪Xina_2.1.5.2.ipa": {
+    "file": "fdacf3be.png",
+    "name": "心浪Xina",
+    "source": "源1"
+  },
+  "/其他资源/01/越狱工具/心浪Xina": {
+    "file": "fdacf3be.png",
+    "name": "心浪Xina",
+    "source": "源1"
+  },
+  "/其他资源/01/越狱工具/牛磺酸Taurine/牛磺酸Taurine_1.1.7-3_Vertex.tipa": {
+    "file": "fc27f0e6.png",
+    "name": "牛磺酸Taurine",
+    "source": "源1"
+  },
+  "/其他资源/01/越狱工具/牛磺酸Taurine": {
+    "file": "fc27f0e6.png",
+    "name": "牛磺酸Taurine",
+    "source": "源1"
+  },
+  "/其他资源/01/越狱工具/unc0ver/unc0ver_8.0.2.ipa": {
+    "file": "4078d538.png",
+    "name": "unc0ver",
+    "source": "源1"
+  },
+  "/其他资源/01/越狱工具/unc0ver": {
+    "file": "4078d538.png",
+    "name": "unc0ver",
+    "source": "源1"
+  },
+  "/其他资源/05/日常 の 解锁 の 去广/🔓️破解专区/Fishing Clash-1.0.522.ipa": {
+    "file": "c59cbdd7.png",
+    "name": "Fishing",
+    "source": "源1"
+  },
+  "/其他资源/05/日常 の 解锁 の 去广/🔓️破解专区": {
+    "file": "c59cbdd7.png",
+    "name": "Fishing",
+    "source": "源1"
+  },
+  "/其他资源/05/日常 の 解锁 の 去广/✂️去广专区/哔哩哔哩_9.6.1_去广告.ipa": {
+    "file": "877d58e6.png",
+    "name": "哔哩哔哩",
+    "source": "源1"
+  },
+  "/其他资源/05/日常 の 解锁 の 去广/✂️去广专区": {
+    "file": "877d58e6.png",
+    "name": "哔哩哔哩",
+    "source": "源1"
+  },
+  "/其他资源/05/日常 の 解锁 の 去广/🔥热门常用/小红书/小红书_9.22_去水印.ipa": {
+    "file": "f0929165.png",
+    "name": "小红书",
+    "source": "源1"
+  },
+  "/其他资源/05/日常 の 解锁 の 去广/🔥热门常用/小红书": {
+    "file": "f0929165.png",
+    "name": "小红书",
+    "source": "源1"
+  },
+  "/其他资源/05/日常 の 解锁 の 去广/🔥热门常用/高德地图/高德地图_16.02.1净广支持carplay.ipa": {
+    "file": "541756e0.png",
+    "name": "高德地图",
+    "source": "源1"
+  },
+  "/其他资源/05/日常 の 解锁 の 去广/🔥热门常用/高德地图": {
+    "file": "541756e0.png",
+    "name": "高德地图",
+    "source": "源1"
+  },
+  "/其他资源/05/日常 の 解锁 の 去广/元书输入法_1.12.0解锁vip.ipa": {
+    "file": "d7d7404b.png",
+    "name": "元书输入法",
+    "source": "源1"
+  },
+  "/其他资源/05/日常 の 解锁 の 去广": {
+    "file": "d7d7404b.png",
+    "name": "元书输入法",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/QQ/QQ_9.3.55_防撤回.ipa": {
+    "file": "b483dee8.png",
+    "name": "QQ",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/QQ": {
+    "file": "b483dee8.png",
+    "name": "QQ",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信纯净砸壳/微信-8.0.79.ipa": {
+    "file": "a2c5ddae.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信纯净砸壳": {
+    "file": "a2c5ddae.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.76/微信_8.0.76_多合一官替_20260908_010014.ipa": {
+    "file": "e2e36660.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.76": {
+    "file": "e2e36660.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.75/WeChat_8075_官替_免费版_v915.ipa": {
+    "file": "a1b89dfb.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.75": {
+    "file": "a1b89dfb.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.74/微信_8.0.74_多合一官替_20260612_010348.ipa": {
+    "file": "f346e6ea.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.74": {
+    "file": "f346e6ea.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信微商/微信微商_8.0.53_冰之凰.ipa": {
+    "file": "29b69dcc.png",
+    "name": "微信微商",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信微商": {
+    "file": "29b69dcc.png",
+    "name": "微信微商",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.73/WeChat_8073_官替_iOS26专用.ipa": {
+    "file": "0dd6c0ee.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.73": {
+    "file": "0dd6c0ee.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.72/微信_8.0.72_官替_@tkdashen.ipa": {
+    "file": "951827c4.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.72": {
+    "file": "951827c4.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.71/微信_8.0.71_多合一官替_20260424_003342.ipa": {
+    "file": "cae35bbb.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.71": {
+    "file": "cae35bbb.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.70/仅注入HBB免费/WeChat_8071_官替_免费版_v912.ipa": {
+    "file": "1fd279e4.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.70/仅注入HBB免费": {
+    "file": "1fd279e4.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.70/微信_8.0.70_多合一官替_20260414_002106.ipa": {
+    "file": "ace4bc1f.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.70": {
+    "file": "ace4bc1f.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.69/WeChat_8069_wx无后台_0216.ipa": {
+    "file": "e9f0776c.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.69": {
+    "file": "e9f0776c.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.67/微信_8.0.67_官替多合一插件.ipa": {
+    "file": "b12a0fd3.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.67": {
+    "file": "b12a0fd3.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.66/微信_8.0.66_官替1102_@tkdashen.ipa": {
+    "file": "f9d5621c.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.66": {
+    "file": "f9d5621c.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.65/微信_8.0.65_官替_@tkdashen.ipa": {
+    "file": "278d93fc.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.65": {
+    "file": "278d93fc.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.64/微信_8.0.64_10合1官替_20251021_100126.ipa": {
+    "file": "30be2ca3.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.64": {
+    "file": "30be2ca3.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.63/微信_8.0.64[@JwipaS].ipa": {
+    "file": "1c09b464.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.63": {
+    "file": "1c09b464.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.62/管替_8.0.62_多合一.ipa": {
+    "file": "0a9f2f0f.png",
+    "name": "管替",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.62": {
+    "file": "0a9f2f0f.png",
+    "name": "管替",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.61/61_官替.ipa": {
+    "file": "cebfb343.png",
+    "name": "61",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.61": {
+    "file": "cebfb343.png",
+    "name": "61",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.60/微信QY_8.0.60_多开版_.ipa": {
+    "file": "bf151cc7.png",
+    "name": "微信QY",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.60": {
+    "file": "bf151cc7.png",
+    "name": "微信QY",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.59/微信Plus_8.0.59.ipa": {
+    "file": "5b47ed19.png",
+    "name": "微信Plus",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.59": {
+    "file": "5b47ed19.png",
+    "name": "微信Plus",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.58/微信Plus_8.0.58.ipa": {
+    "file": "11083c57.png",
+    "name": "微信Plus",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.58": {
+    "file": "11083c57.png",
+    "name": "微信Plus",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.57/57_官替.ipa": {
+    "file": "47f92ca3.png",
+    "name": "57",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.57": {
+    "file": "47f92ca3.png",
+    "name": "57",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.56/微信_8.0.56_管替多合一.ipa": {
+    "file": "326fd788.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.56": {
+    "file": "326fd788.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.55/微信_8.0.55_官替版.ipa": {
+    "file": "dd45aef7.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.55": {
+    "file": "dd45aef7.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.54/微信_8.0.54_自签14合1.ipa": {
+    "file": "64b7d332.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.54": {
+    "file": "64b7d332.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.53/微信_8.0.53_推送版_13合1.ipa": {
+    "file": "c41dc0e9.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.53": {
+    "file": "c41dc0e9.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.52/微信_8.0.52_自签16合1.ipa": {
+    "file": "f3bc6d38.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.52": {
+    "file": "f3bc6d38.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.50/微信_8.0.50_9合1多开.ipa": {
+    "file": "65fa399d.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.50": {
+    "file": "65fa399d.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.49/微信_8.0.49_多开8合1.ipa": {
+    "file": "39e84794.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.49": {
+    "file": "39e84794.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.48/微信_8.0.48_官替8合1.ipa": {
+    "file": "be42e5a5.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.48": {
+    "file": "be42e5a5.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.47/微信_8.0.47_七合一多开.ipa": {
+    "file": "e24db49e.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.47": {
+    "file": "e24db49e.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.44/微信_8.0.44_推送13合1.ipa": {
+    "file": "7b5f428c.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.44": {
+    "file": "7b5f428c.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.43/微信_8.0.43_官替.ipa": {
+    "file": "684f0289.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.43": {
+    "file": "684f0289.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.40/微信_8.0.40_官替.ipa": {
+    "file": "4bae190f.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.40": {
+    "file": "4bae190f.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.31/微信_8.0.31_无后台多开14合一.ipa": {
+    "file": "541638ba.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/微信/微信_8.0.31": {
+    "file": "541638ba.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/企业微信/企业微信_5.0.9_虚拟助手二指长按.ipa": {
+    "file": "0982a591.png",
+    "name": "企业微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/企业微信": {
+    "file": "0982a591.png",
+    "name": "企业微信",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/Tim/TIM_4.0.98_图层1.1.2.ipa": {
+    "file": "c5c76334.png",
+    "name": "TIM",
+    "source": "源1"
+  },
+  "/其他资源/05/微信 の QQ/Tim": {
+    "file": "c5c76334.png",
+    "name": "TIM",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎵音乐/汽水音乐/汽水音乐_20.4.0_秒过广告.ipa": {
+    "file": "dafa3772.png",
+    "name": "汽水音乐",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎵音乐/汽水音乐": {
+    "file": "dafa3772.png",
+    "name": "汽水音乐",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎵音乐/Spotify/Spotify_9.1.60_Eevee解锁会员功能.ipa": {
+    "file": "858f1fe1.png",
+    "name": "Spotify",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎵音乐/Spotify": {
+    "file": "858f1fe1.png",
+    "name": "Spotify",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎵音乐/YouTube Music/YouTube Music_9.24_Ultimate.ipa": {
+    "file": "88d01b13.png",
+    "name": "YouTube",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎵音乐/YouTube Music": {
+    "file": "88d01b13.png",
+    "name": "YouTube",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎵音乐/音乐播放器/Listenify_1.22.ipa": {
+    "file": "bfd3296f.png",
+    "name": "Listenify",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎵音乐/音乐播放器": {
+    "file": "bfd3296f.png",
+    "name": "Listenify",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎵音乐/音乐下载器和播放器_20260905.ipa": {
+    "file": "fb0a56c4.png",
+    "name": "音乐下载器和播放器",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎵音乐": {
+    "file": "fb0a56c4.png",
+    "name": "音乐下载器和播放器",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/XPTV/XPTV_4.15源播放器.ipa": {
+    "file": "5a401cea.png",
+    "name": "XPTV",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/XPTV": {
+    "file": "5a401cea.png",
+    "name": "XPTV",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/iBox/iBox_2.4.6.ipa": {
+    "file": "7f597a75.png",
+    "name": "iBox",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/iBox": {
+    "file": "7f597a75.png",
+    "name": "iBox",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/APTV/APTV_1.5.3.ipa": {
+    "file": "7048e192.png",
+    "name": "APTV",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/APTV": {
+    "file": "7048e192.png",
+    "name": "APTV",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/VidHub/VidHub_2.2.7_解锁会员.ipa": {
+    "file": "8921b2df.png",
+    "name": "VidHub",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/VidHub": {
+    "file": "8921b2df.png",
+    "name": "VidHub",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/Infuse/Infuse_8.3.9_Plus2.5.ipa": {
+    "file": "1c0b32bd.png",
+    "name": "Infuse",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/Infuse": {
+    "file": "1c0b32bd.png",
+    "name": "Infuse",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/yybs全家桶/foxok_26.2.1.ipa": {
+    "file": "10296bfc.png",
+    "name": "foxok",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/yybs全家桶": {
+    "file": "10296bfc.png",
+    "name": "foxok",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/DS Cloud/DS Cloud_2.3.2_自签专用.ipa": {
+    "file": "c40008b0.png",
+    "name": "DS",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/DS Cloud": {
+    "file": "c40008b0.png",
+    "name": "DS",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/HDR媒体播放器/Lenna_1.0.9(223)TF_自签专用.ipa": {
+    "file": "e2fa0d45.png",
+    "name": "Lenna",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/HDR媒体播放器": {
+    "file": "e2fa0d45.png",
+    "name": "Lenna",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/TBOX/tBox_1.0.16[内测版].ipa": {
+    "file": "c3c395df.png",
+    "name": "tBox",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/TBOX": {
+    "file": "c3c395df.png",
+    "name": "tBox",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/磁力宅播放器/磁力宅播放器_24.09.20_解锁会员.ipa": {
+    "file": "7fee3239.png",
+    "name": "磁力宅播放器",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/磁力宅播放器": {
+    "file": "7fee3239.png",
+    "name": "磁力宅播放器",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/SenPlayer/SenPlayer_5.0.0(27)TF.ipa": {
+    "file": "d16a0178.png",
+    "name": "SenPlayer",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/SenPlayer": {
+    "file": "d16a0178.png",
+    "name": "SenPlayer",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/iPlayer_2.0.7万能流媒体播放器.ipa": {
+    "file": "b4b0f3c2.png",
+    "name": "iPlayer",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥": {
+    "file": "b4b0f3c2.png",
+    "name": "iPlayer",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视/红果漫剧-7.4.5解锁vip.ipa": {
+    "file": "189d2849.png",
+    "name": "红果漫剧",
+    "source": "源1"
+  },
+  "/其他资源/05/影视 の 音乐/🎥影视": {
+    "file": "189d2849.png",
+    "name": "红果漫剧",
+    "source": "源1"
+  },
+  "/其他资源/05/小说 の 动漫/📖小说 の 听书/番茄小说_7.4.1_解锁会员.ipa": {
+    "file": "d678b661.png",
+    "name": "番茄小说",
+    "source": "源1"
+  },
+  "/其他资源/05/小说 の 动漫/📖小说 の 听书": {
+    "file": "d678b661.png",
+    "name": "番茄小说",
+    "source": "源1"
+  },
+  "/其他资源/05/小说 の 动漫/🏖️动漫/Yomu_3.0漫画阅读器解锁.ipa": {
+    "file": "a22694cc.png",
+    "name": "Yomu",
+    "source": "源1"
+  },
+  "/其他资源/05/小说 の 动漫/🏖️动漫": {
+    "file": "a22694cc.png",
+    "name": "Yomu",
+    "source": "源1"
+  },
+  "/其他资源/05/抖音 の 快手/抖音/抖音_41.2.0.ipa": {
+    "file": "dadae42a.png",
+    "name": "抖音",
+    "source": "源1"
+  },
+  "/其他资源/05/抖音 の 快手/抖音": {
+    "file": "dadae42a.png",
+    "name": "抖音",
+    "source": "源1"
+  },
+  "/其他资源/05/抖音 の 快手/快手/快手_14.8.30_优化增强.ipa": {
+    "file": "a77a8c99.png",
+    "name": "快手",
+    "source": "源1"
+  },
+  "/其他资源/05/抖音 の 快手/快手": {
+    "file": "a77a8c99.png",
+    "name": "快手",
+    "source": "源1"
+  },
+  "/其他资源/05/签名工具/LCSign/LCSign-1.1-9.ipa": {
+    "file": "743a5f65.png",
+    "name": "LCSign",
+    "source": "源1"
+  },
+  "/其他资源/05/签名工具/LCSign": {
+    "file": "743a5f65.png",
+    "name": "LCSign",
+    "source": "源1"
+  },
+  "/其他资源/05/签名工具/永久签/万能签+【支持A12-A15设备iOS14-15.4.1】.ipa": {
+    "file": "53e987f5.png",
+    "name": "万能签+【支持A12",
+    "source": "源1"
+  },
+  "/其他资源/05/签名工具/永久签": {
+    "file": "53e987f5.png",
+    "name": "万能签+【支持A12",
+    "source": "源1"
+  },
+  "/其他资源/05/签名工具/轻松签+/轻松签+4.8.2.ipa": {
+    "file": "813835c8.png",
+    "name": "轻松签+",
+    "source": "源1"
+  },
+  "/其他资源/05/签名工具/轻松签+": {
+    "file": "813835c8.png",
+    "name": "轻松签+",
+    "source": "源1"
+  },
+  "/其他资源/05/签名工具/Forward.1.3.17.pro.20260609.ipa": {
+    "file": "7869b5dc.png",
+    "name": "Forward.",
+    "source": "源1"
+  },
+  "/其他资源/05/签名工具": {
+    "file": "7869b5dc.png",
+    "name": "Forward.",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/X(原Twitter推特)/X_12.53_NFB.ipa": {
+    "file": "36345f96.png",
+    "name": "X",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/X(原Twitter推特)": {
+    "file": "36345f96.png",
+    "name": "X",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/Telegram/第三方/Swiftgram_13.2_全功能.ipa": {
+    "file": "80eb883f.png",
+    "name": "Swiftgram",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/Telegram/第三方": {
+    "file": "80eb883f.png",
+    "name": "Swiftgram",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/Telegram/伪装/伪装计算机_11.4.ipa": {
+    "file": "a105701e.png",
+    "name": "伪装计算机",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/Telegram/伪装": {
+    "file": "a105701e.png",
+    "name": "伪装计算机",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/Telegram/Telegram_12.9.2注入Lead.ipa": {
+    "file": "89b7dfad.png",
+    "name": "Telegram",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/Telegram": {
+    "file": "89b7dfad.png",
+    "name": "Telegram",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/Instagram/Instagram_440.0.0_RyukGram.ipa": {
+    "file": "b83145d0.png",
+    "name": "Instagram",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/Instagram": {
+    "file": "b83145d0.png",
+    "name": "Instagram",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/WhatsApp/WhatsApp_26.25.73.ipa": {
+    "file": "2e847894.png",
+    "name": "WhatsApp",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/WhatsApp": {
+    "file": "2e847894.png",
+    "name": "WhatsApp",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/Pinterest/Pinterest_14.15外区图片社区.ipa": {
+    "file": "bcb854d1.png",
+    "name": "Pinterest",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/Pinterest": {
+    "file": "bcb854d1.png",
+    "name": "Pinterest",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/Twitch/Twitch_26.5.ipa": {
+    "file": "b57b5d42.png",
+    "name": "Twitch",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/Twitch": {
+    "file": "b57b5d42.png",
+    "name": "Twitch",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/Reddit/Apollo 1.15.11注入Apollo第三方reddit.ipa": {
+    "file": "e0bcae1a.png",
+    "name": "Apollo",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/Reddit": {
+    "file": "e0bcae1a.png",
+    "name": "Apollo",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/Threads/Threads 403.1.0.ipa": {
+    "file": "050a6510.png",
+    "name": "Threads",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/Threads": {
+    "file": "050a6510.png",
+    "name": "Threads",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/Discord/Discord_261.0多功能.ipa": {
+    "file": "76d83d91.png",
+    "name": "Discord",
+    "source": "源1"
+  },
+  "/其他资源/05/海外娱乐/Discord": {
+    "file": "76d83d91.png",
+    "name": "Discord",
+    "source": "源1"
+  },
+  "/其他资源/05/纯净砸壳/ChatGPT/ChatGPT_1.2025.021.ipa": {
+    "file": "e1584ef2.png",
+    "name": "ChatGPT",
+    "source": "源1"
+  },
+  "/其他资源/05/纯净砸壳/ChatGPT": {
+    "file": "e1584ef2.png",
+    "name": "ChatGPT",
+    "source": "源1"
+  },
+  "/其他资源/05/纯净砸壳/DeepSeek/DeepSeek_1.0.7.ipa": {
+    "file": "10a606b9.png",
+    "name": "DeepSeek",
+    "source": "源1"
+  },
+  "/其他资源/05/纯净砸壳/DeepSeek": {
+    "file": "10a606b9.png",
+    "name": "DeepSeek",
+    "source": "源1"
+  },
+  "/其他资源/05/纯净砸壳/Gemini_1.2026.1870008纯净砸壳.ipa": {
+    "file": "7a1138b8.png",
+    "name": "Gemini",
+    "source": "源1"
+  },
+  "/其他资源/05/纯净砸壳": {
+    "file": "7a1138b8.png",
+    "name": "Gemini",
+    "source": "源1"
+  },
+  "/其他资源/06/8076/WeChat_8076_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "da6be506.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8076": {
+    "file": "da6be506.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8075/WeChat_8075_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "ff71bb84.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8075": {
+    "file": "ff71bb84.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8074/WeChat_8074_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "24779202.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8074": {
+    "file": "24779202.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8073/WeChat_8073_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "497d6880.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8073": {
+    "file": "497d6880.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8072/WeChat_8072_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "6e833efe.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8072": {
+    "file": "6e833efe.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8071/WeChat_8071_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "9389157c.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8071": {
+    "file": "9389157c.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8070/WeChat_8070_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "b88eebfa.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8070": {
+    "file": "b88eebfa.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8069/WeChat_8069_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "e70f5ace.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8069": {
+    "file": "e70f5ace.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8068/WeChat_8068_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "0c15314c.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8068": {
+    "file": "0c15314c.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8067/WeChat_8067_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "311b07ca.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8067": {
+    "file": "311b07ca.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8066/WeChat_8066_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "5620de48.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8066": {
+    "file": "5620de48.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8065/WeChat_8065_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "7b26b4c6.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8065": {
+    "file": "7b26b4c6.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8064/WeChat_8064_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "a02c8b44.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8064": {
+    "file": "a02c8b44.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8063/WeChat_8063_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "c53261c2.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8063": {
+    "file": "c53261c2.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8062/WeChat_8062_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "ea383840.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8062": {
+    "file": "ea383840.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8061/WeChat_8061_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "0f3e0ebe.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8061": {
+    "file": "0f3e0ebe.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8060/WeChat_8060_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "3443e53c.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8060": {
+    "file": "3443e53c.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8059/WeChat_8059_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "62c45410.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8059": {
+    "file": "62c45410.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8058/WeChat_8058_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "87ca2a8e.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8058": {
+    "file": "87ca2a8e.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8057/WeChat_8057_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "acd0010c.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8057": {
+    "file": "acd0010c.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8056/WeChat_8056_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "d1d5d78a.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8056": {
+    "file": "d1d5d78a.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8055/WeChat_8055_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "f6dbae08.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8055": {
+    "file": "f6dbae08.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8054/WeChat_8054_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "1be18486.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8054": {
+    "file": "1be18486.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8053/WeChat_8053_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "40e75b04.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8053": {
+    "file": "40e75b04.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8052/WeChat_8052_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "65ed3182.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8052": {
+    "file": "65ed3182.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8051/WeChat_8051_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "8af30800.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8051": {
+    "file": "8af30800.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8050/WeChat_8050_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "aff8de7e.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8050": {
+    "file": "aff8de7e.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8049/WeChat_8049_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "de794d52.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8049": {
+    "file": "de794d52.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/屏蔽系统/iOS14.0-16.6.1 17.0/OTADisabler_1.2.0.tipa": {
+    "file": "6507015e.png",
+    "name": "OTADisabler",
+    "source": "源1"
+  },
+  "/屏蔽系统/iOS14.0-16.6.1 17.0": {
+    "file": "6507015e.png",
+    "name": "OTADisabler",
+    "source": "源1"
+  },
+  "/微信专区/微信官替/全权限官替/微信_8.0.81官替1214.ipa": {
+    "file": "0d5d16c6.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/微信专区/微信官替/全权限官替": {
+    "file": "0d5d16c6.png",
+    "name": "微信",
+    "source": "源1"
+  },
+  "/巨魔专区/17.0动态壁纸/（仅支持17.0）Blossom_动态壁纸_1.0.2.tipa": {
+    "file": "48d3d342.png",
+    "name": "（仅支持",
+    "source": "源1"
+  },
+  "/巨魔专区/17.0动态壁纸": {
+    "file": "48d3d342.png",
+    "name": "（仅支持",
+    "source": "源1"
+  },
+  "/巨魔专区/AI破解/TrollGames_1.6.tipa": {
+    "file": "a7a6875e.png",
+    "name": "TrollGames",
+    "source": "源1"
+  },
+  "/巨魔专区/AI破解": {
+    "file": "a7a6875e.png",
+    "name": "TrollGames",
+    "source": "源1"
+  },
+  "/巨魔专区/IPCC/IPCCInstaller_1.1-1_(2025-09-03_19-51).tipa": {
+    "file": "7048f7d5.png",
+    "name": "IPCCInstaller",
+    "source": "源1"
+  },
+  "/巨魔专区/IPCC": {
+    "file": "7048f7d5.png",
+    "name": "IPCCInstaller",
+    "source": "源1"
+  },
+  "/巨魔专区/NFC门禁/TrollNFC_1.0-603.tipa": {
+    "file": "eec7698c.png",
+    "name": "TrollNFC",
+    "source": "源1"
+  },
+  "/巨魔专区/NFC门禁": {
+    "file": "eec7698c.png",
+    "name": "TrollNFC",
+    "source": "源1"
+  },
+  "/巨魔专区/Santander修改官方应用图标/Santander.tipa": {
+    "file": "d8251662.png",
+    "name": "Santander",
+    "source": "源1"
+  },
+  "/巨魔专区/Santander修改官方应用图标": {
+    "file": "d8251662.png",
+    "name": "Santander",
+    "source": "源1"
+  },
+  "/巨魔专区/SuperIcons换图标工具/SuperIcons_2.1-4.tipa": {
+    "file": "6fe1743c.png",
+    "name": "SuperIcons",
+    "source": "源1"
+  },
+  "/巨魔专区/SuperIcons换图标工具": {
+    "file": "6fe1743c.png",
+    "name": "SuperIcons",
+    "source": "源1"
+  },
+  "/巨魔专区/iOS安全分析工具/Reveil_3.3.2-413.tipa": {
+    "file": "93142bf6.png",
+    "name": "Reveil",
+    "source": "源1"
+  },
+  "/巨魔专区/iOS安全分析工具": {
+    "file": "93142bf6.png",
+    "name": "Reveil",
+    "source": "源1"
+  },
+  "/巨魔专区/一键重启/RebootTools_一键重启.tipa": {
+    "file": "9a95a90e.png",
+    "name": "RebootTools",
+    "source": "源1"
+  },
+  "/巨魔专区/一键重启": {
+    "file": "9a95a90e.png",
+    "name": "RebootTools",
+    "source": "源1"
+  },
+  "/巨魔专区/修改分辨率/ResolutionSetter修改分辨率_1.3.tipa": {
+    "file": "f2c42c17.png",
+    "name": "ResolutionSetter修改分辨率",
+    "source": "源1"
+  },
+  "/巨魔专区/修改分辨率": {
+    "file": "f2c42c17.png",
+    "name": "ResolutionSetter修改分辨率",
+    "source": "源1"
+  },
+  "/巨魔专区/和平绘制/和平已适应新版本.tipa": {
+    "file": "471ecbaa.png",
+    "name": "和平已适应新版本",
+    "source": "源1"
+  },
+  "/巨魔专区/和平绘制": {
+    "file": "471ecbaa.png",
+    "name": "和平已适应新版本",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔1在线安装/ios14-14.8.1_15.6b1-b5/TrollHelper64e.ipa": {
+    "file": "4fae430b.png",
+    "name": "TrollHelper64e",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔1在线安装/ios14-14.8.1_15.6b1-b5": {
+    "file": "4fae430b.png",
+    "name": "TrollHelper64e",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔1在线安装/ios15-15.4.1_15.5b1-b4/TrollHelper.ipa": {
+    "file": "527e29f0.png",
+    "name": "TrollHelper",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔1在线安装/ios15-15.4.1_15.5b1-b4": {
+    "file": "527e29f0.png",
+    "name": "TrollHelper",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔2版全能签+/安装器/NSKSignInstall.ipa": {
+    "file": "5a386d6b.png",
+    "name": "NSKSignInstall",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔2版全能签+/安装器": {
+    "file": "5a386d6b.png",
+    "name": "NSKSignInstall",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔2版轻松签+/安装器/ESign _Install_KFD_MDC.ipa": {
+    "file": "dbf1593d.png",
+    "name": "ESign",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔2版轻松签+/安装器": {
+    "file": "dbf1593d.png",
+    "name": "ESign",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔2版轻松签+/改权限/ESign+5.0.2buid3.ipa": {
+    "file": "d4f2a78a.png",
+    "name": "ESign+",
+    "source": "源1"
+  },
+  "/巨魔专区/巨魔2版轻松签+/改权限": {
+    "file": "d4f2a78a.png",
+    "name": "ESign+",
+    "source": "源1"
+  },
+  "/巨魔专区/活字印刷/活字印刷免授权版.tipa": {
+    "file": "f7b4d58a.png",
+    "name": "活字印刷免授权版",
+    "source": "源1"
+  },
+  "/巨魔专区/活字印刷": {
+    "file": "f7b4d58a.png",
+    "name": "活字印刷免授权版",
+    "source": "源1"
+  },
+  "/巨魔专区/清理巨魔检测/roothide_1.0.tipa": {
+    "file": "20008afc.png",
+    "name": "roothide",
+    "source": "源1"
+  },
+  "/巨魔专区/清理巨魔检测": {
+    "file": "20008afc.png",
+    "name": "roothide",
+    "source": "源1"
+  },
+  "/巨魔专区/网络加速/QUIC_1.2.4.tipa": {
+    "file": "e7639217.png",
+    "name": "QUIC",
+    "source": "源1"
+  },
+  "/巨魔专区/网络加速": {
+    "file": "e7639217.png",
+    "name": "QUIC",
+    "source": "源1"
+  },
+  "/巨魔专区/蜂窝数据/CellularInfo_1.0.tipa": {
+    "file": "b36451dd.png",
+    "name": "CellularInfo",
+    "source": "源1"
+  },
+  "/巨魔专区/蜂窝数据": {
+    "file": "b36451dd.png",
+    "name": "CellularInfo",
+    "source": "源1"
+  },
+  "/巨魔专区/重启工具/RebootTools（重启工具）_1.2.1.tipa": {
+    "file": "0e16a381.png",
+    "name": "RebootTools（重启工具）",
+    "source": "源1"
+  },
+  "/巨魔专区/重启工具": {
+    "file": "0e16a381.png",
+    "name": "RebootTools（重启工具）",
+    "source": "源1"
+  },
+  "/ipa资源/3105/3106-3.2.11.ipa": {
+    "file": "b7b77cdf.png",
+    "name": "3106",
+    "source": "源1"
+  },
+  "/ipa资源/3105": {
+    "file": "b7b77cdf.png",
+    "name": "3106",
+    "source": "源1"
+  },
+  "/其他资源/01/巨魔注入/InjectWe/InjectWe_1.1-2.tipa": {
+    "file": "3e761d5a.png",
+    "name": "InjectWe",
+    "source": "源1"
+  },
+  "/其他资源/01/巨魔注入/InjectWe": {
+    "file": "3e761d5a.png",
+    "name": "InjectWe",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8079/WeChat_8079_mm_(自签只支持开发证书)_免费版_v919.ipa": {
+    "file": "4b1aca08.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8079": {
+    "file": "4b1aca08.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/01/巨魔注入/TrollFools/huami版/TrollFools_2.11-28_huami版.tipa": {
+    "file": "e95784e8.png",
+    "name": "TrollFools",
+    "source": "源1"
+  },
+  "/其他资源/01/巨魔注入/TrollFools/huami版": {
+    "file": "e95784e8.png",
+    "name": "TrollFools",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8078/WeChat_8078_qy_免费版_v919.ipa": {
+    "file": "573a2d4e.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8078": {
+    "file": "573a2d4e.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8078/WeChat_8078_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "9060380a.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8078": {
+    "file": "9060380a.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/01/巨魔注入/TrollFools/官方版/TrollFools_4.4-257.tipa": {
+    "file": "f5e4e9ef.png",
+    "name": "TrollFools",
+    "source": "源1"
+  },
+  "/其他资源/01/巨魔注入/TrollFools/官方版": {
+    "file": "f5e4e9ef.png",
+    "name": "TrollFools",
+    "source": "源1"
+  },
+  "/ipa资源/FilzaJailedDS/FilzaJailedDS_1.2.ipa": {
+    "file": "734988c4.png",
+    "name": "FilzaJailedDS",
+    "source": "源1"
+  },
+  "/ipa资源/FilzaJailedDS": {
+    "file": "734988c4.png",
+    "name": "FilzaJailedDS",
+    "source": "源1"
+  },
+  "/ipa资源/歌一刀/歌一刀_1.4.0.ipa": {
+    "file": "41e52e44.png",
+    "name": "歌一刀",
+    "source": "源1"
+  },
+  "/ipa资源/歌一刀": {
+    "file": "41e52e44.png",
+    "name": "歌一刀",
+    "source": "源1"
+  },
+  "/ipa资源/读一刀/读一刀_1.3.1.ipa": {
+    "file": "bad93fa2.png",
+    "name": "读一刀",
+    "source": "源1"
+  },
+  "/ipa资源/读一刀": {
+    "file": "bad93fa2.png",
+    "name": "读一刀",
+    "source": "源1"
+  },
+  "/其他资源/01/巨魔注入/TrollFools/iosdump版/TrollFools_iosdump版_4.3-256.tipa": {
+    "file": "0515e832.png",
+    "name": "TrollFools",
+    "source": "源1"
+  },
+  "/其他资源/01/巨魔注入/TrollFools/iosdump版": {
+    "file": "0515e832.png",
+    "name": "TrollFools",
+    "source": "源1"
+  },
+  "/ipa资源/MiniWatts/MiniWatts-1.7.0.ipa": {
+    "file": "98918931.png",
+    "name": "MiniWatts",
+    "source": "源1"
+  },
+  "/ipa资源/MiniWatts": {
+    "file": "98918931.png",
+    "name": "MiniWatts",
+    "source": "源1"
+  },
+  "/其他资源/06/8079/WeChat_8079_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "6b5a618c.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8079": {
+    "file": "6b5a618c.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/ipa资源/AirBeep/AirBeep_2.5.2.ipa": {
+    "file": "4e65408c.png",
+    "name": "AirBeep",
+    "source": "源1"
+  },
+  "/ipa资源/AirBeep": {
+    "file": "4e65408c.png",
+    "name": "AirBeep",
+    "source": "源1"
+  },
+  "/ipa资源/AppRetro证书版/AppRetro_1.0_证书版.ipa": {
+    "file": "8b9a12c9.png",
+    "name": "AppRetro",
+    "source": "源1"
+  },
+  "/ipa资源/AppRetro证书版": {
+    "file": "8b9a12c9.png",
+    "name": "AppRetro",
+    "source": "源1"
+  },
+  "/ipa资源/禁用录音提示音（iOS18.0-27.2 b2）/airbeep-v3.0.8-unsigned.ipa": {
+    "file": "2fccd999.png",
+    "name": "airbeep",
+    "source": "源1"
+  },
+  "/ipa资源/禁用录音提示音（iOS18.0-27.2 b2）": {
+    "file": "2fccd999.png",
+    "name": "airbeep",
+    "source": "源1"
+  },
+  "/ipa资源/闲鱼/闲鱼_7.29.21_助手.ipa": {
+    "file": "ff83560f.png",
+    "name": "闲鱼",
+    "source": "源1"
+  },
+  "/ipa资源/闲鱼": {
+    "file": "ff83560f.png",
+    "name": "闲鱼",
+    "source": "源1"
+  },
+  "/ipa资源/iOS运行安卓/Husk(iOS运行安卓应用)_3.3.ipa": {
+    "file": "5872c327.png",
+    "name": "Husk(iOS运行安卓应用)",
+    "source": "源1"
+  },
+  "/ipa资源/iOS运行安卓": {
+    "file": "5872c327.png",
+    "name": "Husk(iOS运行安卓应用)",
+    "source": "源1"
+  },
+  "/ipa资源/微博/微博_16.10.1_去广告.ipa": {
+    "file": "cf24796e.png",
+    "name": "微博",
+    "source": "源1"
+  },
+  "/ipa资源/微博": {
+    "file": "cf24796e.png",
+    "name": "微博",
+    "source": "源1"
+  },
+  "/其他资源/06/8080/WeChat_8080_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "3cd9f2b8.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8080": {
+    "file": "3cd9f2b8.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8080/WeChat_8080_qy_免费版920.ipa": {
+    "file": "286e7ae9.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8080": {
+    "file": "286e7ae9.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/ipa资源/Filza文件管理器（iOS26.0-27.2.2）/Filza_5.0.1_b4.ipa": {
+    "file": "d2560c6f.png",
+    "name": "Filza",
+    "source": "源1"
+  },
+  "/ipa资源/Filza文件管理器（iOS26.0-27.2.2）": {
+    "file": "d2560c6f.png",
+    "name": "Filza",
+    "source": "源1"
+  },
+  "/ipa资源/WQFiles文件管理器/WQFiles_0.9.75 .ipa": {
+    "file": "e842c455.png",
+    "name": "WQFiles",
+    "source": "源1"
+  },
+  "/ipa资源/WQFiles文件管理器": {
+    "file": "e842c455.png",
+    "name": "WQFiles",
+    "source": "源1"
+  },
+  "/ipa资源/开启监督模式（iOS27.0-27.2）/Regitela_1.0.3.ipa": {
+    "file": "618252ed.png",
+    "name": "Regitela",
+    "source": "源1"
+  },
+  "/ipa资源/开启监督模式（iOS27.0-27.2）": {
+    "file": "618252ed.png",
+    "name": "Regitela",
+    "source": "源1"
+  },
+  "/ipa资源/强开AI/GestaltX_1.1.1.ipa": {
+    "file": "551126f4.png",
+    "name": "GestaltX",
+    "source": "源1"
+  },
+  "/ipa资源/强开AI": {
+    "file": "551126f4.png",
+    "name": "GestaltX",
+    "source": "源1"
+  },
+  "/ipa资源/清理缓存/WQFiles_汉化版_v0.6.ipa": {
+    "file": "99b5288e.png",
+    "name": "WQFiles",
+    "source": "源1"
+  },
+  "/ipa资源/清理缓存": {
+    "file": "99b5288e.png",
+    "name": "WQFiles",
+    "source": "源1"
+  },
+  "/ipa资源/聊天记录迁移/聊天记录迁移.ipa": {
+    "file": "32379cbc.png",
+    "name": "聊天记录迁移",
+    "source": "源1"
+  },
+  "/ipa资源/聊天记录迁移": {
+    "file": "32379cbc.png",
+    "name": "聊天记录迁移",
+    "source": "源1"
+  },
+  "/ipa资源/动态壁纸/开幕Camlo动态壁纸_1.3.0.ipa": {
+    "file": "9fe4c55b.png",
+    "name": "开幕Camlo动态壁纸",
+    "source": "源1"
+  },
+  "/ipa资源/动态壁纸": {
+    "file": "9fe4c55b.png",
+    "name": "开幕Camlo动态壁纸",
+    "source": "源1"
+  },
+  "/ipa资源/安卓模拟器/ALink-Apps-Plus-1.1.3-build217_.ipa": {
+    "file": "45c40143.png",
+    "name": "ALink",
+    "source": "源1"
+  },
+  "/ipa资源/安卓模拟器": {
+    "file": "45c40143.png",
+    "name": "ALink",
+    "source": "源1"
+  },
+  "/ipa资源/强制适配Duo/ForceDuo_强制适配Duo_1.2.ipa": {
+    "file": "5b3e8864.png",
+    "name": "ForceDuo",
+    "source": "源1"
+  },
+  "/ipa资源/强制适配Duo": {
+    "file": "5b3e8864.png",
+    "name": "ForceDuo",
+    "source": "源1"
+  },
+  "/ipa资源/Reloc/Reloc_1.0.7_虚拟定位.ipa": {
+    "file": "3bd812b6.png",
+    "name": "Reloc",
+    "source": "源1"
+  },
+  "/ipa资源/Reloc": {
+    "file": "3bd812b6.png",
+    "name": "Reloc",
+    "source": "源1"
+  },
+  "/ipa资源/液态玻璃/玻璃助手_1.6.9 .ipa": {
+    "file": "1dd3f6f8.png",
+    "name": "玻璃助手",
+    "source": "源1"
+  },
+  "/ipa资源/液态玻璃": {
+    "file": "1dd3f6f8.png",
+    "name": "玻璃助手",
+    "source": "源1"
+  },
+  "/其他资源/06/8081/WeChat_8081_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "17d41c3a.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/其他资源/06/8081": {
+    "file": "17d41c3a.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8081/WeChat_8081_官替_免费版_v921.ipa": {
+    "file": "093e0aa2.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/微信专区/微信多开/纯净多开/8081": {
+    "file": "093e0aa2.png",
+    "name": "WeChat",
+    "source": "源1"
+  },
+  "/iOS神器/苹果/影音漫阅/观影神器/大师兄-解锁，点击【我的】，右上角【！】，输入【666】.ipa": {
+    "file": "3494c230.png",
+    "name": "大师兄",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/观影神器": {
+    "file": "3494c230.png",
+    "name": "大师兄",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/微信/【多功能】版本/微信_8.0.81_官替_多功能_iOS神器n.ipa": {
+    "file": "4e612720.png",
+    "name": "微信",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/微信/【多功能】版本": {
+    "file": "4e612720.png",
+    "name": "微信",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/游戏/大侠立志传_1.2.105_国区商店18¥_iOS神器.ipa": {
+    "file": "0339fa81.png",
+    "name": "大侠立志传",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/游戏": {
+    "file": "0339fa81.png",
+    "name": "大侠立志传",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/讯飞输入法_14.0.3508_解锁内购_iOS神器.ipa": {
+    "file": "bdd2c844.png",
+    "name": "讯飞输入法",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具": {
+    "file": "bdd2c844.png",
+    "name": "讯飞输入法",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/阅读神器/樱花动漫-iOS神器-王甲敬的Mac mini.ipa": {
+    "file": "f980fb19.png",
+    "name": "樱花动漫",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/阅读神器": {
+    "file": "f980fb19.png",
+    "name": "樱花动漫",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/《小工具》/熊猫吃短信_2.15_Crack-王甲敬的Mac mini.ipa": {
+    "file": "d50389cd.png",
+    "name": "熊猫吃短信",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/《小工具》": {
+    "file": "d50389cd.png",
+    "name": "熊猫吃短信",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/小红书/小红书_8.81.1_TC_iOS神器.ipa": {
+    "file": "206db842.png",
+    "name": "小红书",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/小红书": {
+    "file": "206db842.png",
+    "name": "小红书",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/电商应用/阿里巴巴_11.0.2-王甲敬的Mac mini.ipa": {
+    "file": "f008d213.png",
+    "name": "阿里巴巴",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/电商应用": {
+    "file": "f008d213.png",
+    "name": "阿里巴巴",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/微信/【纯净官替】版本/微信_8.0.76_纯净管替版(公众号：iOS神器).ipa": {
+    "file": "4ed3a85a.png",
+    "name": "微信",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/微信/【纯净官替】版本": {
+    "file": "4ed3a85a.png",
+    "name": "微信",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器/水态簿_去广告_反馈，输入666，提交反馈.ipa": {
+    "file": "5c664312.png",
+    "name": "水态簿",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器": {
+    "file": "5c664312.png",
+    "name": "水态簿",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollSpeed【网速悬浮】/TrollSpeed_增强版_2.0-13_巨魔玩家.ipa": {
+    "file": "daa145df.png",
+    "name": "TrollSpeed",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollSpeed【网速悬浮】": {
+    "file": "daa145df.png",
+    "name": "TrollSpeed",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Fila【全新文件管理器iOS15+】/iOS 15+ 自签专用/Fila_0.7.3_iOS神器.ipa": {
+    "file": "7d42a4ae.png",
+    "name": "Fila",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Fila【全新文件管理器iOS15+】/iOS 15+ 自签专用": {
+    "file": "7d42a4ae.png",
+    "name": "Fila",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Fila【全新文件管理器iOS15+】/iOS 15+ 巨魔专用/Fila_0.6.8_巨魔玩家.tipa": {
+    "file": "90ad6d27.png",
+    "name": "Fila",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Fila【全新文件管理器iOS15+】/iOS 15+ 巨魔专用": {
+    "file": "90ad6d27.png",
+    "name": "Fila",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/AppsDump【砸壳工具】/AppsDump_3.3_巨魔玩家.tipa": {
+    "file": "fef5bfab.png",
+    "name": "AppsDump",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/AppsDump【砸壳工具】": {
+    "file": "fef5bfab.png",
+    "name": "AppsDump",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/哔哩哔哩/哔哩哔哩_8.37.0_清爽_iOS神器.ipa": {
+    "file": "606a5d64.png",
+    "name": "哔哩哔哩",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/哔哩哔哩": {
+    "file": "606a5d64.png",
+    "name": "哔哩哔哩",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TheBall【悬浮球】/TheBall_2.4_巨魔玩家.ipa": {
+    "file": "99068964.png",
+    "name": "TheBall",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TheBall【悬浮球】": {
+    "file": "99068964.png",
+    "name": "TheBall",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器/cymusic/cymusic-1.2.0_iOS神器.ipa": {
+    "file": "71466ff6.png",
+    "name": "cymusic",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器/cymusic": {
+    "file": "71466ff6.png",
+    "name": "cymusic",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/WQFiles【文件管理器+清理缓存垃圾】/WQFiles-trollstore_0.9.75_iOS神器.tipa": {
+    "file": "90537bd4.png",
+    "name": "WQFiles",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/WQFiles【文件管理器+清理缓存垃圾】": {
+    "file": "90537bd4.png",
+    "name": "WQFiles",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/全局高刷【支持所有120HZ设备】/全局高刷_1.1.0_修复版_iOS神器.ipa": {
+    "file": "fd79d974.png",
+    "name": "全局高刷",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/全局高刷【支持所有120HZ设备】": {
+    "file": "fd79d974.png",
+    "name": "全局高刷",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/视频下载&搬运/黄柚水印1.6.5-王甲敬的Mac mini.ipa": {
+    "file": "c86442f8.png",
+    "name": "黄柚水印",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/视频下载&搬运": {
+    "file": "c86442f8.png",
+    "name": "黄柚水印",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Cyanide【DarkSword漏洞利用工具】/原版/Cyanide-1.2.11_原版_iOS神器.ipa": {
+    "file": "c64db7ff.png",
+    "name": "Cyanide",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Cyanide【DarkSword漏洞利用工具】/原版": {
+    "file": "c64db7ff.png",
+    "name": "Cyanide",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Debs【下载deb和提取dylib文件】/Debs_v7.0_巨魔玩家.ipa": {
+    "file": "ba1febc4.png",
+    "name": "Debs",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Debs【下载deb和提取dylib文件】": {
+    "file": "ba1febc4.png",
+    "name": "Debs",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/BatteryInfo【电池数据】/BatteryInfo_1.1.5_巨魔玩家.tipa": {
+    "file": "35aedefb.png",
+    "name": "BatteryInfo",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/BatteryInfo【电池数据】": {
+    "file": "35aedefb.png",
+    "name": "BatteryInfo",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Helium【状态栏美化】/Helium_2.2_原版_巨魔玩家.tipa": {
+    "file": "0b60975d.png",
+    "name": "Helium",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Helium【状态栏美化】": {
+    "file": "0b60975d.png",
+    "name": "Helium",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器/网易云音乐/网易云音乐_SVIP_8.9.80-王甲敬的Mac mini.ipa": {
+    "file": "4a0f1d37.png",
+    "name": "网易云音乐",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器/网易云音乐": {
+    "file": "4a0f1d37.png",
+    "name": "网易云音乐",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/MiniWatts【电池与充电监控器】/MiniWatts_1.7.1_iOS神器.ipa": {
+    "file": "06bc6e7a.png",
+    "name": "MiniWatts",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/MiniWatts【电池与充电监控器】": {
+    "file": "06bc6e7a.png",
+    "name": "MiniWatts",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Asspp【侧载工具】/Asspp爱啪思道_4.2.2_巨魔玩家.ipa": {
+    "file": "63d2df62.png",
+    "name": "Asspp爱啪思道",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Asspp【侧载工具】": {
+    "file": "63d2df62.png",
+    "name": "Asspp爱啪思道",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/QQ/QQ Max_9.3.50_iOS神器.ipa": {
+    "file": "92e3bb49.png",
+    "name": "QQ",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/QQ": {
+    "file": "92e3bb49.png",
+    "name": "QQ",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CarWithin【在iPhone用上CarPlay】/CarWithin-1.2.0_iOS神器.ipa": {
+    "file": "fc89a7eb.png",
+    "name": "CarWithin",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CarWithin【在iPhone用上CarPlay】": {
+    "file": "fc89a7eb.png",
+    "name": "CarWithin",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CallAssist【电话助手】/CallAssist_TrollStore_1.0.2_16.tipa": {
+    "file": "6f29e3dd.png",
+    "name": "CallAssist",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CallAssist【电话助手】": {
+    "file": "6f29e3dd.png",
+    "name": "CallAssist",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/抖音/抖音_33.7.0_TC_iOS神器.ipa": {
+    "file": "eba6bd7b.png",
+    "name": "抖音",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/抖音": {
+    "file": "eba6bd7b.png",
+    "name": "抖音",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/dirtyZero【隐藏工具】/dirtyZero_0.3_iOS神器.ipa": {
+    "file": "bb75159f.png",
+    "name": "dirtyZero",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/dirtyZero【隐藏工具】": {
+    "file": "bb75159f.png",
+    "name": "dirtyZero",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/WPS Office/WPS_Office（国内版）11_34_2_砸壳版（iossq.top）-王甲敬的Mac mini.ipa": {
+    "file": "f4f54314.png",
+    "name": "WPS",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/WPS Office": {
+    "file": "f4f54314.png",
+    "name": "WPS",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/今日头条/今日头条_9.4.1_去广告-王甲敬的Mac mini.ipa": {
+    "file": "6b4013df.png",
+    "name": "今日头条",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/今日头条": {
+    "file": "6b4013df.png",
+    "name": "今日头条",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/小红书/小红书_多开_8.21.1图层104_iOS神器.ipa": {
+    "file": "8905d30f.png",
+    "name": "小红书",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/小红书": {
+    "file": "8905d30f.png",
+    "name": "小红书",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/X【推特】/X_11.54_Plus_巨魔玩家.ipa": {
+    "file": "c9f1b566.png",
+    "name": "X",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/X【推特】": {
+    "file": "c9f1b566.png",
+    "name": "X",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/签名工具/全能签/全能签_7.6.2_iOS神器.ipa": {
+    "file": "f08d4e62.png",
+    "name": "全能签",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/签名工具/全能签": {
+    "file": "f08d4e62.png",
+    "name": "全能签",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/ALink Apps+【安卓模拟器】/ALink-Apps-Plus-1.2.10-build279_iOS神器.ipa": {
+    "file": "dd86373b.png",
+    "name": "ALink",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/ALink Apps+【安卓模拟器】": {
+    "file": "dd86373b.png",
+    "name": "ALink",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/3105【文件管理、清理、壁纸】/3105-2.0_beta4_iOS神器.ipa": {
+    "file": "3e7f0e05.png",
+    "name": "3105",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/3105【文件管理、清理、壁纸】": {
+    "file": "3e7f0e05.png",
+    "name": "3105",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/DowngradeAPP【软件降级工具】/DowngradeApp_1.1.5_巨魔玩家.ipa": {
+    "file": "6b03314c.png",
+    "name": "DowngradeApp",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/DowngradeAPP【软件降级工具】": {
+    "file": "6b03314c.png",
+    "name": "DowngradeApp",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/SpeedGG-Z定制版【状态栏美化】/SpeedGG_3.9.2_Z定制版_巨魔玩家.ipa": {
+    "file": "0f1fa37a.png",
+    "name": "SpeedGG",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/SpeedGG-Z定制版【状态栏美化】": {
+    "file": "0f1fa37a.png",
+    "name": "SpeedGG",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollInstallerX【巨魔安装器】/TrollInstallerX_1.0.0汉化_巨魔玩家.ipa": {
+    "file": "b1deab1b.png",
+    "name": "TrollInstallerX",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollInstallerX【巨魔安装器】": {
+    "file": "b1deab1b.png",
+    "name": "TrollInstallerX",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/剪映国际版/剪映国外版-王甲敬的Mac mini.ipa": {
+    "file": "be64a5a8.png",
+    "name": "剪映国外版",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/剪映国际版": {
+    "file": "be64a5a8.png",
+    "name": "剪映国外版",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/高德地图/高德地图_15.06.1_TC_iOS神器.ipa": {
+    "file": "f7a49b1a.png",
+    "name": "高德地图",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/高德地图": {
+    "file": "f7a49b1a.png",
+    "name": "高德地图",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/Shadowrocket【小火箭】/Shadowrocket_2.2.65_全权限_巨魔玩家.ipa": {
+    "file": "9cd99d50.png",
+    "name": "Shadowrocket",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/Shadowrocket【小火箭】": {
+    "file": "9cd99d50.png",
+    "name": "Shadowrocket",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/Instagram/Instagram_364_SR_iOS神器.ipa": {
+    "file": "b232d28f.png",
+    "name": "Instagram",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/Instagram": {
+    "file": "b232d28f.png",
+    "name": "Instagram",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/YouTube【油管】/YouTube_20.09_N+Plus_iOS神器.ipa": {
+    "file": "1e9a2029.png",
+    "name": "YouTube",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/YouTube【油管】": {
+    "file": "1e9a2029.png",
+    "name": "YouTube",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/微信/【无后台推送纯净】版本/微信_8.0.51_多开推送_纯净版_iOS神器.ipa": {
+    "file": "32bba61c.png",
+    "name": "微信",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/微信/【无后台推送纯净】版本": {
+    "file": "32bba61c.png",
+    "name": "微信",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Cyanide【DarkSword漏洞利用工具】/汉化版/Cyanide-1.1.24_汉化版_iOS神器.ipa": {
+    "file": "e88fa740.png",
+    "name": "Cyanide",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Cyanide【DarkSword漏洞利用工具】/汉化版": {
+    "file": "e88fa740.png",
+    "name": "Cyanide",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/airbeep【禁用通话录音提示音】/airbeep-v3.0.8_iOS神器.ipa": {
+    "file": "74891ee1.png",
+    "name": "airbeep",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/airbeep【禁用通话录音提示音】": {
+    "file": "74891ee1.png",
+    "name": "airbeep",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Facet【自定义钱包卡面与状态栏】/Facet_0.2.5_iOS神器.tipa": {
+    "file": "fa15b238.png",
+    "name": "Facet",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Facet【自定义钱包卡面与状态栏】": {
+    "file": "fa15b238.png",
+    "name": "Facet",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Erosion【沙盒逃逸的 iOS 定制工具箱】/Erosion_v1.0_iOS神器.ipa": {
+    "file": "8edb27c8.png",
+    "name": "Erosion",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Erosion【沙盒逃逸的 iOS 定制工具箱】": {
+    "file": "8edb27c8.png",
+    "name": "Erosion",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/ChargeLimiter【电池助手】/ChargeLimiter1.3_巨魔玩家.tipa": {
+    "file": "e67092a3.png",
+    "name": "ChargeLimiter",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/ChargeLimiter【电池助手】": {
+    "file": "e67092a3.png",
+    "name": "ChargeLimiter",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/SpeedGG【网络悬浮+诊断】/SpeedGG_2.0_巨魔玩家.ipa": {
+    "file": "688fd586.png",
+    "name": "SpeedGG",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/SpeedGG【网络悬浮+诊断】": {
+    "file": "688fd586.png",
+    "name": "SpeedGG",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/微博/微博_14.12.2_清爽_ios神器.ipa": {
+    "file": "0b285f97.png",
+    "name": "微博",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/微博": {
+    "file": "0b285f97.png",
+    "name": "微博",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/TikTok【抖音国际版】/TikTok(港澳台区TF版)_45.2.0_iOS神器.ipa": {
+    "file": "53740f3f.png",
+    "name": "TikTok(港澳台区TF版)",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/TikTok【抖音国际版】": {
+    "file": "53740f3f.png",
+    "name": "TikTok(港澳台区TF版)",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/快手/快手极速版_12.11.40_TC_iOS神器.ipa": {
+    "file": "cf0cf33e.png",
+    "name": "快手极速版",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/快手": {
+    "file": "cf0cf33e.png",
+    "name": "快手极速版",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/游戏/燃烧的蔬菜4：新鲜战队/iOS6.0+/燃烧的蔬菜4 新鲜战队v1.3.0_iOS神器.ipa": {
+    "file": "c8a47c49.png",
+    "name": "燃烧的蔬菜4",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/游戏/燃烧的蔬菜4：新鲜战队/iOS6.0+": {
+    "file": "c8a47c49.png",
+    "name": "燃烧的蔬菜4",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Husk【iOS 系统安装和运行安卓的应用、游戏】/Husk 安装包/巨魔专用/Husk_3.3.0_iOS神器.tipa": {
+    "file": "44ce6e53.png",
+    "name": "Husk",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Husk【iOS 系统安装和运行安卓的应用、游戏】/Husk 安装包/巨魔专用": {
+    "file": "44ce6e53.png",
+    "name": "Husk",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Husk【iOS 系统安装和运行安卓的应用、游戏】/Husk 安装包/自签专用/Husk_3.4.0_iOS神器.ipa": {
+    "file": "d8b61bdb.png",
+    "name": "Husk",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Husk【iOS 系统安装和运行安卓的应用、游戏】/Husk 安装包/自签专用": {
+    "file": "d8b61bdb.png",
+    "name": "Husk",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Dumpdecrypter【巨魔全权限砸壳工具】/DumpDecrypter_1.4-9_巨魔玩家.tipa": {
+    "file": "a688ae36.png",
+    "name": "DumpDecrypter",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Dumpdecrypter【巨魔全权限砸壳工具】": {
+    "file": "a688ae36.png",
+    "name": "DumpDecrypter",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/FilzaJailed【文件管理器，支持iOS17.0-26.0.1】/FilzaJailed_2.2_iOS神器.ipa": {
+    "file": "b232d0d2.png",
+    "name": "FilzaJailed",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/FilzaJailed【文件管理器，支持iOS17.0-26.0.1】": {
+    "file": "b232d0d2.png",
+    "name": "FilzaJailed",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/FilzaSlop【文件管理器】/FilzaSlop-v1.1.0_iOS神器.ipa": {
+    "file": "0266a326.png",
+    "name": "FilzaSlop",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/FilzaSlop【文件管理器】": {
+    "file": "0266a326.png",
+    "name": "FilzaSlop",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/摄影工具/Unsharp_2.0.1_美区商店1.99$_iOS神器.ipa": {
+    "file": "2b96ebcd.png",
+    "name": "Unsharp",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/摄影工具": {
+    "file": "2b96ebcd.png",
+    "name": "Unsharp",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/浏览器/狐猴浏览器_1.0.1-王甲敬的Mac mini.ipa": {
+    "file": "5230587c.png",
+    "name": "狐猴浏览器",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/浏览器": {
+    "file": "5230587c.png",
+    "name": "狐猴浏览器",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/AI绘图/Uni Dream_4.0_永久会员 2-王甲敬的Mac mini.ipa": {
+    "file": "c15bb661.png",
+    "name": "Uni",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/AI绘图": {
+    "file": "c15bb661.png",
+    "name": "Uni",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/百度地图/百度地图_20.15.0_iOS神器.ipa": {
+    "file": "a158def3.png",
+    "name": "百度地图",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/百度地图": {
+    "file": "a158def3.png",
+    "name": "百度地图",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/Infuse【强大的影音串流播放软件】/Infuse_8.1.2_Plus_iOS神器.ipa": {
+    "file": "4f7bfd51.png",
+    "name": "Infuse",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/Infuse【强大的影音串流播放软件】": {
+    "file": "4f7bfd51.png",
+    "name": "Infuse",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/DLiPA【应用降级】/DLiPA_1.3_巨魔玩家.ipa": {
+    "file": "56559b1c.png",
+    "name": "DLiPA",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/DLiPA【应用降级】": {
+    "file": "56559b1c.png",
+    "name": "DLiPA",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Filza【文件管理器】/Filza_NoUrlScheme_4.0.0_巨魔玩家.ipa": {
+    "file": "983f6d6e.png",
+    "name": "Filza",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Filza【文件管理器】": {
+    "file": "983f6d6e.png",
+    "name": "Filza",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollCM【触摸轨迹】/TrollCM触摸轨迹_1.1.5_巨魔玩家.tipa": {
+    "file": "f4fcda0e.png",
+    "name": "TrollCM触摸轨迹",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollCM【触摸轨迹】": {
+    "file": "f4fcda0e.png",
+    "name": "TrollCM触摸轨迹",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollLEDs【手电筒】/TrollLEDs_1.9.0_巨魔玩家.tipa": {
+    "file": "5677e841.png",
+    "name": "TrollLEDs",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollLEDs【手电筒】": {
+    "file": "5677e841.png",
+    "name": "TrollLEDs",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollOpen【悬浮球】/TrollOpen_1.2.0_巨魔玩家.tipa": {
+    "file": "14a7393b.png",
+    "name": "TrollOpen",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollOpen【悬浮球】": {
+    "file": "14a7393b.png",
+    "name": "TrollOpen",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/蜂窝切换器/蜂窝切换器_1.2.1_巨魔玩家.tipa": {
+    "file": "a7238c36.png",
+    "name": "蜂窝切换器",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/蜂窝切换器": {
+    "file": "a7238c36.png",
+    "name": "蜂窝切换器",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/百度网盘/百度网盘_11.41.1_解锁SVIP-王甲敬的Mac mini.ipa": {
+    "file": "c82ee538.png",
+    "name": "百度网盘",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/百度网盘": {
+    "file": "c82ee538.png",
+    "name": "百度网盘",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/科学上网/Shadowrocket【小火箭】/Shadowrocket_2.2.54_砸壳全权限_巨魔玩家.ipa": {
+    "file": "4835e2d5.png",
+    "name": "Shadowrocket",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/科学上网/Shadowrocket【小火箭】": {
+    "file": "4835e2d5.png",
+    "name": "Shadowrocket",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/iPadn【应用降级】/标准版【含实时活动和小组件，签名需要 2 个 App ID。】/iPadn_2.3.5_标准版_iOS神器.ipa": {
+    "file": "20b586c7.png",
+    "name": "iPadn",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/iPadn【应用降级】/标准版【含实时活动和小组件，签名需要 2 个 App ID。】": {
+    "file": "20b586c7.png",
+    "name": "iPadn",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/iPadn【应用降级】/精简版【不含扩展，只需 1 个 App ID；不提供实时活动或小组件，其他功能相同。】/iPadn_2.3.5_精简版_iOS神器.ipa": {
+    "file": "9cc97bae.png",
+    "name": "iPadn",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/iPadn【应用降级】/精简版【不含扩展，只需 1 个 App ID；不提供实时活动或小组件，其他功能相同。】": {
+    "file": "9cc97bae.png",
+    "name": "iPadn",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/观影神器/儿童教育/宝宝巴士_8.7.31_登陆永久会员_ios神器.ipa": {
+    "file": "ac8ed848.png",
+    "name": "宝宝巴士",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/观影神器/儿童教育": {
+    "file": "ac8ed848.png",
+    "name": "宝宝巴士",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器/歌一刀/歌一刀_1.6.0_iOS神器.ipa": {
+    "file": "1dca9796.png",
+    "name": "歌一刀",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器/歌一刀": {
+    "file": "1dca9796.png",
+    "name": "歌一刀",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/SuperIcons【图标修改工具】/SuperIcons_巨魔玩家.tipa": {
+    "file": "089f9639.png",
+    "name": "SuperIcons",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/SuperIcons【图标修改工具】": {
+    "file": "089f9639.png",
+    "name": "SuperIcons",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/UiharuX【巨魔多功能工具】/Uiharux_2.1免费版_巨魔玩家.tipa": {
+    "file": "e2b9e4cf.png",
+    "name": "Uiharux",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/UiharuX【巨魔多功能工具】": {
+    "file": "e2b9e4cf.png",
+    "name": "Uiharux",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/提取App/提取App_ExtractApp_1.1.1_巨魔玩家.tipa": {
+    "file": "fec68244.png",
+    "name": "提取App",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/提取App": {
+    "file": "fec68244.png",
+    "name": "提取App",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/儿童专区/Doodle Joy_1.0_国区8元_ios神器.ipa": {
+    "file": "a9fbdd6a.png",
+    "name": "Doodle",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/儿童专区": {
+    "file": "a9fbdd6a.png",
+    "name": "Doodle",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/Alook【浏览器】/Alook_20.8_iOS神器.ipa": {
+    "file": "528572e7.png",
+    "name": "Alook",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/Alook【浏览器】": {
+    "file": "528572e7.png",
+    "name": "Alook",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/搜狗输入法/搜狗输入法_12.7.0_解锁内购_iOS神器.ipa": {
+    "file": "31249bdf.png",
+    "name": "搜狗输入法",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/搜狗输入法": {
+    "file": "31249bdf.png",
+    "name": "搜狗输入法",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/酷安/酷安_5.8.3_清爽_iOS神器.ipa": {
+    "file": "cd5b2f23.png",
+    "name": "酷安",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/酷安": {
+    "file": "cd5b2f23.png",
+    "name": "酷安",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/闲鱼/闲鱼_7.24.50_去广告_iOS神器.ipa": {
+    "file": "8ef64dd3.png",
+    "name": "闲鱼",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/闲鱼": {
+    "file": "8ef64dd3.png",
+    "name": "闲鱼",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/签名工具/轻松签/轻松签_5.0.1_ios神器.ipa": {
+    "file": "5b3fdc0b.png",
+    "name": "轻松签",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/签名工具/轻松签": {
+    "file": "5b3fdc0b.png",
+    "name": "轻松签",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/tiktok/TikTok_38.7.0_多功能_ios神器.ipa": {
+    "file": "b482ed58.png",
+    "name": "TikTok",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/tiktok": {
+    "file": "b482ed58.png",
+    "name": "TikTok",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/Simple Live_直播聚合/SimpleLive直播聚合_1.7.6_ios神器.ipa": {
+    "file": "5eab4633.png",
+    "name": "SimpleLive直播聚合",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/Simple Live_直播聚合": {
+    "file": "5eab4633.png",
+    "name": "SimpleLive直播聚合",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听书神器/蛋花小说_去广加速_iOS神器.ipa": {
+    "file": "379cd52e.png",
+    "name": "蛋花小说",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听书神器": {
+    "file": "379cd52e.png",
+    "name": "蛋花小说",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Erosion【沙盒逃逸的 iOS 定制工具箱】/汉化中文版/Erosion_v1.0.9_汉化修改版_iOS神器.ipa": {
+    "file": "683c3909.png",
+    "name": "Erosion",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Erosion【沙盒逃逸的 iOS 定制工具箱】/汉化中文版": {
+    "file": "683c3909.png",
+    "name": "Erosion",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/AppStore++【APP管理器+升降级工具】/巨魔专用/AppStorePlus-v2.3.6-1_巨魔玩家.tipa": {
+    "file": "dcd28d7e.png",
+    "name": "AppStorePlus",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/AppStore++【APP管理器+升降级工具】/巨魔专用": {
+    "file": "dcd28d7e.png",
+    "name": "AppStorePlus",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/H5GG/H5GG_5.9_画中画PIP悬浮_巨魔玩家.ipa": {
+    "file": "c1096ffa.png",
+    "name": "H5GG",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/H5GG": {
+    "file": "c1096ffa.png",
+    "name": "H5GG",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/玻璃助手【开启液态玻璃】/玻璃助手_1.6.9_iOS神器.ipa": {
+    "file": "f448e8df.png",
+    "name": "玻璃助手",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/玻璃助手【开启液态玻璃】": {
+    "file": "f448e8df.png",
+    "name": "玻璃助手",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/AirBeep【禁用通话提示音】/airbeep-v2.4.1_iOS神器.ipa": {
+    "file": "e116b9fd.png",
+    "name": "airbeep",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/AirBeep【禁用通话提示音】": {
+    "file": "e116b9fd.png",
+    "name": "airbeep",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/AnimationSpeed【UI动画加速】/AnimationSpeed_1.0.1_巨魔玩家.tipa": {
+    "file": "db59741b.png",
+    "name": "AnimationSpeed",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/AnimationSpeed【UI动画加速】": {
+    "file": "db59741b.png",
+    "name": "AnimationSpeed",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/AudioRecorder【通话录音】/AudioRecorder_6.0.2_破解 汉化_巨魔玩家.ipa": {
+    "file": "268af8a9.png",
+    "name": "AudioRecorder",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/AudioRecorder【通话录音】": {
+    "file": "268af8a9.png",
+    "name": "AudioRecorder",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Blossom【动态壁纸】/Blossom_动态壁纸_1.0.2_巨魔玩家.tipa": {
+    "file": "ba7b9681.png",
+    "name": "Blossom",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Blossom【动态壁纸】": {
+    "file": "ba7b9681.png",
+    "name": "Blossom",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/LingDongGG【灵动岛悬浮球】/LingDongGG_2.0_巨魔玩家.ipa": {
+    "file": "cda7fa8e.png",
+    "name": "LingDongGG",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/LingDongGG【灵动岛悬浮球】": {
+    "file": "cda7fa8e.png",
+    "name": "LingDongGG",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/iMemScan【游戏修改器】/iMemScan_1.2.7_游戏修改器.ipa": {
+    "file": "15dac736.png",
+    "name": "iMemScan",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/iMemScan【游戏修改器】": {
+    "file": "15dac736.png",
+    "name": "iMemScan",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/IconLib【应用图标下载】/IconLib（应用图标）_1.2_巨魔玩家.ipa": {
+    "file": "7ae7a5e8.png",
+    "name": "IconLib（应用图标）",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/IconLib【应用图标下载】": {
+    "file": "7ae7a5e8.png",
+    "name": "IconLib（应用图标）",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/iOSClean【清理iOS系统缓存】/iOSCleanPro_1.0_巨魔玩家.ipa": {
+    "file": "4df706c6.png",
+    "name": "iOSCleanPro",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/iOSClean【清理iOS系统缓存】": {
+    "file": "4df706c6.png",
+    "name": "iOSCleanPro",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Reveil【硬件检测】/Reveil_3.3.2-413_巨魔玩家.tipa": {
+    "file": "d2710084.png",
+    "name": "Reveil",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Reveil【硬件检测】": {
+    "file": "d2710084.png",
+    "name": "Reveil",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollNFC【巨魔NFC】/TrollNFC_1.3-806【免费至4001年】_巨魔玩家.ipa": {
+    "file": "18ba2743.png",
+    "name": "TrollNFC",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollNFC【巨魔NFC】": {
+    "file": "18ba2743.png",
+    "name": "TrollNFC",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollSIMSwitcher【蜂窝切换器】/TrollSIMSwitcher_1.3_巨魔玩家.tipa": {
+    "file": "ab12cfd4.png",
+    "name": "TrollSIMSwitcher",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollSIMSwitcher【蜂窝切换器】": {
+    "file": "ab12cfd4.png",
+    "name": "TrollSIMSwitcher",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollVNC【巨魔VNC】/TrollVNC_1.6_巨魔玩家.tipa": {
+    "file": "4bf8f15d.png",
+    "name": "TrollVNC",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollVNC【巨魔VNC】": {
+    "file": "4bf8f15d.png",
+    "name": "TrollVNC",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/图标库【AppStore图片下载】/图标库2.5bata_iOS神器.ipa": {
+    "file": "fb7ca69e.png",
+    "name": "图标库",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/图标库【AppStore图片下载】": {
+    "file": "fb7ca69e.png",
+    "name": "图标库",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/修图工具/ProKnockout_iOS神器.ipa": {
+    "file": "6c3d9320.png",
+    "name": "ProKnockout",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/修图工具": {
+    "file": "6c3d9320.png",
+    "name": "ProKnockout",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/loon【代理抓包工具】/Loon_3.2.5(800)TF_iOS神器.ipa": {
+    "file": "3bd9eab2.png",
+    "name": "Loon",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/loon【代理抓包工具】": {
+    "file": "3bd9eab2.png",
+    "name": "Loon",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/YouTube_Music/YouTube Music_8.10.2_多功能_iOS神器.ipa": {
+    "file": "79e5ae72.png",
+    "name": "YouTube",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/YouTube_Music": {
+    "file": "79e5ae72.png",
+    "name": "YouTube",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/游戏/GTA重制版三部曲，仅限ios16以上/GTA：Vice City - Definitive_ios神器-王甲敬的Mac mini.ipa": {
+    "file": "6c44b4c7.png",
+    "name": "GTA：Vice",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/游戏/GTA重制版三部曲，仅限ios16以上": {
+    "file": "6c44b4c7.png",
+    "name": "GTA：Vice",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/播放器/SenPlayer_5.5.0_解锁Pro_iOS神器.tipa": {
+    "file": "3fb7662a.png",
+    "name": "SenPlayer",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/播放器": {
+    "file": "3fb7662a.png",
+    "name": "SenPlayer",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Cyanide【DarkSword漏洞利用工具】/CyanideX【d1y增强+汉化】/CyanideX-1.9.2.2_原版_iOS神器.ipa": {
+    "file": "d2b176aa.png",
+    "name": "CyanideX",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Cyanide【DarkSword漏洞利用工具】/CyanideX【d1y增强+汉化】": {
+    "file": "d2b176aa.png",
+    "name": "CyanideX",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CellularInfo【蜂窝数据信息】/1.1.1/CellularInfo_1.1.1_iOS_12.2+使用_巨魔玩家.tipa": {
+    "file": "a3ea3492.png",
+    "name": "CellularInfo",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CellularInfo【蜂窝数据信息】/1.1.1": {
+    "file": "a3ea3492.png",
+    "name": "CellularInfo",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CellularInfo【蜂窝数据信息】/1.1.3/CellularInfo_1.1.3_iOS_12.2+使用_巨魔玩家.tipa": {
+    "file": "a5d2b152.png",
+    "name": "CellularInfo",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CellularInfo【蜂窝数据信息】/1.1.3": {
+    "file": "a5d2b152.png",
+    "name": "CellularInfo",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/签名工具/轻松签/轻松签1/轻松签 _5.0.1_巨魔玩家.ipa": {
+    "file": "8d09896c.png",
+    "name": "轻松签",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/签名工具/轻松签/轻松签1": {
+    "file": "8d09896c.png",
+    "name": "轻松签",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器/DJ多多/DJ多多_3.9.0_解锁vip-王甲敬的Mac mini.ipa": {
+    "file": "00ec052b.png",
+    "name": "DJ多多",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器/DJ多多": {
+    "file": "00ec052b.png",
+    "name": "DJ多多",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/LiveContainer+SideStore【二合一版本】/LiveContainer+SideStore_3.8.0_iOS神器.ipa": {
+    "file": "36a62457.png",
+    "name": "LiveContainer+SideStore",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/LiveContainer+SideStore【二合一版本】": {
+    "file": "36a62457.png",
+    "name": "LiveContainer+SideStore",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/mdc0【隐藏工具】/mdc0_1.1_iOS神器.ipa": {
+    "file": "f6b897b0.png",
+    "name": "mdc0",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/mdc0【隐藏工具】": {
+    "file": "f6b897b0.png",
+    "name": "mdc0",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/AirliftSilence【禁用通话提示音】/AirliftSilence_1.0.0_iOS神器.ipa": {
+    "file": "a25fe5e5.png",
+    "name": "AirliftSilence",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/AirliftSilence【禁用通话提示音】": {
+    "file": "a25fe5e5.png",
+    "name": "AirliftSilence",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/AlDente【电池助手】/AlDente1.1_巨魔玩家.tipa": {
+    "file": "742fe4e3.png",
+    "name": "AlDente",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/AlDente【电池助手】": {
+    "file": "742fe4e3.png",
+    "name": "AlDente",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/DebManager【deb提取及转换】/DebManager_1.0.0_汉化_巨魔玩家.ipa": {
+    "file": "74f3681c.png",
+    "name": "DebManager",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/DebManager【deb提取及转换】": {
+    "file": "74f3681c.png",
+    "name": "DebManager",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CopyLog【巨魔粘贴板】/CopyLog_1.7_汉化免费版_巨魔玩家.tipa": {
+    "file": "d16fe70c.png",
+    "name": "CopyLog",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CopyLog【巨魔粘贴板】": {
+    "file": "d16fe70c.png",
+    "name": "CopyLog",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Deb提取【下载deb，打包dylib】/Deb提取_3.2_iOS神器.ipa": {
+    "file": "646c1811.png",
+    "name": "Deb提取",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Deb提取【下载deb，打包dylib】": {
+    "file": "646c1811.png",
+    "name": "Deb提取",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Fontfix【修改字体】/Fontfix_1.8.1_巨魔玩家.ipa": {
+    "file": "eb43f29c.png",
+    "name": "Fontfix",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Fontfix【修改字体】": {
+    "file": "eb43f29c.png",
+    "name": "Fontfix",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/GestaltEdit【多功能工具箱】】/GestaltEdit_1.1.9_iOS神器.ipa": {
+    "file": "a08e791b.png",
+    "name": "GestaltEdit",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/GestaltEdit【多功能工具箱】】": {
+    "file": "a08e791b.png",
+    "name": "GestaltEdit",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/iOSspeed【UI加速+强刷5G】/iOSspeed_1.02_PRO_巨魔玩家.tipa": {
+    "file": "59fb526d.png",
+    "name": "iOSspeed",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/iOSspeed【UI加速+强刷5G】": {
+    "file": "59fb526d.png",
+    "name": "iOSspeed",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/IPCCReplacer/IPCC Replacer巨魔版3.0.7_巨魔玩家.tipa": {
+    "file": "c91a6755.png",
+    "name": "IPCC",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/IPCCReplacer": {
+    "file": "c91a6755.png",
+    "name": "IPCC",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/mdcX【隐藏工具】/mdcX_v1.4.0_iOS神器.ipa": {
+    "file": "7022c323.png",
+    "name": "mdcX",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/mdcX【隐藏工具】": {
+    "file": "7022c323.png",
+    "name": "mdcX",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Residue【清理卸载残留】/Residue_1.0_巨魔玩家.tipa": {
+    "file": "32802d3c.png",
+    "name": "Residue",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Residue【清理卸载残留】": {
+    "file": "32802d3c.png",
+    "name": "Residue",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Repo4Tweak【DEB插件提取工具】/Repo4Tweak_v3.3.4_下载DEB_巨魔玩家.ipa": {
+    "file": "98d9e29a.png",
+    "name": "Repo4Tweak",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Repo4Tweak【DEB插件提取工具】": {
+    "file": "98d9e29a.png",
+    "name": "Repo4Tweak",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollAppDuplicator【应用复制器】/TrollAppDuplicator 1.2_巨魔玩家.tipa": {
+    "file": "3ef0eca0.png",
+    "name": "TrollAppDuplicator",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollAppDuplicator【应用复制器】": {
+    "file": "3ef0eca0.png",
+    "name": "TrollAppDuplicator",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/一键注销/一键注销_巨魔玩家.tipa": {
+    "file": "c5049979.png",
+    "name": "一键注销",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/一键注销": {
+    "file": "c5049979.png",
+    "name": "一键注销",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollInstallerMDC/TrollInstallerMDC_1.0.1已企业签名.ipa": {
+    "file": "9362fdc7.png",
+    "name": "TrollInstallerMDC",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollInstallerMDC": {
+    "file": "9362fdc7.png",
+    "name": "TrollInstallerMDC",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollStar【巨魔安装器】/TrollStarTE_2.0_巨魔玩家.ipa": {
+    "file": "a89af61c.png",
+    "name": "TrollStarTE",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollStar【巨魔安装器】": {
+    "file": "a89af61c.png",
+    "name": "TrollStarTE",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/一键修改【隐藏工具】/一键修改_0.1.3_iOS神器.ipa": {
+    "file": "cedd3214.png",
+    "name": "一键修改",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/一键修改【隐藏工具】": {
+    "file": "cedd3214.png",
+    "name": "一键修改",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/两仪 twoyi【安卓模拟器】/twoyi_1.2.6_iOS神器.ipa": {
+    "file": "23b86cad.png",
+    "name": "twoyi",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/两仪 twoyi【安卓模拟器】": {
+    "file": "23b86cad.png",
+    "name": "twoyi",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/AI工具/AI Chatbot_解锁高级订阅_iOS神器.ipa": {
+    "file": "bcb1ac1e.png",
+    "name": "AI",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/AI工具": {
+    "file": "bcb1ac1e.png",
+    "name": "AI",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/TIM/TIM官替_839220.ipa": {
+    "file": "6556c002.png",
+    "name": "TIM官替",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/TIM": {
+    "file": "6556c002.png",
+    "name": "TIM官替",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/剪映/剪映国际版（解除pro）_ios神器.ipa": {
+    "file": "33c29f7e.png",
+    "name": "剪映国际版（解除pro）",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/剪映": {
+    "file": "33c29f7e.png",
+    "name": "剪映国际版（解除pro）",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/迅雷/迅雷_5.0_iOS神器.ipa": {
+    "file": "ea63c234.png",
+    "name": "迅雷",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/迅雷": {
+    "file": "ea63c234.png",
+    "name": "迅雷",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/AirTroller_支持隔空投送多人和自定义图像/AirTroller-1.0_巨魔玩家.ipa": {
+    "file": "0e31ba51.png",
+    "name": "AirTroller",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/AirTroller_支持隔空投送多人和自定义图像": {
+    "file": "0e31ba51.png",
+    "name": "AirTroller",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/Grok/Grok_IOS神器.ipa": {
+    "file": "9e95a813.png",
+    "name": "Grok",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/Grok": {
+    "file": "9e95a813.png",
+    "name": "Grok",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/Telegram/Telegram_11.5.2_去截图限制_iOS神器.ipa": {
+    "file": "befba919.png",
+    "name": "Telegram",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/Telegram": {
+    "file": "befba919.png",
+    "name": "Telegram",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/VidList【国外浮力软件】/VidList_2.1_iOS神器.ipa": {
+    "file": "c817b45e.png",
+    "name": "VidList",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/VidList【国外浮力软件】": {
+    "file": "c817b45e.png",
+    "name": "VidList",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/签名工具/Feather/Feather_v1.4.1_巨魔玩家].tipa": {
+    "file": "26621b72.png",
+    "name": "Feather",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/签名工具/Feather": {
+    "file": "26621b72.png",
+    "name": "Feather",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/科学上网/Quantumult X【圈X】/Quantumult X-1.4.2_巨魔玩家.tipa": {
+    "file": "8efc48da.png",
+    "name": "Quantumult",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/科学上网/Quantumult X【圈X】": {
+    "file": "8efc48da.png",
+    "name": "Quantumult",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/DiPlay【让安卓车机实现CarPlay】/WQManager【应用数据备份+恢复、清理缓存】/WQManager_0.3.1_iOS神器.ipa": {
+    "file": "d412172f.png",
+    "name": "WQManager",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/DiPlay【让安卓车机实现CarPlay】/WQManager【应用数据备份+恢复、清理缓存】": {
+    "file": "d412172f.png",
+    "name": "WQManager",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/EnsWilde【全套工具】/EnsWilde 安装包/EnsWilde 3.1.3_iOS神器.ipa": {
+    "file": "e5a540fa.png",
+    "name": "EnsWilde",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/EnsWilde【全套工具】/EnsWilde 安装包": {
+    "file": "e5a540fa.png",
+    "name": "EnsWilde",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/AppRetro【巨魔升降级应用】/巨魔专属/AppRetro_1.1_巨魔玩家.ipa": {
+    "file": "7a2ea25f.png",
+    "name": "AppRetro",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/AppRetro【巨魔升降级应用】/巨魔专属": {
+    "file": "7a2ea25f.png",
+    "name": "AppRetro",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CellularInfo【蜂窝数据信息】/1.1/CellularInfo蜂窝数据信息_1.1_min_iOS_12.0_巨魔玩家.tipa": {
+    "file": "1a0cd619.png",
+    "name": "CellularInfo蜂窝数据信息",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CellularInfo【蜂窝数据信息】/1.1": {
+    "file": "1a0cd619.png",
+    "name": "CellularInfo蜂窝数据信息",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CellularInfo【蜂窝数据信息】/1.1.2/CellularInfo_1.1.2_iOS_12.0+使用_巨魔玩家.tipa": {
+    "file": "212bccb4.png",
+    "name": "CellularInfo",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CellularInfo【蜂窝数据信息】/1.1.2": {
+    "file": "212bccb4.png",
+    "name": "CellularInfo",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CellularInfo【蜂窝数据信息】/1.0/CellularInfo蜂窝数据信息_1.0_巨魔玩家.tipa": {
+    "file": "1265a6a8.png",
+    "name": "CellularInfo蜂窝数据信息",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CellularInfo【蜂窝数据信息】/1.0": {
+    "file": "1265a6a8.png",
+    "name": "CellularInfo蜂窝数据信息",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Henge【在 iPhone 和 iPad 上运行 macOS】/巨魔专用/Henge_0.2_iOS神器.tipa": {
+    "file": "19bd04dc.png",
+    "name": "Henge",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Henge【在 iPhone 和 iPad 上运行 macOS】/巨魔专用": {
+    "file": "19bd04dc.png",
+    "name": "Henge",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Henge【在 iPhone 和 iPad 上运行 macOS】/自签专用/Henge_0.2_iOS神器.tipa": {
+    "file": "34365f69.png",
+    "name": "Henge",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Henge【在 iPhone 和 iPad 上运行 macOS】/自签专用": {
+    "file": "34365f69.png",
+    "name": "Henge",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/游戏/燃烧的蔬菜4：新鲜战队/iOS8.0+/燃烧的蔬菜4 新鲜战队v1.3.2_iOS神器.ipa": {
+    "file": "b0924e09.png",
+    "name": "燃烧的蔬菜4",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/游戏/燃烧的蔬菜4：新鲜战队/iOS8.0+": {
+    "file": "b0924e09.png",
+    "name": "燃烧的蔬菜4",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/观影神器/牛牛_1.4.8_去广告版/再安装-2.ipa": {
+    "file": "34f908f7.png",
+    "name": "再安装",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/观影神器/牛牛_1.4.8_去广告版": {
+    "file": "34f908f7.png",
+    "name": "再安装",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器/酷狗概念版/酷狗概念版_2.5.5_iOS神器.ipa": {
+    "file": "24bc6119.png",
+    "name": "酷狗概念版",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器/酷狗概念版": {
+    "file": "24bc6119.png",
+    "name": "酷狗概念版",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/EnsWilde【全套工具】/jitterbugpair/1.3.1 版本/JitterbugLite.ipa": {
+    "file": "49e05741.png",
+    "name": "JitterbugLite",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/EnsWilde【全套工具】/jitterbugpair/1.3.1 版本": {
+    "file": "49e05741.png",
+    "name": "JitterbugLite",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CarMovie_1.2_巨魔玩家.tipa": {
+    "file": "b719c4c8.png",
+    "name": "CarMovie",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家": {
+    "file": "b719c4c8.png",
+    "name": "CarMovie",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/djay_5.2.6_解锁Pro_ios神器.ipa": {
+    "file": "e32700f4.png",
+    "name": "djay",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件": {
+    "file": "e32700f4.png",
+    "name": "djay",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/经纬有方_3.6.0_1753794823.ipa": {
+    "file": "214bacde.png",
+    "name": "经纬有方",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅": {
+    "file": "214bacde.png",
+    "name": "经纬有方",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Force Duo【强制适配iPhoneDuo】/ForceDuo-2.1_iOS神器.ipa": {
+    "file": "2463c957.png",
+    "name": "ForceDuo",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Force Duo【强制适配iPhoneDuo】": {
+    "file": "2463c957.png",
+    "name": "ForceDuo",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/BattLab【电池体检】/BattLab_0.1.2_iOS神器.ipa": {
+    "file": "22c66158.png",
+    "name": "BattLab",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/BattLab【电池体检】": {
+    "file": "22c66158.png",
+    "name": "BattLab",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/SideInstaller【安装LiveContainer+SideStore工具】/SideInstaller_2.4.2_iOS神器_公众号iOS神器.ipa": {
+    "file": "a6e548c3.png",
+    "name": "SideInstaller",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/SideInstaller【安装LiveContainer+SideStore工具】": {
+    "file": "a6e548c3.png",
+    "name": "SideInstaller",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Legizmo【手表配对】/Legizmo_4.2.3手表配对_巨魔玩家.tipa": {
+    "file": "3f2fd81c.png",
+    "name": "Legizmo",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Legizmo【手表配对】": {
+    "file": "3f2fd81c.png",
+    "name": "Legizmo",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/batteried【电池GIF美化】/batteried_1.0_巨魔玩家.tipa": {
+    "file": "c335e873.png",
+    "name": "batteried",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/batteried【电池GIF美化】": {
+    "file": "c335e873.png",
+    "name": "batteried",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Bootstrap/prefs_fix.ipa": {
+    "file": "e68867cb.png",
+    "name": "prefs",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Bootstrap": {
+    "file": "e68867cb.png",
+    "name": "prefs",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/batteried【WiFi密码查看器】 - 副本/WiFiList_查看WiFi密码_巨魔玩家.ipa": {
+    "file": "dd5fe412.png",
+    "name": "WiFiList",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/batteried【WiFi密码查看器】 - 副本": {
+    "file": "dd5fe412.png",
+    "name": "WiFiList",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CAPerfHUDS【wift帧率显示】/WiFiList_1.0_WiFi密码查看器_巨魔玩家.tipa": {
+    "file": "b6e99443.png",
+    "name": "WiFiList",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CAPerfHUDS【wift帧率显示】": {
+    "file": "b6e99443.png",
+    "name": "WiFiList",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CarWall【更换CarPlay壁纸】/CarWall_1.6_iOS神器.ipa": {
+    "file": "114883f8.png",
+    "name": "CarWall",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/CarWall【更换CarPlay壁纸】": {
+    "file": "114883f8.png",
+    "name": "CarWall",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/ClearFilzaResidue【清除残留】/ClearResidue_1.0_巨魔玩家.tipa": {
+    "file": "32fad297.png",
+    "name": "ClearResidue",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/ClearFilzaResidue【清除残留】": {
+    "file": "32fad297.png",
+    "name": "ClearResidue",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/DarkSpeed【网速悬浮】/DarkSpeed_1.0-1_iOS神器.ipa": {
+    "file": "113d33b8.png",
+    "name": "DarkSpeed",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/DarkSpeed【网速悬浮】": {
+    "file": "113d33b8.png",
+    "name": "DarkSpeed",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Derootifier【转无根】/Derootifier转无根_巨魔玩家.tipa": {
+    "file": "2846bae0.png",
+    "name": "Derootifier转无根",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Derootifier【转无根】": {
+    "file": "2846bae0.png",
+    "name": "Derootifier转无根",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/EnsWilde【禁用录音提示音】/EnsWilde_禁用录音提示音_2.0_巨魔玩家.ipa": {
+    "file": "63fbdbee.png",
+    "name": "EnsWilde",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/EnsWilde【禁用录音提示音】": {
+    "file": "63fbdbee.png",
+    "name": "EnsWilde",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Filza_SBX_Token【文件管理器，支持iOS17.0-26.0.1】/Filza_SBX_Token_iOS神器.ipa": {
+    "file": "891a8631.png",
+    "name": "Filza",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Filza_SBX_Token【文件管理器，支持iOS17.0-26.0.1】": {
+    "file": "891a8631.png",
+    "name": "Filza",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/IPCCInstalle【IPCC安装器】/IPCCInstaller_1.1-1_巨魔玩家.tipa": {
+    "file": "9b7da208.png",
+    "name": "IPCCInstaller",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/IPCCInstalle【IPCC安装器】": {
+    "file": "9b7da208.png",
+    "name": "IPCCInstaller",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/ImmortalizerTS【真后台】/ImmortalizerTS_1.0beta_巨魔玩家.tipa": {
+    "file": "358d64af.png",
+    "name": "ImmortalizerTS",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/ImmortalizerTS【真后台】": {
+    "file": "358d64af.png",
+    "name": "ImmortalizerTS",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/InjectWeChat【微信插件注入工具】/InjectWeChat1.1-2.tipa": {
+    "file": "7a5c5878.png",
+    "name": "InjectWeChat",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/InjectWeChat【微信插件注入工具】": {
+    "file": "7a5c5878.png",
+    "name": "InjectWeChat",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/NoCameraSound【无相机声音】/NoCameraSound-5.8_巨魔玩家.ipa": {
+    "file": "447f9b1a.png",
+    "name": "NoCameraSound",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/NoCameraSound【无相机声音】": {
+    "file": "447f9b1a.png",
+    "name": "NoCameraSound",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/MuteOTA【阻止 OTA升级】/MuteOTA_2.4_巨魔玩家.ipa": {
+    "file": "945bcda5.png",
+    "name": "MuteOTA",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/MuteOTA【阻止 OTA升级】": {
+    "file": "945bcda5.png",
+    "name": "MuteOTA",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/PerfScan【电池数据、性能扫描】/PerfScan-1.0_iOS神器.ipa": {
+    "file": "5ca7ad72.png",
+    "name": "PerfScan",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/PerfScan【电池数据、性能扫描】": {
+    "file": "5ca7ad72.png",
+    "name": "PerfScan",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Picasso/Picasso_v3.0.1_巨魔玩家.ipa": {
+    "file": "0087ef2a.png",
+    "name": "Picasso",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Picasso": {
+    "file": "0087ef2a.png",
+    "name": "Picasso",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/RebootTools【重启工具】/RebootTools_1.2.1_巨魔玩家.tipa": {
+    "file": "37924848.png",
+    "name": "RebootTools",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/RebootTools【重启工具】": {
+    "file": "37924848.png",
+    "name": "RebootTools",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/PostBox【插件提取】/PostBox_0.8.1_中文版_巨魔玩家.ipa": {
+    "file": "efdd0022.png",
+    "name": "PostBox",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/PostBox【插件提取】": {
+    "file": "efdd0022.png",
+    "name": "PostBox",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/PureKFD【巨魔安装器-支持16.6 及以下】/purekfd_巨魔玩家.ipa": {
+    "file": "215e56ef.png",
+    "name": "purekfd",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/PureKFD【巨魔安装器-支持16.6 及以下】": {
+    "file": "215e56ef.png",
+    "name": "purekfd",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/RingTonesManager【自定义铃声】/RingTonesManager_1.1-4_巨魔玩家.ipa": {
+    "file": "1af1ff67.png",
+    "name": "RingTonesManager",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/RingTonesManager【自定义铃声】": {
+    "file": "1af1ff67.png",
+    "name": "RingTonesManager",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/schemeshare【提取系统文件工具】/schemeshare_1.0_巨魔玩家.ipa": {
+    "file": "4c90e369.png",
+    "name": "schemeshare",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/schemeshare【提取系统文件工具】": {
+    "file": "4c90e369.png",
+    "name": "schemeshare",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/ResolutionSetter【修改分辨率】/ResolutionSetter修改分辨率_1.3_巨魔玩家.tipa": {
+    "file": "7e50fb43.png",
+    "name": "ResolutionSetter修改分辨率",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/ResolutionSetter【修改分辨率】": {
+    "file": "7e50fb43.png",
+    "name": "ResolutionSetter修改分辨率",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/RespringApp【一键注销，支持自签】/RespringApp_一键注销_1.0_ios神器.ipa": {
+    "file": "8fac0ba9.png",
+    "name": "RespringApp",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/RespringApp【一键注销，支持自签】": {
+    "file": "8fac0ba9.png",
+    "name": "RespringApp",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/roothide【Var清理工具】/roothide_1.0_巨魔玩家.tipa": {
+    "file": "77f7098f.png",
+    "name": "roothide",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/roothide【Var清理工具】": {
+    "file": "77f7098f.png",
+    "name": "roothide",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Serotonin【血清素】/Serotonin_1.2.1_巨魔玩家.tipa": {
+    "file": "6fd1d6a0.png",
+    "name": "Serotonin",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Serotonin【血清素】": {
+    "file": "6fd1d6a0.png",
+    "name": "Serotonin",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollApps/org.resonance.store_TrollApps_2.1_巨魔玩家.ipa": {
+    "file": "dcc35a11.png",
+    "name": "org.resonance.store",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollApps": {
+    "file": "dcc35a11.png",
+    "name": "org.resonance.store",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollClear【巨魔环境系统清理工具】/TrollClear-巨魔环境系统清理工具_1.0_巨魔玩家.ipa": {
+    "file": "58f3b1b7.png",
+    "name": "TrollClear",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollClear【巨魔环境系统清理工具】": {
+    "file": "58f3b1b7.png",
+    "name": "TrollClear",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollInstallerDark【巨魔安装器，支持iOS 15.7.2 至 15.8.x 的 arm64 设备】/TrollInstallerDark_1.0_巨魔玩家.ipa": {
+    "file": "4c727906.png",
+    "name": "TrollInstallerDark",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollInstallerDark【巨魔安装器，支持iOS 15.7.2 至 15.8.x 的 arm64 设备】": {
+    "file": "4c727906.png",
+    "name": "TrollInstallerDark",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollMisaka【巨魔安装器】/TrollMisaka-v1.0_巨魔玩家.ipa": {
+    "file": "9017fab4.png",
+    "name": "TrollMisaka",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollMisaka【巨魔安装器】": {
+    "file": "9017fab4.png",
+    "name": "TrollMisaka",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollWatcher lite【悬浮球快捷跳转工具】/TrollWatcherlite_1.0.0_巨魔玩家.ipa": {
+    "file": "381fa63b.png",
+    "name": "TrollWatcherlite",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollWatcher lite【悬浮球快捷跳转工具】": {
+    "file": "381fa63b.png",
+    "name": "TrollWatcherlite",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Wi-Fi开关/Wi-Fi开关_1.0_巨魔玩家.tipa": {
+    "file": "4e98b51f.png",
+    "name": "Wi",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Wi-Fi开关": {
+    "file": "4e98b51f.png",
+    "name": "Wi",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/WQToolkit【文件管理+多功能工具箱】/WQToolkit_1.0_iOS神器.ipa": {
+    "file": "10275e9d.png",
+    "name": "WQToolkit",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/WQToolkit【文件管理+多功能工具箱】": {
+    "file": "10275e9d.png",
+    "name": "WQToolkit",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/WiFiList【WiFi密码查看器】/WiFiList_查看WiFi密码_巨魔玩家.ipa": {
+    "file": "62fd7763.png",
+    "name": "WiFiList",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/WiFiList【WiFi密码查看器】": {
+    "file": "62fd7763.png",
+    "name": "WiFiList",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/XTools【X工具箱】/XTools_巨魔玩家.tipa": {
+    "file": "d2321be6.png",
+    "name": "XTools",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/XTools【X工具箱】": {
+    "file": "d2321be6.png",
+    "name": "XTools",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/提示APP【显示巨魔安装，仅供娱乐】/Tips_9.0 仅供娱乐_巨魔玩家.ipa": {
+    "file": "c7b487db.png",
+    "name": "Tips",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/提示APP【显示巨魔安装，仅供娱乐】": {
+    "file": "c7b487db.png",
+    "name": "Tips",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/启用QUIC/EnableQUIC_1.2.4_巨魔玩家.tipa": {
+    "file": "8d877121.png",
+    "name": "EnableQUIC",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/启用QUIC": {
+    "file": "8d877121.png",
+    "name": "EnableQUIC",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/巨魔分屏/巨魔分屏_2.0_Free到期2038年_巨魔玩家.ipa": {
+    "file": "a55a84bc.png",
+    "name": "巨魔分屏",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/巨魔分屏": {
+    "file": "a55a84bc.png",
+    "name": "巨魔分屏",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/蓝牙开关/蓝牙开关_1.0_巨魔玩家.tipa": {
+    "file": "2532b5ad.png",
+    "name": "蓝牙开关",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/蓝牙开关": {
+    "file": "2532b5ad.png",
+    "name": "蓝牙开关",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/脱壳降级工具/脱壳降级工具_1.01_巨魔玩家.ipa": {
+    "file": "3fd33e7c.png",
+    "name": "脱壳降级工具",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/脱壳降级工具": {
+    "file": "3fd33e7c.png",
+    "name": "脱壳降级工具",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/网速测速/网络测速_1.8.1_ios神器.ipa": {
+    "file": "45b77816.png",
+    "name": "网络测速",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/网速测速": {
+    "file": "45b77816.png",
+    "name": "网络测速",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/铃声管理/铃声管理_巨魔玩家.tipa": {
+    "file": "d08e2759.png",
+    "name": "铃声管理",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/铃声管理": {
+    "file": "d08e2759.png",
+    "name": "铃声管理",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/a-Shell mini【免费终端模拟器】/a-Shell mini-2.4.0_iOS神器.ipa": {
+    "file": "a1e82ccc.png",
+    "name": "a",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/a-Shell mini【免费终端模拟器】": {
+    "file": "a1e82ccc.png",
+    "name": "a",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/B站第三方软件/Bili You_1.1.5_ios神器-王甲敬的Mac mini.ipa": {
+    "file": "0bbfe0d2.png",
+    "name": "Bili",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/B站第三方软件": {
+    "file": "0bbfe0d2.png",
+    "name": "Bili",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/小米计算器/小米计算器_ios神器-王甲敬的Mac mini.ipa": {
+    "file": "7d6ce1d0.png",
+    "name": "小米计算器",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/小米计算器": {
+    "file": "7d6ce1d0.png",
+    "name": "小米计算器",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/应用锁1/应用锁 -1.0.1_仅砸壳_ios神器.ipa": {
+    "file": "79e9ae59.png",
+    "name": "应用锁",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/应用锁1": {
+    "file": "79e9ae59.png",
+    "name": "应用锁",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/解析某音无水印视频/解析抖音无水印视频_iOS神器.ipa": {
+    "file": "66926f61.png",
+    "name": "解析抖音无水印视频",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/解析某音无水印视频": {
+    "file": "66926f61.png",
+    "name": "解析抖音无水印视频",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/AdGuard/AdGuard Pro_4.5.8_ios神器.ipa": {
+    "file": "54134895.png",
+    "name": "AdGuard",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/AdGuard": {
+    "file": "54134895.png",
+    "name": "AdGuard",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/ProCCD/ProCCD-4.4.1_iOS神器.ipa": {
+    "file": "bee370ec.png",
+    "name": "ProCCD",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/ProCCD": {
+    "file": "bee370ec.png",
+    "name": "ProCCD",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/PoPo日记/PoPo日记_2.6_iOS神器.ipa": {
+    "file": "a10ef297.png",
+    "name": "PoPo日记",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/PoPo日记": {
+    "file": "a10ef297.png",
+    "name": "PoPo日记",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/小影/小影_9.23.6_VIP_ios神器.ipa": {
+    "file": "d8110cdb.png",
+    "name": "小影",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/小影": {
+    "file": "d8110cdb.png",
+    "name": "小影",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/天天计算器/天天计算器_11.10_付费砸壳_iOS神器.ipa": {
+    "file": "5da1c393.png",
+    "name": "天天计算器",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/天天计算器": {
+    "file": "5da1c393.png",
+    "name": "天天计算器",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/威锋/威锋_7.0.5_去广告_iOS神器.ipa": {
+    "file": "b68973c3.png",
+    "name": "威锋",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/威锋": {
+    "file": "b68973c3.png",
+    "name": "威锋",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/垃圾短信电话拦截/拦截猫_1.3.14_解锁会员_iOS神器.ipa": {
+    "file": "f71b9783.png",
+    "name": "拦截猫",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/垃圾短信电话拦截": {
+    "file": "f71b9783.png",
+    "name": "拦截猫",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/小象超市/小象超市_6.47.0_去广_iOS神器.ipa": {
+    "file": "d01c5d98.png",
+    "name": "小象超市",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/小象超市": {
+    "file": "d01c5d98.png",
+    "name": "小象超市",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/拒之【骚扰电话拦截助手】/拒之_2.2.0.ipa": {
+    "file": "7f53043f.png",
+    "name": "拒之",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/拒之【骚扰电话拦截助手】": {
+    "file": "7f53043f.png",
+    "name": "拒之",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/截长图工具/滚动截屏Pro_1.0.2_巨魔玩家.ipa": {
+    "file": "3ee618b3.png",
+    "name": "滚动截屏Pro",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/截长图工具": {
+    "file": "3ee618b3.png",
+    "name": "滚动截屏Pro",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/支付宝/支付宝_纯净多开_10.5.26_ios神器.ipa": {
+    "file": "7a895812.png",
+    "name": "支付宝",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/支付宝": {
+    "file": "7a895812.png",
+    "name": "支付宝",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/百度贴吧/百度贴吧 12.36.1[砸壳版]-王甲敬的Mac mini.ipa": {
+    "file": "e8138b2f.png",
+    "name": "百度贴吧",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/百度贴吧": {
+    "file": "e8138b2f.png",
+    "name": "百度贴吧",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/盒马/盒马_6.17.0.ipa": {
+    "file": "8b7d935d.png",
+    "name": "盒马",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/盒马": {
+    "file": "8b7d935d.png",
+    "name": "盒马",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/美颜相机/美颜相机_iOS神器.ipa": {
+    "file": "645bc8dc.png",
+    "name": "美颜相机",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/美颜相机": {
+    "file": "645bc8dc.png",
+    "name": "美颜相机",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/知乎/知乎 8.51.0[砸壳版]-王甲敬的Mac mini.ipa": {
+    "file": "8faf90f4.png",
+    "name": "知乎",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/知乎": {
+    "file": "8faf90f4.png",
+    "name": "知乎",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/腾讯新闻/腾讯新闻_7.1.60-王甲敬的Mac mini.ipa": {
+    "file": "6d3e1eb7.png",
+    "name": "腾讯新闻",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/腾讯新闻": {
+    "file": "6d3e1eb7.png",
+    "name": "腾讯新闻",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/超级应用锁/超级应用锁-1.0.1_仅砸壳_iOS神器.ipa": {
+    "file": "58399406.png",
+    "name": "超级应用锁",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/超级应用锁": {
+    "file": "58399406.png",
+    "name": "超级应用锁",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/钉钉/钉钉_注入Faketoole_iOS神器.ipa": {
+    "file": "07d20c8b.png",
+    "name": "钉钉",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/实用工具/钉钉": {
+    "file": "07d20c8b.png",
+    "name": "钉钉",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/LocalDevVPN/LocalDevVPN-1.3.0_iOS神器.ipa": {
+    "file": "99089194.png",
+    "name": "LocalDevVPN",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/LocalDevVPN": {
+    "file": "99089194.png",
+    "name": "LocalDevVPN",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/Quantumult X【圈X】/Quantumult X-1.5.1_全权限_巨魔玩家.ipa": {
+    "file": "17d2b21a.png",
+    "name": "Quantumult",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/Quantumult X【圈X】": {
+    "file": "17d2b21a.png",
+    "name": "Quantumult",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/AdGuard【广告拦截器】/AdGuardPro_4.4.0_巨魔玩家.ipa": {
+    "file": "9561b12e.png",
+    "name": "AdGuardPro",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/AdGuard【广告拦截器】": {
+    "file": "9561b12e.png",
+    "name": "AdGuardPro",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/Picsart【美易全能编辑器】/Picsart_26.5.5_Premium_iOS神器.ipa": {
+    "file": "3617ac8b.png",
+    "name": "Picsart",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/Picsart【美易全能编辑器】": {
+    "file": "3617ac8b.png",
+    "name": "Picsart",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/Stash【代理抓包工具】/Stash_3.1.0_破解版_iOS神器.tipa": {
+    "file": "4afbbe2d.png",
+    "name": "Stash",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/外区软件/Stash【代理抓包工具】": {
+    "file": "4afbbe2d.png",
+    "name": "Stash",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/游戏/iMemScan/iMemScan_1.2.6_iOS神器.ipa": {
+    "file": "0d54b8d7.png",
+    "name": "iMemScan",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/游戏/iMemScan": {
+    "file": "0d54b8d7.png",
+    "name": "iMemScan",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/游戏/王者 S39 iMemscan 视距修改/王者荣耀视距_2.0_S39赛季_iOS神器.ipa": {
+    "file": "bce76277.png",
+    "name": "王者荣耀视距",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/游戏/王者 S39 iMemscan 视距修改": {
+    "file": "bce76277.png",
+    "name": "王者荣耀视距",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/皮皮虾/皮皮虾_5.3.5_iOS神器.ipa": {
+    "file": "33b716f5.png",
+    "name": "皮皮虾",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/皮皮虾": {
+    "file": "33b716f5.png",
+    "name": "皮皮虾",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/科学上网/1.1.1.1/1.1.1.1-6.23_巨魔玩家.ipa": {
+    "file": "6a7983b6.png",
+    "name": "1.1.1.1",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/科学上网/1.1.1.1": {
+    "file": "6a7983b6.png",
+    "name": "1.1.1.1",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/科学上网/快连/快连 VPN-2.7.16-ios神器.ipa": {
+    "file": "e68f5abb.png",
+    "name": "快连",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/科学上网/快连": {
+    "file": "e68f5abb.png",
+    "name": "快连",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/科学上网/TulingX/TulingX_1.2.13_iOS神器.ipa": {
+    "file": "629f26ae.png",
+    "name": "TulingX",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/科学上网/TulingX": {
+    "file": "629f26ae.png",
+    "name": "TulingX",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/科学上网/番石榴/番石榴_1.0.3_iOS神器.ipa": {
+    "file": "8aa75c29.png",
+    "name": "番石榴",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/科学上网/番石榴": {
+    "file": "8aa75c29.png",
+    "name": "番石榴",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/微信/【企业微信】/企业微信_4.1.33_注入工具箱_ios神器.ipa": {
+    "file": "9f9e6471.png",
+    "name": "企业微信",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/微信/【企业微信】": {
+    "file": "9f9e6471.png",
+    "name": "企业微信",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Asspp【侧载工具】/Asspp Pro版【Bingo修改版】/AssppPro_2.0.7_巨魔玩家.ipa": {
+    "file": "2250bd83.png",
+    "name": "AssppPro",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Asspp【侧载工具】/Asspp Pro版【Bingo修改版】": {
+    "file": "2250bd83.png",
+    "name": "AssppPro",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Asspp【侧载工具】/AssppPro改版/爱啪思道AssppPro改版 _4.2.5_巨魔玩家.ipa": {
+    "file": "5b9f12cf.png",
+    "name": "爱啪思道AssppPro改版",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Asspp【侧载工具】/AssppPro改版": {
+    "file": "5b9f12cf.png",
+    "name": "爱啪思道AssppPro改版",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Cyanide【DarkSword漏洞利用工具】/iosdump优化版/Cyanide-1.1.3_降级版_iOS神器.ipa": {
+    "file": "0c0c3c18.png",
+    "name": "Cyanide",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Cyanide【DarkSword漏洞利用工具】/iosdump优化版": {
+    "file": "0c0c3c18.png",
+    "name": "Cyanide",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollDecrypt【砸壳工具】/1.2.4/TrollDecrypt_1.2.4_巨魔玩家.tipa": {
+    "file": "49e3b642.png",
+    "name": "TrollDecrypt",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollDecrypt【砸壳工具】/1.2.4": {
+    "file": "49e3b642.png",
+    "name": "TrollDecrypt",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollDecrypt【砸壳工具】/1.2.2/TrollDecrypt_巨魔玩家.tipa": {
+    "file": "a23bc0c8.png",
+    "name": "TrollDecrypt",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollDecrypt【砸壳工具】/1.2.2": {
+    "file": "a23bc0c8.png",
+    "name": "TrollDecrypt",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollDecrypt【砸壳工具】/1.2.1/TrollDecrypt_1.2.1_巨魔玩家.tipa": {
+    "file": "bcecbb22.png",
+    "name": "TrollDecrypt",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollDecrypt【砸壳工具】/1.2.1": {
+    "file": "bcecbb22.png",
+    "name": "TrollDecrypt",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollDecrypt【砸壳工具】/1.2.3/TrollDecrypt_1.2.3_巨魔玩家.tipa": {
+    "file": "1ae6b7e2.png",
+    "name": "TrollDecrypt",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollDecrypt【砸壳工具】/1.2.3": {
+    "file": "1ae6b7e2.png",
+    "name": "TrollDecrypt",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollDecrypt【砸壳工具】/1.2/TrollDecrypt_1.2_巨魔玩家.tipa": {
+    "file": "f6d99cc2.png",
+    "name": "TrollDecrypt",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollDecrypt【砸壳工具】/1.2": {
+    "file": "f6d99cc2.png",
+    "name": "TrollDecrypt",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollDecrypt【砸壳工具】/1.0/TrollDecrypt_1.0_巨魔玩家.tipa": {
+    "file": "73066882.png",
+    "name": "TrollDecrypt",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollDecrypt【砸壳工具】/1.0": {
+    "file": "73066882.png",
+    "name": "TrollDecrypt",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollInstallerX【巨魔安装器】/在线安装版【证书需有效】/TrollInstallerX_1.0.3公众号iOS神器.ipa": {
+    "file": "b79e6afb.png",
+    "name": "TrollInstallerX",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/TrollInstallerX【巨魔安装器】/在线安装版【证书需有效】": {
+    "file": "b79e6afb.png",
+    "name": "TrollInstallerX",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/UiharuX【巨魔多功能工具】/TrollWatcher lite【悬浮球快捷跳转工具】/TrollWatcherlite_1.0.0_巨魔玩家.ipa": {
+    "file": "20c04f8c.png",
+    "name": "TrollWatcherlite",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/UiharuX【巨魔多功能工具】/TrollWatcher lite【悬浮球快捷跳转工具】": {
+    "file": "20c04f8c.png",
+    "name": "TrollWatcherlite",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Filos【iOS15+现代化的开源文件管理器】/iOS 15+ 自签专用/Filos_0.1_release_iOS神器.ipa": {
+    "file": "184f0703.png",
+    "name": "Filos",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Filos【iOS15+现代化的开源文件管理器】/iOS 15+ 自签专用": {
+    "file": "184f0703.png",
+    "name": "Filos",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Filos【iOS15+现代化的开源文件管理器】/iOS 15+ 巨魔专用/Filos_0.1_trollstore_巨魔玩家.tipa": {
+    "file": "985b2725.png",
+    "name": "Filos",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Filos【iOS15+现代化的开源文件管理器】/iOS 15+ 巨魔专用": {
+    "file": "985b2725.png",
+    "name": "Filos",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Nugget/更多资源/Nugget_巨魔玩家.ipa": {
+    "file": "e985c41f.png",
+    "name": "Nugget",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/巨魔玩家/Nugget/更多资源": {
+    "file": "e985c41f.png",
+    "name": "Nugget",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/游戏/iGBA/iGBA安装包/iGBA_1.0.9_去广告_巨魔玩家.ipa": {
+    "file": "b626ff48.png",
+    "name": "iGBA",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/游戏/iGBA/iGBA安装包": {
+    "file": "b626ff48.png",
+    "name": "iGBA",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器/BlackHole/BlackHole-v1.15.11_ios神器.ipa": {
+    "file": "6ae29d14.png",
+    "name": "BlackHole",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器/BlackHole": {
+    "file": "6ae29d14.png",
+    "name": "BlackHole",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器/洛雪音乐/洛雪音乐_1.0.1_iOS神器.ipa": {
+    "file": "87555183.png",
+    "name": "洛雪音乐",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器/洛雪音乐": {
+    "file": "87555183.png",
+    "name": "洛雪音乐",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器/汽水音乐/汽水音乐_13.3.0_秒过_iOS神器.ipa": {
+    "file": "2fbac761.png",
+    "name": "汽水音乐",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器/汽水音乐": {
+    "file": "2fbac761.png",
+    "name": "汽水音乐",
+    "source": "源2"
+  },
+  "/苹果应用/微信系列/微信_8.0.81_防封版_官替版_支持无后台推送.ipa": {
+    "file": "52bc4847.png",
+    "name": "微信",
+    "source": "源3"
+  },
+  "/苹果应用/微信系列": {
+    "file": "52bc4847.png",
+    "name": "微信",
+    "source": "源3"
+  },
+  "/苹果应用/工具杂项/墨迹天气_9.0944.02解锁vip.ipa": {
+    "file": "6f5805ce.png",
+    "name": "墨迹天气",
+    "source": "源3"
+  },
+  "/苹果应用/工具杂项": {
+    "file": "6f5805ce.png",
+    "name": "墨迹天气",
+    "source": "源3"
+  },
+  "/苹果应用/阅读学习/笔趣书阁_2.5.1_净化版.ipa": {
+    "file": "557f3b14.png",
+    "name": "笔趣书阁",
+    "source": "源3"
+  },
+  "/苹果应用/阅读学习": {
+    "file": "557f3b14.png",
+    "name": "笔趣书阁",
+    "source": "源3"
+  },
+  "/苹果应用/短视频+影视/TikTok_45.5.0破解版，挂V直接看，可切换地区.ipa": {
+    "file": "b7965d37.png",
+    "name": "TikTok",
+    "source": "源3"
+  },
+  "/苹果应用/短视频+影视": {
+    "file": "b7965d37.png",
+    "name": "TikTok",
+    "source": "源3"
+  },
+  "/苹果应用/相机+修图/今日水印相机_3.0.450更改位置日间日期，闪退联系客服.ipa": {
+    "file": "8b5183d8.png",
+    "name": "今日水印相机",
+    "source": "源3"
+  },
+  "/苹果应用/相机+修图": {
+    "file": "8b5183d8.png",
+    "name": "今日水印相机",
+    "source": "源3"
+  },
+  "/巨魔专用工具/DowngradeApp_应用降级_1.2-1.tipa": {
+    "file": "4f45b8fa.png",
+    "name": "DowngradeApp",
+    "source": "源3"
+  },
+  "/巨魔专用工具": {
+    "file": "4f45b8fa.png",
+    "name": "DowngradeApp",
+    "source": "源3"
+  },
+  "/苹果应用/社交平台/抖音pro_41.4.0_多开版_无水印下载_去广告.ipa": {
+    "file": "3f720751.png",
+    "name": "抖音pro",
+    "source": "源3"
+  },
+  "/苹果应用/社交平台": {
+    "file": "3f720751.png",
+    "name": "抖音pro",
+    "source": "源3"
+  },
+  "/苹果应用/财务记账/小账本_1.8.0解锁高级版.ipa": {
+    "file": "315f0da7.png",
+    "name": "小账本",
+    "source": "源3"
+  },
+  "/苹果应用/财务记账": {
+    "file": "315f0da7.png",
+    "name": "小账本",
+    "source": "源3"
+  },
+  "/苹果应用/办公软件/剪映_12.0解锁pro，把语音设置为繁体中文.ipa": {
+    "file": "6ee2495b.png",
+    "name": "剪映",
+    "source": "源3"
+  },
+  "/苹果应用/办公软件": {
+    "file": "6ee2495b.png",
+    "name": "剪映",
+    "source": "源3"
+  },
+  "/苹果应用/网购系列/闲鱼分身_7.24.90多开版.ipa": {
+    "file": "c154f703.png",
+    "name": "闲鱼分身",
+    "source": "源3"
+  },
+  "/苹果应用/网购系列": {
+    "file": "c154f703.png",
+    "name": "闲鱼分身",
+    "source": "源3"
+  },
+  "/苹果应用/音乐合集/网易云音乐Pro_9.5.90免费听歌.ipa": {
+    "file": "e5a325f6.png",
+    "name": "网易云音乐Pro",
+    "source": "源3"
+  },
+  "/苹果应用/音乐合集": {
+    "file": "e5a325f6.png",
+    "name": "网易云音乐Pro",
+    "source": "源3"
+  },
+  "/苹果应用/百度系列/百度贴吧_22.11.1去除广告，无水印下载图片视频.ipa": {
+    "file": "52b10988.png",
+    "name": "百度贴吧",
+    "source": "源3"
+  },
+  "/苹果应用/百度系列": {
+    "file": "52b10988.png",
+    "name": "百度贴吧",
+    "source": "源3"
+  },
+  "/苹果应用/轻松签安装包/轻松签_5.0.2.ipa": {
+    "file": "020ef803.png",
+    "name": "轻松签",
+    "source": "源3"
+  },
+  "/苹果应用/轻松签安装包": {
+    "file": "020ef803.png",
+    "name": "轻松签",
+    "source": "源3"
+  },
+  "/iOS资源/iOS游戏/Minecraft我的世界_1.26.10.ipa": {
+    "file": "74ad7ebd.png",
+    "name": "Minecraft我的世界",
+    "source": "源4"
+  },
+  "/iOS资源/iOS游戏": {
+    "file": "74ad7ebd.png",
+    "name": "Minecraft我的世界",
+    "source": "源4"
+  },
+  "/iOS资源/IPA应用/YouTube Music_9.50.2_iOS16+_设置.ipa": {
+    "file": "580b55e3.png",
+    "name": "YouTube",
+    "source": "源4"
+  },
+  "/iOS资源/IPA应用": {
+    "file": "580b55e3.png",
+    "name": "YouTube",
+    "source": "源4"
+  },
+  "/iOS资源/巨魔专用/iBox_2.4.3_巨魔版.ipa": {
+    "file": "41d88f26.png",
+    "name": "iBox",
+    "source": "源4"
+  },
+  "/iOS资源/巨魔专用": {
+    "file": "41d88f26.png",
+    "name": "iBox",
+    "source": "源4"
+  },
+  "/安装巨魔/TrollInstallerDark安装/TrollInstallerDark_1.0（12.20签名 直接安装）@dev.rockylabs.TrollInstaller.ipa": {
+    "file": "ee297664.png",
+    "name": "TrollInstallerDark",
+    "source": "源4"
+  },
+  "/安装巨魔/TrollInstallerDark安装": {
+    "file": "ee297664.png",
+    "name": "TrollInstallerDark",
+    "source": "源4"
+  },
+  "/安装巨魔/TrollInstallerX安装/TrollInstallerX_1.0.3（12.20签名 直接安装）@com.Alfie.TrollInstallerX.ipa": {
+    "file": "d358ed92.png",
+    "name": "TrollInstallerX",
+    "source": "源4"
+  },
+  "/安装巨魔/TrollInstallerX安装": {
+    "file": "d358ed92.png",
+    "name": "TrollInstallerX",
+    "source": "源4"
+  },
+  "/巨魔注入/InjectWe/InjectWe_1.1-2.tipa": {
+    "file": "35aae367.png",
+    "name": "InjectWe",
+    "source": "源4"
+  },
+  "/巨魔注入/InjectWe": {
+    "file": "35aae367.png",
+    "name": "InjectWe",
+    "source": "源4"
+  },
+  "/巨魔注入/PostBox/PostBox-0.8.1.ipa": {
+    "file": "69ca3f47.png",
+    "name": "PostBox",
+    "source": "源4"
+  },
+  "/巨魔注入/PostBox": {
+    "file": "69ca3f47.png",
+    "name": "PostBox",
+    "source": "源4"
+  },
+  "/签名工具/全能签27.3.ipa": {
+    "file": "4a1b2502.png",
+    "name": "全能签",
+    "source": "源5"
+  },
+  "/签名工具": {
+    "file": "4a1b2502.png",
+    "name": "全能签",
+    "source": "源5"
+  },
   "/Trollstore/蜂窝网络数据_1.1.3.tipa": {
     "file": "19deaceb.png",
     "name": "蜂窝网络数据",
@@ -67,16 +6447,6 @@
   "/越狱工具/xina": {
     "file": "2a2cd605.png",
     "name": "Xina2.kfd.",
-    "source": "源5"
-  },
-  "/签名工具/全能签27.3.ipa": {
-    "file": "4a1b2502.png",
-    "name": "全能签",
-    "source": "源5"
-  },
-  "/签名工具": {
-    "file": "4a1b2502.png",
-    "name": "全能签",
     "source": "源5"
   },
   "/自签/隐藏dock栏和手势/dirtyZero/dirtyZero_v0.3隐藏Dock和手势横杠.ipa": {
@@ -419,6 +6789,16 @@
     "name": "脱壳降级工具",
     "source": "源5"
   },
+  "/Trollstore/trollwatcher扇形悬浮窗/me.baba.trollwatcher.lite_1.0.0.ipa": {
+    "file": "416018ee.png",
+    "name": "me.baba.trollwatcher.lite",
+    "source": "源5"
+  },
+  "/Trollstore/trollwatcher扇形悬浮窗": {
+    "file": "416018ee.png",
+    "name": "me.baba.trollwatcher.lite",
+    "source": "源5"
+  },
   "/越狱工具/Fugu15/Fugu15_1.0.ipa": {
     "file": "54a67ae4.png",
     "name": "Fugu15",
@@ -548,5 +6928,815 @@
     "file": "0b91a397.png",
     "name": "NathanLR",
     "source": "源5"
+  },
+  "/砸壳/微信_8.0.80_dump.ipa": {
+    "file": "64b7e26f.png",
+    "name": "微信",
+    "source": "源6"
+  },
+  "/砸壳": {
+    "file": "64b7e26f.png",
+    "name": "微信",
+    "source": "源6"
+  },
+  "/巨魔/TheBall2.0_快捷跳转.tipa": {
+    "file": "c5d733ed.png",
+    "name": "TheBall",
+    "source": "源6"
+  },
+  "/巨魔": {
+    "file": "c5d733ed.png",
+    "name": "TheBall",
+    "source": "源6"
+  },
+  "/巨魔/应用降级/应用降级_2.2.1.ipa": {
+    "file": "0f82068f.png",
+    "name": "应用降级",
+    "source": "源6"
+  },
+  "/巨魔/应用降级": {
+    "file": "0f82068f.png",
+    "name": "应用降级",
+    "source": "源6"
+  },
+  "/巨魔/巨魔修改器/MemModify江湖修改器_3.41.tipa": {
+    "file": "b52486ce.png",
+    "name": "MemModify江湖修改器",
+    "source": "源6"
+  },
+  "/巨魔/巨魔修改器": {
+    "file": "b52486ce.png",
+    "name": "MemModify江湖修改器",
+    "source": "源6"
+  },
+  "/巨魔/轻松及全能/轻松签+_5.0.0buid4.ipa": {
+    "file": "be963d68.png",
+    "name": "轻松签+",
+    "source": "源6"
+  },
+  "/巨魔/轻松及全能": {
+    "file": "be963d68.png",
+    "name": "轻松签+",
+    "source": "源6"
+  },
+  "/巨魔/文件管理器/Filza_4.0_无URL版.ipa": {
+    "file": "277d488e.png",
+    "name": "Filza",
+    "source": "源6"
+  },
+  "/巨魔/文件管理器": {
+    "file": "277d488e.png",
+    "name": "Filza",
+    "source": "源6"
+  },
+  "/巨魔/巨魔安装器/安装器/TrollInstallerX-20D50.ipa": {
+    "file": "7b654457.png",
+    "name": "TrollInstallerX",
+    "source": "源6"
+  },
+  "/巨魔/巨魔安装器/安装器": {
+    "file": "7b654457.png",
+    "name": "TrollInstallerX",
+    "source": "源6"
+  },
+  "/Crack/Spotify_9.1.94.ipa": {
+    "file": "99bc6dc2.png",
+    "name": "Spotify",
+    "source": "源7"
+  },
+  "/Crack": {
+    "file": "99bc6dc2.png",
+    "name": "Spotify",
+    "source": "源7"
+  },
+  "/WeChat/微信_8.0.50.ipa": {
+    "file": "d5c2844f.png",
+    "name": "微信",
+    "source": "源7"
+  },
+  "/WeChat": {
+    "file": "d5c2844f.png",
+    "name": "微信",
+    "source": "源7"
+  },
+  "/TrollStore/TrollDecrypt_1.1.ipa": {
+    "file": "203f272d.png",
+    "name": "TrollDecrypt",
+    "source": "源7"
+  },
+  "/TrollStore": {
+    "file": "203f272d.png",
+    "name": "TrollDecrypt",
+    "source": "源7"
+  },
+  "/TikTok/抖音_24.4.0支去水印官替版.ipa": {
+    "file": "084a2790.png",
+    "name": "抖音",
+    "source": "源7"
+  },
+  "/TikTok": {
+    "file": "084a2790.png",
+    "name": "抖音",
+    "source": "源7"
+  },
+  "/WeChat/纯净版带推送/8069/WeChat_8069_官替_免费版_v911.ipa": {
+    "file": "0c7d87c9.png",
+    "name": "WeChat",
+    "source": "源7"
+  },
+  "/WeChat/纯净版带推送/8069": {
+    "file": "0c7d87c9.png",
+    "name": "WeChat",
+    "source": "源7"
+  },
+  "/WeChat/纯净版带推送/8067/WeChat_8067_官替_免费版_v911.ipa": {
+    "file": "07d977c5.png",
+    "name": "WeChat",
+    "source": "源7"
+  },
+  "/WeChat/纯净版带推送/8067": {
+    "file": "07d977c5.png",
+    "name": "WeChat",
+    "source": "源7"
+  },
+  "/WeChat/纯净版带推送/8070/WeChat_8070_官替_免费版_v912.ipa": {
+    "file": "3f984f76.png",
+    "name": "WeChat",
+    "source": "源7"
+  },
+  "/WeChat/纯净版带推送/8070": {
+    "file": "3f984f76.png",
+    "name": "WeChat",
+    "source": "源7"
+  },
+  "/WeChat/纯净版带推送/8068/WeChat_8068_官替_免费版_v911.ipa": {
+    "file": "0a2b7fc7.png",
+    "name": "WeChat",
+    "source": "源7"
+  },
+  "/WeChat/纯净版带推送/8068": {
+    "file": "0a2b7fc7.png",
+    "name": "WeChat",
+    "source": "源7"
+  },
+  "/WeChat/纯净版带推送/8071/WeChat_8071_mm_(自签只支持开发证书)_免费版_v912.ipa": {
+    "file": "dee2a523.png",
+    "name": "WeChat",
+    "source": "源7"
+  },
+  "/WeChat/纯净版带推送/8071": {
+    "file": "dee2a523.png",
+    "name": "WeChat",
+    "source": "源7"
+  },
+  "/WeChat/纯净版带推送/8072/WeChat_8072_mm_(自签只支持开发证书)_免费版_v912.ipa": {
+    "file": "b9dccea5.png",
+    "name": "WeChat",
+    "source": "源7"
+  },
+  "/WeChat/纯净版带推送/8072": {
+    "file": "b9dccea5.png",
+    "name": "WeChat",
+    "source": "源7"
+  },
+  "/WeChat/阿凡达/微信w_8.0.76_1788499884.ipa": {
+    "file": "df1eb735.png",
+    "name": "微信w",
+    "source": "源7"
+  },
+  "/WeChat/阿凡达": {
+    "file": "df1eb735.png",
+    "name": "微信w",
+    "source": "源7"
+  },
+  "/TrollStore/AppsManager/AppsManager_1.7.0_完整版.ipa": {
+    "file": "7cb91145.png",
+    "name": "AppsManager",
+    "source": "源7"
+  },
+  "/TrollStore/AppsManager": {
+    "file": "7cb91145.png",
+    "name": "AppsManager",
+    "source": "源7"
+  },
+  "/HBB免费版/安装包/8075/WeChat_8075_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "4da0f3aa.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8075": {
+    "file": "4da0f3aa.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8074/WeChat_8074_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "72a6ca28.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8074": {
+    "file": "72a6ca28.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8073/WeChat_8073_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "97aca0a6.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8073": {
+    "file": "97aca0a6.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8072/WeChat_8072_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "bcb27724.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8072": {
+    "file": "bcb27724.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8071/WeChat_8071_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "e1b84da2.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8071": {
+    "file": "e1b84da2.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8070/WeChat_8070_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "06be2420.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8070": {
+    "file": "06be2420.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8069/WeChat_8069_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "353e92f4.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8069": {
+    "file": "353e92f4.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8068/WeChat_8068_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "5a446972.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8068": {
+    "file": "5a446972.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8067/WeChat_8067_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "7f4a3ff0.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8067": {
+    "file": "7f4a3ff0.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8066/WeChat_8066_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "a450166e.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8066": {
+    "file": "a450166e.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8065/WeChat_8065_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "c955ecec.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8065": {
+    "file": "c955ecec.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8064/WeChat_8064_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "ee5bc36a.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8064": {
+    "file": "ee5bc36a.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8063/WeChat_8063_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "136199e8.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8063": {
+    "file": "136199e8.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8061/WeChat_8061_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "5d6d46e4.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8061": {
+    "file": "5d6d46e4.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8060/WeChat_8060_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "82731d62.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8060": {
+    "file": "82731d62.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8059/WeChat_8059_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "b0f38c36.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8059": {
+    "file": "b0f38c36.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8058/WeChat_8058_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "d5f962b4.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8058": {
+    "file": "d5f962b4.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8057/WeChat_8057_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "faff3932.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8057": {
+    "file": "faff3932.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8056/WeChat_8056_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "20050fb0.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8056": {
+    "file": "20050fb0.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8055/WeChat_8055_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "450ae62e.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8055": {
+    "file": "450ae62e.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8054/WeChat_8054_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "6a10bcac.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8054": {
+    "file": "6a10bcac.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8053/WeChat_8053_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "8f16932a.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8053": {
+    "file": "8f16932a.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8052/WeChat_8052_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "b41c69a8.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8052": {
+    "file": "b41c69a8.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8051/WeChat_8051_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "d9224026.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8051": {
+    "file": "d9224026.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8050/WeChat_8050_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "fe2816a4.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8050": {
+    "file": "fe2816a4.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8049/WeChat_8049_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "2ca88578.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8049": {
+    "file": "2ca88578.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8076/WeChat_8076_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "289b1d2c.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8076": {
+    "file": "289b1d2c.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8078/WeChat_8078_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "de8f7030.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8078": {
+    "file": "de8f7030.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8079/WeChat_8079_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "b98999b2.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8079": {
+    "file": "b98999b2.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8080/WeChat_8080_mm_(自签只支持开发证书)_免费版_v921.ipa": {
+    "file": "8b092ade.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB免费版/安装包/8080": {
+    "file": "8b092ade.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8076/WeChat_8076_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "9d65f1d2.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8076": {
+    "file": "9d65f1d2.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8078/WeChat_8078_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "535a44d6.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8078": {
+    "file": "535a44d6.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8079/WeChat_8079_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "2e546e58.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8079": {
+    "file": "2e546e58.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8080/WeChat_8080_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "ffd3ff84.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8080": {
+    "file": "ffd3ff84.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8049/WeChat_8049_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "a1735a1e.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8049": {
+    "file": "a1735a1e.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8050/WeChat_8050_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "72f2eb4a.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8050": {
+    "file": "72f2eb4a.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8051/WeChat_8051_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "4ded14cc.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8051": {
+    "file": "4ded14cc.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8052/WeChat_8052_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "28e73e4e.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8052": {
+    "file": "28e73e4e.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8053/WeChat_8053_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "03e167d0.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8053": {
+    "file": "03e167d0.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8054/WeChat_8054_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "dedb9152.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8054": {
+    "file": "dedb9152.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8055/WeChat_8055_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "b9d5bad4.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8055": {
+    "file": "b9d5bad4.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8056/WeChat_8056_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "94cfe456.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8056": {
+    "file": "94cfe456.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8057/WeChat_8057_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "6fca0dd8.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8057": {
+    "file": "6fca0dd8.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8058/WeChat_8058_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "4ac4375a.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8058": {
+    "file": "4ac4375a.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8059/WeChat_8059_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "25be60dc.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8059": {
+    "file": "25be60dc.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8060/WeChat_8060_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "f73df208.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8060": {
+    "file": "f73df208.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8061/WeChat_8061_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "d2381b8a.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8061": {
+    "file": "d2381b8a.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8062/WeChat_8062_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "ad32450c.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8062": {
+    "file": "ad32450c.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8063/WeChat_8063_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "882c6e8e.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8063": {
+    "file": "882c6e8e.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8064/WeChat_8064_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "63269810.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8064": {
+    "file": "63269810.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8065/WeChat_8065_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "3e20c192.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8065": {
+    "file": "3e20c192.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8066/WeChat_8066_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "191aeb14.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8066": {
+    "file": "191aeb14.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8067/WeChat_8067_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "f4151496.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8067": {
+    "file": "f4151496.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8068/WeChat_8068_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "cf0f3e18.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8068": {
+    "file": "cf0f3e18.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8069/WeChat_8069_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "aa09679a.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8069": {
+    "file": "aa09679a.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8070/WeChat_8070_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "7b88f8c6.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8070": {
+    "file": "7b88f8c6.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8071/WeChat_8071_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "56832248.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8071": {
+    "file": "56832248.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8072/WeChat_8072_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "317d4bca.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8072": {
+    "file": "317d4bca.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8073/WeChat_8073_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "0c77754c.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8073": {
+    "file": "0c77754c.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8074/WeChat_8074_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "e7719ece.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8074": {
+    "file": "e7719ece.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8075/WeChat_8075_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
+    "file": "c26bc850.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/HBB赞助版/安装包/8075": {
+    "file": "c26bc850.png",
+    "name": "WeChat",
+    "source": "微信源"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器/酷我音乐/酷我音乐纯净版_1_0_2[VIP_秋名山]-王甲敬的Mac mini.ipa": {
+    "file": "16453766.png",
+    "name": "酷我音乐纯净版",
+    "source": "源2"
+  },
+  "/iOS神器/苹果/影音漫阅/听歌神器/酷我音乐": {
+    "file": "16453766.png",
+    "name": "酷我音乐纯净版",
+    "source": "源2"
   }
 }

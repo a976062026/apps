@@ -23,6 +23,7 @@ import sys
 import urllib.parse
 import urllib.request
 import zlib
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 from PIL import Image
@@ -37,6 +38,12 @@ CTX.check_hostname = False
 CTX.verify_mode = ssl.CERT_NONE
 UA = {"User-Agent": "Mozilla/5.0"}
 
+# 强制直连：系统 HTTPS_PROXY 不稳定，会对 AList 源返回 502 Tunnel connection failed
+OPENER = urllib.request.build_opener(
+    urllib.request.ProxyHandler({}),
+    urllib.request.HTTPSHandler(context=CTX),
+)
+
 
 def api_post(base, endpoint, body):
     req = urllib.request.Request(
@@ -45,12 +52,19 @@ def api_post(base, endpoint, body):
         method="POST",
         headers={**UA, "Content-Type": "application/json"},
     )
-    return json.loads(urllib.request.urlopen(req, timeout=25, context=CTX).read().decode("utf-8"))
+    return json.loads(OPENER.open(req, timeout=25).read().decode("utf-8"))
 
 
 def ranged(url, start, end):
     req = urllib.request.Request(url, headers={**UA, "Range": f"bytes={start}-{end}"})
-    r = urllib.request.urlopen(req, timeout=40, context=CTX)
+    r = OPENER.open(req, timeout=40)
+    return r.read()
+
+
+def ranged_suffix(url, n):
+    """读取文件最后 n 字节（Range: bytes=-n），不依赖文件总大小。"""
+    req = urllib.request.Request(url, headers={**UA, "Range": f"bytes=-{n}"})
+    r = OPENER.open(req, timeout=40)
     return r.read()
 
 
@@ -84,12 +98,18 @@ def pick_latest_ipa(items):
 
 
 def parse_central_dir(url, total):
-    """用 Range 读 zip 尾部 EOCD + 中央目录，返回 {name: (local_header_off, comp_size, method)}。"""
-    tail = ranged(url, total - 22, total - 1)
+    """用 Range 读 zip 尾部 EOCD + 中央目录，返回 {name: (local_header_off, comp_size, method)}。
+
+    不依赖 API 返回的 total：AList 防盗链可能把 raw_url 换成警告文档，size 与真实文件不符。
+    改用负偏移读取尾部（覆盖 EOCD 最大 64KB 注释），从 EOCD 自身取中央目录偏移。
+    """
+    tail = ranged_suffix(url, 65557)
     e = tail.rfind(b"PK\x05\x06")
     if e < 0:
         return {}
     cd_size, cd_offset = struct.unpack("<II", tail[e + 12:e + 20])
+    if cd_size == 0 or cd_offset == 0xFFFFFFFF:
+        return {}
     cd = ranged(url, cd_offset, cd_offset + cd_size - 1)
     entries = {}
     pos = 0
@@ -205,10 +225,38 @@ def safe_key(path):
     return f"{h:08x}"
 
 
+def process_one(src, path):
+    """处理单个预设目录：找最新 IPA -> 提取图标 -> 落盘。返回 (ipa_path, dir_key, entry, name, w, h)。"""
+    base = src.get("baseUrl")
+    items = list_dir(base, path)
+    ipa = pick_latest_ipa(items)
+    if not ipa:
+        return None
+    ipa_path = path.rstrip("/") + "/" + ipa["name"]
+    url, total = get_raw_url(base, ipa_path)
+    if not url or not total:
+        return None
+    entries = parse_central_dir(url, total)
+    raw_png = extract_icon_png(url, entries)
+    if not raw_png:
+        return None
+    w, h, rgba = decode_cgbi(raw_png)
+    im = Image.frombytes("RGBA", (w, h), rgba)
+    im.thumbnail((180, 180), Image.LANCZOS)
+    key = safe_key(ipa_path)
+    out_file = f"{key}.png"
+    im.save(OUT_DIR / out_file, "PNG")
+    name = app_name_from_path(path, ipa["name"])
+    entry = {"file": out_file, "name": name, "source": src.get("name")}
+    return ipa_path, path.rstrip("/"), entry, name, w, h, ipa["name"]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=0, help="最多处理多少个 app")
     ap.add_argument("--source", type=int, default=0, help="只处理第 N 个源（1-based）")
+    ap.add_argument("--workers", type=int, default=8, help="并发数（默认 8）")
+    ap.add_argument("--force", action="store_true", help="忽略已有图标，强制重新提取")
     args = ap.parse_args()
 
     cfg = json.loads(APPS_JSON.read_text(encoding="utf-8"))
@@ -216,11 +264,22 @@ def main():
     mapping = {}
     processed = 0
     failed = 0
+    skipped_cached = 0
+
+    # 已有映射：命中且图标文件存在的目录直接复用（--force 时忽略）
+    old_mapping = {}
+    if MAP_JSON.exists() and not args.force:
+        try:
+            old_mapping = json.loads(MAP_JSON.read_text(encoding="utf-8"))
+        except Exception:
+            old_mapping = {}
 
     sources = cfg.get("alist_sources", [])
     if args.source:
         sources = sources[args.source - 1:args.source]
 
+    # 先收集所有任务（已缓存的目录直接复用旧映射）
+    tasks = []
     for src in sources:
         base = src.get("baseUrl")
         if not base:
@@ -229,49 +288,48 @@ def main():
             path = preset.get("path") if isinstance(preset, dict) else preset
             if not path:
                 continue
+            dir_key = path.rstrip("/")
+            if dir_key in old_mapping:
+                cached = old_mapping[dir_key]
+                if (OUT_DIR / cached.get("file", "")).exists():
+                    for k, v in old_mapping.items():
+                        if v.get("file") == cached.get("file"):
+                            mapping[k] = v
+                    skipped_cached += 1
+                    continue
+            tasks.append((src, path))
+    if args.limit:
+        tasks = tasks[:args.limit]
+
+    total_tasks = len(tasks)
+    print(f"待处理目录: {total_tasks} (缓存复用 {skipped_cached}), 并发: {args.workers}", flush=True)
+
+    with ThreadPoolExecutor(max_workers=args.workers) as ex:
+        futures = {ex.submit(process_one, src, path): (src, path) for src, path in tasks}
+        for idx, fut in enumerate(as_completed(futures), 1):
+            src, path = futures[fut]
             try:
-                items = list_dir(base, path)
-                ipa = pick_latest_ipa(items)
-                if not ipa:
+                result = fut.result()
+                if not result:
                     continue
-                ipa_path = path.rstrip("/") + "/" + ipa["name"]
-                url, total = get_raw_url(base, ipa_path)
-                if not url or not total:
-                    continue
-                entries = parse_central_dir(url, total)
-                raw_png = extract_icon_png(url, entries)
-                if not raw_png:
-                    continue
-                w, h, rgba = decode_cgbi(raw_png)
-                im = Image.frombytes("RGBA", (w, h), rgba)
-                im.thumbnail((180, 180), Image.LANCZOS)
-                key = safe_key(ipa_path)
-                out_file = f"{key}.png"
-                im.save(OUT_DIR / out_file, "PNG")
-                name = app_name_from_path(path, ipa["name"])
-                entry = {
-                    "file": out_file,
-                    "name": name,
-                    "source": src.get("name"),
-                }
+                ipa_path, dir_key, entry, name, w, h, ipa_name = result
                 # 双 key：IPA 完整路径 + 所在目录（目录级回退，覆盖同目录其他版本）
                 mapping[ipa_path] = entry
-                mapping[path.rstrip("/")] = entry
+                mapping[dir_key] = entry
                 processed += 1
-                print(f"[{processed:3d}] OK {name} <- {ipa['name']} ({w}x{h})")
-                if args.limit and processed >= args.limit:
-                    break
+                if processed % 20 == 0 or processed <= 5:
+                    print(f"[{processed:4d}] OK {name} <- {ipa_name} ({w}x{h})", flush=True)
             except Exception as ex:
                 failed += 1
-                print(f"  FAIL {path}: {type(ex).__name__}: {str(ex)[:80]}", file=sys.stderr)
-        if args.limit and processed >= args.limit:
-            break
+                print(f"  FAIL {path}: {type(ex).__name__}: {str(ex)[:100]}", file=sys.stderr, flush=True)
+            if idx % 100 == 0:
+                print(f"  ...进度 {idx}/{total_tasks} (成功 {processed}, 失败 {failed})", flush=True)
 
     MAP_JSON.write_text(
         json.dumps(mapping, ensure_ascii=False, indent=2), encoding="utf-8"
     )
-    print(f"\n完成: {processed} 个图标, {failed} 失败")
-    print(f"映射表: {MAP_JSON} ({len(mapping)} 条)")
+    print(f"\n完成: {processed} 个图标, {failed} 失败, 映射表 {len(mapping)} 条", flush=True)
+    print(f"映射表: {MAP_JSON}", flush=True)
 
 
 if __name__ == "__main__":

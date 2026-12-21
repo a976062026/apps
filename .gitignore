@@ -1,0 +1,7 @@
+# 构建日志
+build_icons_*.log
+*.log
+
+# Python 缓存
+__pycache__/
+*.pyc
