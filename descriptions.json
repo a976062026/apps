@@ -10,7 +10,8 @@
     "suitable": "刷短视频与记录生活的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "朗文家": {
     "category": "学习",
@@ -23,7 +24,8 @@
     "suitable": "英语学习者",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.1"
+    "minOS": "12.1",
+    "minOSSource": "ipa"
   },
   "DocumentsPro": {
     "category": "文件",
@@ -36,7 +38,8 @@
     "suitable": "文档管理用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "支付宝": {
     "category": "支付",
@@ -49,7 +52,8 @@
     "suitable": "日常支付与生活服务用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.0"
+    "minOS": "13.0",
+    "minOSSource": "ipa"
   },
   "闲鱼": {
     "category": "购物",
@@ -62,7 +66,8 @@
     "suitable": "二手交易用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.0"
+    "minOS": "13.0",
+    "minOSSource": "ipa"
   },
   "挖财记账": {
     "category": "效率",
@@ -75,7 +80,8 @@
     "suitable": "个人理财用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "BiliBili哔哩国际": {
     "category": "视频",
@@ -88,7 +94,8 @@
     "suitable": "海外或偏好轻量版的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "雷电云手机": {
     "category": "工具",
@@ -101,7 +108,8 @@
     "suitable": "需要云端设备的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.0"
+    "minOS": "12.0",
+    "minOSSource": "ipa"
   },
   "YouTube": {
     "category": "视频",
@@ -115,6 +123,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "17.0",
+    "minOSSource": "ipa",
     "system": "iOS 17.0 / iOS 16"
   },
   "红果短剧": {
@@ -128,7 +137,8 @@
     "suitable": "喜欢短剧的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "TikTok": {
     "category": "视频",
@@ -141,7 +151,8 @@
     "suitable": "浏览海外短视频的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "X": {
     "category": "社交",
@@ -154,7 +165,8 @@
     "suitable": "获取实时资讯的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "小红书": {
     "category": "生活",
@@ -167,7 +179,8 @@
     "suitable": "关注生活方式的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "微信": {
     "category": "社交",
@@ -180,7 +193,8 @@
     "suitable": "日常沟通与社交用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "英雄大亨@小昕": {
     "category": "游戏",
@@ -193,7 +207,8 @@
     "suitable": "休闲游戏玩家",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "8.0"
+    "minOS": "8.0",
+    "minOSSource": "ipa"
   },
   "随心K": {
     "category": "其他",
@@ -202,7 +217,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "screenshotx": {
     "category": "工具",
@@ -227,7 +243,8 @@
     "suitable": "系统美化用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "Instagram": {
     "category": "社交",
@@ -241,6 +258,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.3",
+    "minOSSource": "ipa",
     "system": "iOS 16.3"
   },
   "QQ": {
@@ -254,7 +272,8 @@
     "suitable": "日常社交与群组沟通用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "快手": {
     "category": "视频",
@@ -267,7 +286,8 @@
     "suitable": "喜欢生活化内容的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "SOUL": {
     "category": "社交",
@@ -280,7 +300,8 @@
     "suitable": "年轻社交用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "IPA下载器": {
     "category": "工具",
@@ -293,7 +314,8 @@
     "suitable": "需要下载 IPA 的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "高德": {
     "category": "地图",
@@ -306,7 +328,8 @@
     "suitable": "日常出行用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.0"
+    "minOS": "13.0",
+    "minOSSource": "ipa"
   },
   "橘汁ys": {
     "category": "其他",
@@ -315,7 +338,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "Shad": {
     "category": "其他",
@@ -324,7 +348,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.0"
+    "minOS": "13.0",
+    "minOSSource": "ipa"
   },
   "Apps": {
     "category": "工具",
@@ -337,7 +362,8 @@
     "suitable": "工具用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "Helium": {
     "category": "工具",
@@ -362,7 +388,8 @@
     "suitable": "出行导航用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.0"
+    "minOS": "13.0",
+    "minOSSource": "ipa"
   },
   "番石榴": {
     "category": "工具",
@@ -374,7 +401,8 @@
     "suitable": "工具用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "小影": {
     "category": "创作",
@@ -387,7 +415,8 @@
     "suitable": "短视频创作者",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "lara": {
     "category": "越狱",
@@ -401,6 +430,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
+    "minOSSource": "ipa",
     "system": "iOS 16.0–26.0"
   },
   "AppStorePlus应用降级": {
@@ -414,7 +444,8 @@
     "suitable": "需要旧版应用的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.0"
+    "minOS": "12.0",
+    "minOSSource": "ipa"
   },
   "Telegram": {
     "category": "社交",
@@ -427,7 +458,8 @@
     "suitable": "注重隐私与群组的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "Debs": {
     "category": "越狱",
@@ -440,7 +472,8 @@
     "suitable": "越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "dirtyZero": {
     "category": "越狱",
@@ -453,7 +486,8 @@
     "suitable": "越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "王者视距": {
     "category": "游戏",
@@ -466,7 +500,8 @@
     "suitable": "相关游戏玩家",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "Deb提取": {
     "category": "越狱",
@@ -479,7 +514,8 @@
     "suitable": "越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "CallAssist": {
     "category": "工具",
@@ -492,7 +528,8 @@
     "suitable": "电话辅助需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "17.0"
+    "minOS": "17.0",
+    "minOSSource": "ipa"
   },
   "iPadn": {
     "category": "其他",
@@ -501,7 +538,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "ShadowLoc": {
     "category": "工具",
@@ -514,7 +552,8 @@
     "suitable": "开发测试用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "Picasso": {
     "category": "其他",
@@ -523,7 +562,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "皮皮虾": {
     "category": "视频",
@@ -536,7 +576,8 @@
     "suitable": "休闲娱乐用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "11.0"
+    "minOS": "11.0",
+    "minOSSource": "ipa"
   },
   "CarApp": {
     "category": "工具",
@@ -549,7 +590,8 @@
     "suitable": "车载用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "iDevice": {
     "category": "工具",
@@ -562,7 +604,8 @@
     "suitable": "设备管理用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "TrollDecrypt巨魔砸壳": {
     "category": "越狱",
@@ -587,7 +630,8 @@
     "suitable": "ProMotion 设备用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "LCSign": {
     "category": "签名",
@@ -600,7 +644,8 @@
     "suitable": "自签用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "CowabungaV": {
     "category": "系统",
@@ -613,7 +658,8 @@
     "suitable": "个性化用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "Blacklist": {
     "category": "工具",
@@ -626,7 +672,8 @@
     "suitable": "需要拦截的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "TrollSpeed": {
     "category": "系统",
@@ -639,7 +686,8 @@
     "suitable": "巨魔用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "搜狗输入法": {
     "category": "输入法",
@@ -652,7 +700,8 @@
     "suitable": "中文打字用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.2"
+    "minOS": "12.2",
+    "minOSSource": "ipa"
   },
   "IPCC": {
     "category": "网络",
@@ -665,7 +714,8 @@
     "suitable": "网络折腾用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "真后台ImmortalizerTS": {
     "category": "系统",
@@ -678,7 +728,8 @@
     "suitable": "需要后台运行的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.0"
+    "minOS": "12.0",
+    "minOSSource": "ipa"
   },
   "Cyanide": {
     "category": "越狱",
@@ -692,6 +743,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "17.0",
+    "minOSSource": "ipa",
     "system": "iOS 17.0–18.7"
   },
   "FilzaJailedDS": {
@@ -706,7 +758,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "7.0",
-    "system": "iOS 17.0–26.0"
+    "minOSSource": "ipa"
   },
   "法克工具箱": {
     "category": "工具",
@@ -719,7 +771,8 @@
     "suitable": "工具用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "[官方]巨魔分屏": {
     "category": "系统",
@@ -732,7 +785,8 @@
     "suitable": "需要分屏的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "ChargeLimiter": {
     "category": "工具",
@@ -745,7 +799,8 @@
     "suitable": "关注电池寿命的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "DumpDecrypter砸壳": {
     "category": "越狱",
@@ -758,7 +813,8 @@
     "suitable": "逆向与备份用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "应用降级": {
     "category": "系统",
@@ -772,6 +828,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
+    "minOSSource": "ipa",
     "system": "iOS 17.0–18.7"
   },
   "TrollNFC": {
@@ -785,7 +842,8 @@
     "suitable": "巨魔折腾用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "OTADisabler": {
     "category": "系统",
@@ -799,6 +857,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14",
+    "minOSSource": "ipa",
     "system": "iOS 14.0–16.6"
   },
   "全能签+": {
@@ -812,7 +871,8 @@
     "suitable": "自签用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.0"
+    "minOS": "12.0",
+    "minOSSource": "ipa"
   },
   "TrollCM": {
     "category": "工具",
@@ -825,19 +885,22 @@
     "suitable": "录屏演示用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "‎WhatsApp多开": {
     "category": "社交",
-    "summary": "WhatsApp 多开/分身版本，可在同一设备上使用多个 WhatsApp 账号（具体能力以应用内说明为准）。",
+    "summary": "WhatsApp 多开版本，可在同一台设备登录多个 WhatsApp 账号。",
     "features": [
-      "多账号同时在线",
-      "基于 WhatsApp",
-      "第三方修改，注意账号安全"
+      "多开分身",
+      "多账号",
+      "消息收发"
     ],
     "suitable": "需要多账号的用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "15.5",
+    "minOSSource": "appstore"
   },
   "MultiWin": {
     "category": "系统",
@@ -851,6 +914,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "17.0",
+    "minOSSource": "ipa",
     "system": "iOS 17.0–18.7"
   },
   "kfun": {
@@ -861,6 +925,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "17.0",
+    "minOSSource": "ipa",
     "system": "iOS 17.0–18.7"
   },
   "淘宝": {
@@ -874,7 +939,8 @@
     "suitable": "网购用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "Filza": {
     "category": "文件",
@@ -888,7 +954,8 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
-    "system": "iOS 26.0–27.2 / iOS 17.0–26.0"
+    "minOSSource": "ipa",
+    "system": "iOS 17.0–26.0"
   },
   "LingDongGG": {
     "category": "工具",
@@ -901,7 +968,8 @@
     "suitable": "游戏修改用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "TrollOpen": {
     "category": "越狱",
@@ -914,7 +982,8 @@
     "suitable": "巨魔用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.6"
+    "minOS": "15.6",
+    "minOSSource": "ipa"
   },
   "图标库": {
     "category": "系统",
@@ -927,7 +996,8 @@
     "suitable": "系统美化用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "H5GG": {
     "category": "工具",
@@ -940,7 +1010,8 @@
     "suitable": "游戏修改与调试用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.0"
+    "minOS": "12.0",
+    "minOSSource": "ipa"
   },
   "WriteNowLite": {
     "category": "效率",
@@ -989,7 +1060,8 @@
     "suitable": "越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "新文件管理Fila": {
     "category": "文件",
@@ -1002,7 +1074,8 @@
     "suitable": "需要文件管理的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "蜂窝切换器": {
     "category": "网络",
@@ -1015,7 +1088,8 @@
     "suitable": "双卡用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "DarkSpeed": {
     "category": "系统",
@@ -1029,6 +1103,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
+    "minOSSource": "ipa",
     "system": "iOS 16 / iOS 17.0–18.6"
   },
   "CarWall": {
@@ -1043,6 +1118,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
+    "minOSSource": "ipa",
     "system": "iOS 17.0–18.7"
   },
   "Tonedit": {
@@ -1056,6 +1132,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
+    "minOSSource": "ipa",
     "system": "iOS 17.0–18.7"
   },
   "Fontfix": {
@@ -1070,6 +1147,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
+    "minOSSource": "ipa",
     "system": "iOS 17.0–18.7"
   },
   "Fastclean": {
@@ -1084,7 +1162,8 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
-    "system": "iOS 17.0–18.7 / iOS 26.0–26.0"
+    "minOSSource": "ipa",
+    "system": "iOS 17.0–18.7"
   },
   "宝宝巴士": {
     "category": "学习",
@@ -1097,7 +1176,8 @@
     "suitable": "幼儿家长",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.0"
+    "minOS": "13.0",
+    "minOSSource": "ipa"
   },
   "TrollInstallerDark": {
     "category": "越狱",
@@ -1111,6 +1191,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
+    "minOSSource": "ipa",
     "system": "iOS 15.7"
   },
   "FilzaJailed": {
@@ -1125,7 +1206,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "7.0",
-    "system": "iOS 17.0–26.0"
+    "minOSSource": "ipa"
   },
   "AppsManager": {
     "category": "工具",
@@ -1138,7 +1219,8 @@
     "suitable": "应用数据管理用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.0"
+    "minOS": "12.0",
+    "minOSSource": "ipa"
   },
   "TrollAgent": {
     "category": "越狱",
@@ -1151,7 +1233,8 @@
     "suitable": "巨魔用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "TrollHaper插件开发工具": {
     "category": "越狱",
@@ -1164,7 +1247,8 @@
     "suitable": "插件开发者",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "iOSspeed": {
     "category": "系统",
@@ -1177,7 +1261,8 @@
     "suitable": "性能优化用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "QPEhelper": {
     "category": "系统",
@@ -1190,7 +1275,8 @@
     "suitable": "双卡与网络折腾用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "iGBA": {
     "category": "游戏",
@@ -1203,7 +1289,8 @@
     "suitable": "GBA 怀旧玩家",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "NiceCaller": {
     "category": "工具",
@@ -1216,7 +1303,8 @@
     "suitable": "电话较多或需拦截骚扰的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "Delta": {
     "category": "游戏",
@@ -1229,7 +1317,8 @@
     "suitable": "怀旧游戏玩家",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "RingTonesManager铃声助手": {
     "category": "工具",
@@ -1242,7 +1331,8 @@
     "suitable": "需要自定义铃声的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "MuteOTA": {
     "category": "系统",
@@ -1256,6 +1346,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
+    "minOSSource": "ipa",
     "system": "iOS 15.0–18.7"
   },
   "WeChat": {
@@ -1270,7 +1361,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
-    "system": "iOS 26"
+    "minOSSource": "ipa"
   },
   "Asspp爱啪思道": {
     "category": "系统",
@@ -1284,6 +1375,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "17.0",
+    "minOSSource": "ipa",
     "system": "iOS 17"
   },
   "全局高刷": {
@@ -1297,7 +1389,8 @@
     "suitable": "支持高刷设备的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "3105": {
     "category": "其他",
@@ -1306,7 +1399,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "DLiPA": {
     "category": "工具",
@@ -1319,7 +1413,8 @@
     "suitable": "需要下载 IPA 的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.0"
+    "minOS": "13.0",
+    "minOSSource": "ipa"
   },
   "AppRetro": {
     "category": "系统",
@@ -1332,7 +1427,8 @@
     "suitable": "需要旧版应用的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "CyMusic": {
     "category": "音乐",
@@ -1345,7 +1441,8 @@
     "suitable": "音乐播放用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.4"
+    "minOS": "13.4",
+    "minOSSource": "ipa"
   },
   "读一刀": {
     "category": "阅读",
@@ -1358,7 +1455,8 @@
     "suitable": "小说阅读用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "歌一刀": {
     "category": "音乐",
@@ -1371,7 +1469,8 @@
     "suitable": "音乐用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "IconLib": {
     "category": "系统",
@@ -1384,7 +1483,8 @@
     "suitable": "系统美化用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "SpeedGG": {
     "category": "工具",
@@ -1397,7 +1497,8 @@
     "suitable": "需要变速/加速的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "AppStore++": {
     "category": "系统",
@@ -1410,7 +1511,8 @@
     "suitable": "需要旧版应用的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.0"
+    "minOS": "12.0",
+    "minOSSource": "ipa"
   },
   "Loon": {
     "category": "网络",
@@ -1423,7 +1525,8 @@
     "suitable": "网络代理用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "DowngradeApp": {
     "category": "系统",
@@ -1436,7 +1539,8 @@
     "suitable": "需要旧版应用的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "Quantumult": {
     "category": "网络",
@@ -1449,7 +1553,8 @@
     "suitable": "网络进阶用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.0"
+    "minOS": "13.0",
+    "minOSSource": "ipa"
   },
   "TheBall": {
     "category": "游戏",
@@ -1462,7 +1567,8 @@
     "suitable": "休闲游戏玩家",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "WiFiList": {
     "category": "网络",
@@ -1475,7 +1581,8 @@
     "suitable": "网络管理用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "TrollCarApp": {
     "category": "工具",
@@ -1488,7 +1595,8 @@
     "suitable": "车载折腾用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "iOSCleanPro": {
     "category": "工具",
@@ -1501,7 +1609,8 @@
     "suitable": "存储空间紧张的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "ProcFlowGG": {
     "category": "工具",
@@ -1514,7 +1623,8 @@
     "suitable": "调试与折腾用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "分屏": {
     "category": "系统",
@@ -1527,7 +1637,8 @@
     "suitable": "需要分屏的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "26BatteryStatus": {
     "category": "工具",
@@ -1540,7 +1651,8 @@
     "suitable": "关注电量的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "FocusIcon": {
     "category": "系统",
@@ -1553,7 +1665,8 @@
     "suitable": "系统美化用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "AppManager": {
     "category": "工具",
@@ -1566,7 +1679,8 @@
     "suitable": "应用管理用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "7.0"
+    "minOS": "7.0",
+    "minOSSource": "ipa"
   },
   "Mugunghwa": {
     "category": "越狱",
@@ -1579,7 +1693,8 @@
     "suitable": "越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "虚拟定位": {
     "category": "工具",
@@ -1592,7 +1707,8 @@
     "suitable": "开发测试用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "iBox": {
     "category": "工具",
@@ -1604,7 +1720,8 @@
     "suitable": "工具用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "11.0"
+    "minOS": "11.0",
+    "minOSSource": "ipa"
   },
   "Minecraft我的世界": {
     "category": "游戏",
@@ -1617,7 +1734,8 @@
     "suitable": "沙盒游戏爱好者",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "MilkCap一键修改": {
     "category": "工具",
@@ -1630,7 +1748,8 @@
     "suitable": "修改需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "LiveContainer": {
     "category": "系统",
@@ -1643,7 +1762,8 @@
     "suitable": "需要多开或测试的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "Respring一键注销": {
     "category": "系统",
@@ -1656,7 +1776,8 @@
     "suitable": "越狱/巨魔用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "TrollInstallerX": {
     "category": "越狱",
@@ -1669,7 +1790,8 @@
     "suitable": "巨魔用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "TrollFools": {
     "category": "越狱",
@@ -1682,7 +1804,8 @@
     "suitable": "巨魔插件用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "PostBox": {
     "category": "工具",
@@ -1694,7 +1817,8 @@
     "suitable": "工具用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.0"
+    "minOS": "13.0",
+    "minOSSource": "ipa"
   },
   "全能签": {
     "category": "签名",
@@ -1707,7 +1831,8 @@
     "suitable": "自签与分发用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.0"
+    "minOS": "13.0",
+    "minOSSource": "ipa"
   },
   "轻松签": {
     "category": "签名",
@@ -1720,7 +1845,8 @@
     "suitable": "自签用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "11.0"
+    "minOS": "11.0",
+    "minOSSource": "ipa"
   },
   "Feather": {
     "category": "签名",
@@ -1734,6 +1860,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
+    "minOSSource": "ipa",
     "system": "iOS 16"
   },
   "Relaxin": {
@@ -1747,7 +1874,8 @@
     "suitable": "折腾用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "心浪Xina": {
     "category": "越狱",
@@ -1760,7 +1888,8 @@
     "suitable": "越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "牛磺酸Taurine": {
     "category": "越狱",
@@ -1773,7 +1902,8 @@
     "suitable": "iOS 14 越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "unc0ver": {
     "category": "越狱",
@@ -1786,7 +1916,8 @@
     "suitable": "支持版本设备的越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "11.0"
+    "minOS": "11.0",
+    "minOSSource": "ipa"
   },
   "Fishing": {
     "category": "游戏",
@@ -1799,7 +1930,8 @@
     "suitable": "休闲游戏玩家",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "哔哩哔哩": {
     "category": "视频",
@@ -1812,7 +1944,8 @@
     "suitable": "二次元与多元视频爱好者",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.0"
+    "minOS": "12.0",
+    "minOSSource": "ipa"
   },
   "高德地图": {
     "category": "地图",
@@ -1825,7 +1958,8 @@
     "suitable": "日常出行用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "11.0"
+    "minOS": "11.0",
+    "minOSSource": "ipa"
   },
   "元书输入法": {
     "category": "输入法",
@@ -1837,7 +1971,9 @@
     ],
     "suitable": "中文输入用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "16.0",
+    "minOSSource": "appstore"
   },
   "微信微商": {
     "category": "社交",
@@ -1850,7 +1986,8 @@
     "suitable": "微商与私域运营用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "管替": {
     "category": "其他",
@@ -1878,7 +2015,9 @@
     ],
     "suitable": "有特定需求的微信用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "15.0",
+    "minOSSource": "appstore"
   },
   "微信Plus": {
     "category": "社交",
@@ -1890,7 +2029,9 @@
     ],
     "suitable": "需要额外功能的微信用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "15.0",
+    "minOSSource": "appstore"
   },
   "57": {
     "category": "其他",
@@ -1899,7 +2040,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "企业微信": {
     "category": "办公",
@@ -1912,7 +2054,8 @@
     "suitable": "企业团队与对外沟通",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "TIM": {
     "category": "社交",
@@ -1925,7 +2068,8 @@
     "suitable": "轻办公沟通场景",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "汽水音乐": {
     "category": "音乐",
@@ -1938,7 +2082,8 @@
     "suitable": "年轻音乐用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.0"
+    "minOS": "13.0",
+    "minOSSource": "ipa"
   },
   "Spotify": {
     "category": "音乐",
@@ -1951,7 +2096,8 @@
     "suitable": "流媒体听歌用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "Listenify": {
     "category": "音乐",
@@ -1976,7 +2122,8 @@
     "suitable": "需要离线听歌的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "XPTV": {
     "category": "视频",
@@ -1988,7 +2135,9 @@
     ],
     "suitable": "想看直播电视的用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "17.0",
+    "minOSSource": "appstore"
   },
   "APTV": {
     "category": "视频",
@@ -2000,7 +2149,9 @@
     ],
     "suitable": "直播与电视观众",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "15.0",
+    "minOSSource": "appstore"
   },
   "VidHub": {
     "category": "视频",
@@ -2012,7 +2163,9 @@
     ],
     "suitable": "搭建私人媒体库的用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "16.0",
+    "minOSSource": "appstore"
   },
   "Infuse": {
     "category": "视频",
@@ -2025,7 +2178,8 @@
     "suitable": "本地与网络视频播放用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "18.0"
+    "minOS": "18.0",
+    "minOSSource": "ipa"
   },
   "foxok": {
     "category": "其他",
@@ -2033,7 +2187,9 @@
     "features": [],
     "suitable": "—",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "15.1",
+    "minOSSource": "appstore"
   },
   "DS": {
     "category": "其他",
@@ -2049,7 +2205,9 @@
     "features": [],
     "suitable": "—",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "15.0",
+    "minOSSource": "appstore"
   },
   "tBox": {
     "category": "工具",
@@ -2060,7 +2218,9 @@
     ],
     "suitable": "工具用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "17.6",
+    "minOSSource": "appstore"
   },
   "磁力宅播放器": {
     "category": "视频",
@@ -2085,7 +2245,8 @@
     "suitable": "视频播放用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "iPlayer": {
     "category": "视频",
@@ -2097,7 +2258,9 @@
     ],
     "suitable": "视频播放用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "16",
+    "minOSSource": "appstore"
   },
   "红果漫剧": {
     "category": "视频",
@@ -2110,7 +2273,8 @@
     "suitable": "漫剧爱好者",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "番茄小说": {
     "category": "阅读",
@@ -2123,7 +2287,8 @@
     "suitable": "小说阅读用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "Yomu": {
     "category": "阅读",
@@ -2136,7 +2301,8 @@
     "suitable": "漫画爱好者",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "万能签+【支持A12": {
     "category": "签名",
@@ -2162,7 +2328,8 @@
     "suitable": "自签用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "11.0"
+    "minOS": "11.0",
+    "minOSSource": "ipa"
   },
   "Forward.": {
     "category": "工具",
@@ -2185,7 +2352,9 @@
     ],
     "suitable": "Telegram 进阶用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "15.0",
+    "minOSSource": "appstore"
   },
   "伪装计算机": {
     "category": "系统",
@@ -2198,7 +2367,8 @@
     "suitable": "系统折腾用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "WhatsApp": {
     "category": "社交",
@@ -2210,7 +2380,9 @@
     ],
     "suitable": "国际沟通用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "15.5",
+    "minOSSource": "appstore"
   },
   "Pinterest": {
     "category": "生活",
@@ -2222,7 +2394,9 @@
     ],
     "suitable": "设计与灵感收集用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "16.0",
+    "minOSSource": "appstore"
   },
   "Twitch": {
     "category": "视频",
@@ -2234,7 +2408,9 @@
     ],
     "suitable": "游戏直播观众",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "16.4",
+    "minOSSource": "appstore"
   },
   "Apollo": {
     "category": "社交",
@@ -2246,7 +2422,9 @@
     ],
     "suitable": "Reddit 用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "13.0",
+    "minOSSource": "appstore"
   },
   "Threads": {
     "category": "社交",
@@ -2258,7 +2436,9 @@
     ],
     "suitable": "轻量社交用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "16.3",
+    "minOSSource": "appstore"
   },
   "Discord": {
     "category": "社交",
@@ -2270,7 +2450,9 @@
     ],
     "suitable": "游戏与兴趣社群用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "16.0",
+    "minOSSource": "appstore"
   },
   "ChatGPT": {
     "category": "AI",
@@ -2282,7 +2464,9 @@
     ],
     "suitable": "需要 AI 辅助的用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "18.0",
+    "minOSSource": "appstore"
   },
   "DeepSeek": {
     "category": "AI",
@@ -2294,7 +2478,9 @@
     ],
     "suitable": "需要 AI 问答与推理的用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "15.0",
+    "minOSSource": "appstore"
   },
   "Gemini": {
     "category": "AI",
@@ -2306,7 +2492,9 @@
     ],
     "suitable": "需要 AI 助手的用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "18.2",
+    "minOSSource": "appstore"
   },
   "仅支持": {
     "category": "其他",
@@ -2315,7 +2503,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "17.0"
+    "minOS": "17.0",
+    "minOSSource": "ipa"
   },
   "TrollGames": {
     "category": "游戏",
@@ -2328,7 +2517,8 @@
     "suitable": "巨魔游戏用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "IPCCInstaller": {
     "category": "网络",
@@ -2341,18 +2531,22 @@
     "suitable": "网络折腾用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "Santander": {
-    "category": "其他",
-    "summary": "名称对应 Santander 相关应用，具体版本用途以应用内说明为准。",
+    "category": "支付",
+    "summary": "Santander 是西班牙桑坦德银行的官方应用，支持账户查询、转账与银行卡管理。",
     "features": [
-      "以应用内说明为准"
+      "账户查询",
+      "转账支付",
+      "银行卡管理"
     ],
-    "suitable": "—",
+    "suitable": "Santander 银行用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "SuperIcons": {
     "category": "系统",
@@ -2365,7 +2559,8 @@
     "suitable": "系统美化用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "Reveil": {
     "category": "越狱",
@@ -2402,7 +2597,8 @@
     "suitable": "显示折腾用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.0"
+    "minOS": "13.0",
+    "minOSSource": "ipa"
   },
   "和平已适应新版本": {
     "category": "游戏",
@@ -2415,7 +2611,8 @@
     "suitable": "相关游戏玩家",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "TrollHelper64e": {
     "category": "越狱",
@@ -2429,7 +2626,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "9.0",
-    "system": "iOS 14–14.8"
+    "minOSSource": "ipa"
   },
   "TrollHelper": {
     "category": "越狱",
@@ -2443,7 +2640,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "9.0",
-    "system": "iOS 15–15.4"
+    "minOSSource": "ipa"
   },
   "NSKSignInstall": {
     "category": "签名",
@@ -2456,7 +2653,8 @@
     "suitable": "自签用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "ESign": {
     "category": "签名",
@@ -2469,7 +2667,8 @@
     "suitable": "自签用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "ESign+": {
     "category": "签名",
@@ -2482,7 +2681,8 @@
     "suitable": "自签用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "11.0"
+    "minOS": "11.0",
+    "minOSSource": "ipa"
   },
   "活字印刷免授权版": {
     "category": "工具",
@@ -2495,7 +2695,8 @@
     "suitable": "排版与字体用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "roothide": {
     "category": "越狱",
@@ -2520,7 +2721,8 @@
     "suitable": "网络技术用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.2"
+    "minOS": "12.2",
+    "minOSSource": "ipa"
   },
   "CellularInfo": {
     "category": "网络",
@@ -2533,7 +2735,8 @@
     "suitable": "网络信息查看用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.2"
+    "minOS": "12.2",
+    "minOSSource": "ipa"
   },
   "3106": {
     "category": "其他",
@@ -2542,7 +2745,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "InjectWe": {
     "category": "越狱",
@@ -2555,7 +2759,8 @@
     "suitable": "微信插件用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "MiniWatts": {
     "category": "工具",
@@ -2568,7 +2773,8 @@
     "suitable": "关注充电功率的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "17.0"
+    "minOS": "17.0",
+    "minOSSource": "ipa"
   },
   "AirBeep": {
     "category": "工具",
@@ -2581,7 +2787,8 @@
     "suitable": "系统美化用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "18.0"
+    "minOS": "18.0",
+    "minOSSource": "ipa"
   },
   "airbeep": {
     "category": "工具",
@@ -2595,6 +2802,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "26.0",
+    "minOSSource": "ipa",
     "system": "iOS 18.0–27.2"
   },
   "Husk": {
@@ -2607,7 +2815,8 @@
     "suitable": "工具用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.5"
+    "minOS": "15.5",
+    "minOSSource": "ipa"
   },
   "微博": {
     "category": "资讯",
@@ -2620,7 +2829,8 @@
     "suitable": "追热点与社交用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.0"
+    "minOS": "13.0",
+    "minOSSource": "ipa"
   },
   "WQFiles": {
     "category": "工具",
@@ -2633,7 +2843,8 @@
     "suitable": "文件管理用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "27.0"
+    "minOS": "27.0",
+    "minOSSource": "ipa"
   },
   "Regitela": {
     "category": "越狱",
@@ -2647,7 +2858,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "17.0",
-    "system": "iOS 27.0–27.2"
+    "minOSSource": "ipa"
   },
   "GestaltX": {
     "category": "系统",
@@ -2660,7 +2871,8 @@
     "suitable": "系统折腾用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "26.0"
+    "minOS": "26.0",
+    "minOSSource": "ipa"
   },
   "聊天记录迁移": {
     "category": "工具",
@@ -2673,7 +2885,8 @@
     "suitable": "更换设备的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "26.0"
+    "minOS": "26.0",
+    "minOSSource": "ipa"
   },
   "开幕Camlo动态壁纸": {
     "category": "系统",
@@ -2686,19 +2899,22 @@
     "suitable": "个性化桌面用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "26.0"
+    "minOS": "26.0",
+    "minOSSource": "ipa"
   },
   "ALink": {
     "category": "工具",
-    "summary": "ALink 是链接/网盘相关工具（具体功能以应用内说明为准）。",
+    "summary": "ALink 是链接与网盘资源处理工具，用于解析与打开分享链接。",
     "features": [
-      "链接处理",
-      "以应用内说明为准"
+      "链接解析",
+      "网盘资源",
+      "分享打开"
     ],
-    "suitable": "工具用户",
+    "suitable": "网盘资源用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "ForceDuo": {
     "category": "系统",
@@ -2711,7 +2927,8 @@
     "suitable": "多任务用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "27.0"
+    "minOS": "27.0",
+    "minOSSource": "ipa"
   },
   "Reloc": {
     "category": "工具",
@@ -2724,7 +2941,8 @@
     "suitable": "定位调试用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "玻璃助手": {
     "category": "系统",
@@ -2737,7 +2955,8 @@
     "suitable": "系统美化用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "26.0"
+    "minOS": "26.0",
+    "minOSSource": "ipa"
   },
   "大师兄": {
     "category": "其他",
@@ -2746,7 +2965,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "大侠立志传": {
     "category": "游戏",
@@ -2759,7 +2979,8 @@
     "suitable": "武侠与像素 RPG 玩家",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "讯飞输入法": {
     "category": "输入法",
@@ -2772,7 +2993,8 @@
     "suitable": "偏好语音输入的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "樱花动漫": {
     "category": "视频",
@@ -2785,7 +3007,8 @@
     "suitable": "动漫爱好者",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "熊猫吃短信": {
     "category": "工具",
@@ -2798,7 +3021,8 @@
     "suitable": "受骚扰短信困扰的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.0"
+    "minOS": "13.0",
+    "minOSSource": "ipa"
   },
   "阿里巴巴": {
     "category": "购物",
@@ -2811,7 +3035,8 @@
     "suitable": "小商家与采购用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "水态簿": {
     "category": "其他",
@@ -2820,7 +3045,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "Fila": {
     "category": "文件",
@@ -2834,6 +3060,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
+    "minOSSource": "ipa",
     "system": "iOS 15"
   },
   "cymusic": {
@@ -2847,7 +3074,8 @@
     "suitable": "音乐播放用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.4"
+    "minOS": "13.4",
+    "minOSSource": "ipa"
   },
   "黄柚水印": {
     "category": "创作",
@@ -2860,7 +3088,8 @@
     "suitable": "短视频内容创作者",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "BatteryInfo": {
     "category": "工具",
@@ -2873,7 +3102,8 @@
     "suitable": "关注电池健康的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.2"
+    "minOS": "12.2",
+    "minOSSource": "ipa"
   },
   "网易云音乐": {
     "category": "音乐",
@@ -2886,7 +3116,8 @@
     "suitable": "音乐爱好者",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "CarWithin": {
     "category": "工具",
@@ -2899,7 +3130,8 @@
     "suitable": "车载用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "WPS": {
     "category": "办公",
@@ -2912,7 +3144,8 @@
     "suitable": "移动办公用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "今日头条": {
     "category": "资讯",
@@ -2925,7 +3158,8 @@
     "suitable": "资讯阅读用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "剪映国外版": {
     "category": "创作",
@@ -2938,7 +3172,8 @@
     "suitable": "海外或跨境创作者",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "Shadowrocket": {
     "category": "网络",
@@ -2951,7 +3186,8 @@
     "suitable": "网络代理配置用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.0"
+    "minOS": "12.0",
+    "minOSSource": "ipa"
   },
   "Facet": {
     "category": "工具",
@@ -2963,7 +3199,8 @@
     "suitable": "工具用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "Erosion": {
     "category": "工具",
@@ -2975,7 +3212,8 @@
     "suitable": "工具用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "26.0"
+    "minOS": "26.0",
+    "minOSSource": "ipa"
   },
   "快手极速版": {
     "category": "视频",
@@ -2988,7 +3226,8 @@
     "suitable": "偏好轻量应用的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "燃烧的蔬菜4": {
     "category": "游戏",
@@ -3002,6 +3241,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "8.0",
+    "minOSSource": "ipa",
     "system": "iOS 6.0 / iOS 8.0"
   },
   "DumpDecrypter": {
@@ -3015,7 +3255,8 @@
     "suitable": "逆向与备份用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "FilzaSlop": {
     "category": "文件",
@@ -3028,7 +3269,8 @@
     "suitable": "TrollStore 用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "7.0"
+    "minOS": "7.0",
+    "minOSSource": "ipa"
   },
   "Unsharp": {
     "category": "创作",
@@ -3041,7 +3283,8 @@
     "suitable": "图片处理用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "狐猴浏览器": {
     "category": "工具",
@@ -3054,7 +3297,8 @@
     "suitable": "需要扩展的浏览器用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "Uni": {
     "category": "其他",
@@ -3063,7 +3307,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "11.0"
+    "minOS": "11.0",
+    "minOSSource": "ipa"
   },
   "TrollCM触摸轨迹": {
     "category": "工具",
@@ -3076,7 +3321,8 @@
     "suitable": "录屏演示用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "TrollLEDs": {
     "category": "系统",
@@ -3089,7 +3335,8 @@
     "suitable": "折腾用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "百度网盘": {
     "category": "工具",
@@ -3102,7 +3349,8 @@
     "suitable": "云存储与分享用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "Uiharux": {
     "category": "系统",
@@ -3115,7 +3363,8 @@
     "suitable": "系统美化用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.0"
+    "minOS": "12.0",
+    "minOSSource": "ipa"
   },
   "提取App": {
     "category": "工具",
@@ -3128,7 +3377,8 @@
     "suitable": "需要备份应用的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.2"
+    "minOS": "12.2",
+    "minOSSource": "ipa"
   },
   "Doodle": {
     "category": "游戏",
@@ -3141,7 +3391,8 @@
     "suitable": "休闲游戏玩家",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "Alook": {
     "category": "工具",
@@ -3154,7 +3405,8 @@
     "suitable": "常用浏览器用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "11.0"
+    "minOS": "11.0",
+    "minOSSource": "ipa"
   },
   "酷安": {
     "category": "资讯",
@@ -3167,7 +3419,8 @@
     "suitable": "数码与安卓/iOS 玩机用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.0"
+    "minOS": "12.0",
+    "minOSSource": "ipa"
   },
   "SimpleLive直播聚合": {
     "category": "视频",
@@ -3180,7 +3433,8 @@
     "suitable": "集中看直播的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.0"
+    "minOS": "13.0",
+    "minOSSource": "ipa"
   },
   "蛋花小说": {
     "category": "阅读",
@@ -3193,7 +3447,8 @@
     "suitable": "小说阅读用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "AppStorePlus": {
     "category": "系统",
@@ -3206,7 +3461,8 @@
     "suitable": "需要旧版应用的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.0"
+    "minOS": "12.0",
+    "minOSSource": "ipa"
   },
   "AnimationSpeed": {
     "category": "系统",
@@ -3219,7 +3475,8 @@
     "suitable": "喜欢更快动画的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.2"
+    "minOS": "12.2",
+    "minOSSource": "ipa"
   },
   "AudioRecorder": {
     "category": "工具",
@@ -3232,7 +3489,8 @@
     "suitable": "需要录音的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "Blossom": {
     "category": "工具",
@@ -3244,7 +3502,8 @@
     "suitable": "工具用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "17.0"
+    "minOS": "17.0",
+    "minOSSource": "ipa"
   },
   "iMemScan": {
     "category": "工具",
@@ -3257,7 +3516,8 @@
     "suitable": "逆向与调试用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.0"
+    "minOS": "13.0",
+    "minOSSource": "ipa"
   },
   "TrollSIMSwitcher": {
     "category": "系统",
@@ -3270,7 +3530,8 @@
     "suitable": "双卡用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "TrollVNC": {
     "category": "工具",
@@ -3283,7 +3544,8 @@
     "suitable": "远程管理用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "ProKnockout": {
     "category": "创作",
@@ -3296,7 +3558,8 @@
     "suitable": "电商与设计用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "GTA：Vice": {
     "category": "游戏",
@@ -3310,7 +3573,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
-    "system": "iOS 16"
+    "minOSSource": "ipa"
   },
   "CyanideX": {
     "category": "越狱",
@@ -3323,7 +3586,8 @@
     "suitable": "越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "17.0"
+    "minOS": "17.0",
+    "minOSSource": "ipa"
   },
   "DJ多多": {
     "category": "音乐",
@@ -3336,7 +3600,8 @@
     "suitable": "喜欢 DJ 舞曲的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "LiveContainer+SideStore": {
     "category": "系统",
@@ -3349,7 +3614,8 @@
     "suitable": "侧载与多开用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "mdc0": {
     "category": "越狱",
@@ -3362,7 +3628,8 @@
     "suitable": "系统折腾用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "AirliftSilence": {
     "category": "系统",
@@ -3375,7 +3642,8 @@
     "suitable": "系统折腾用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "18.0"
+    "minOS": "18.0",
+    "minOSSource": "ipa"
   },
   "AlDente": {
     "category": "工具",
@@ -3388,7 +3656,8 @@
     "suitable": "关注电池寿命的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "DebManager": {
     "category": "越狱",
@@ -3401,7 +3670,8 @@
     "suitable": "越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "CopyLog": {
     "category": "工具",
@@ -3426,7 +3696,8 @@
     "suitable": "系统折腾用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "27.0"
+    "minOS": "27.0",
+    "minOSSource": "ipa"
   },
   "mdcX": {
     "category": "越狱",
@@ -3439,7 +3710,8 @@
     "suitable": "系统折腾用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.6"
+    "minOS": "15.6",
+    "minOSSource": "ipa"
   },
   "Repo4Tweak": {
     "category": "越狱",
@@ -3452,7 +3724,8 @@
     "suitable": "越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "TrollAppDuplicator": {
     "category": "系统",
@@ -3477,7 +3750,8 @@
     "suitable": "越狱/巨魔用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "TrollInstallerMDC": {
     "category": "越狱",
@@ -3490,7 +3764,8 @@
     "suitable": "巨魔用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "9.0"
+    "minOS": "9.0",
+    "minOSSource": "ipa"
   },
   "TrollStarTE": {
     "category": "越狱",
@@ -3503,7 +3778,8 @@
     "suitable": "巨魔用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "一键修改": {
     "category": "工具",
@@ -3516,7 +3792,8 @@
     "suitable": "修改需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "twoyi": {
     "category": "工具",
@@ -3529,7 +3806,8 @@
     "suitable": "需要安卓应用的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "AI": {
     "category": "AI",
@@ -3540,7 +3818,9 @@
     ],
     "suitable": "对 AI 工具感兴趣的用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "TIM官替": {
     "category": "社交",
@@ -3553,7 +3833,8 @@
     "suitable": "需要 TIM 定制的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "剪映国际版": {
     "category": "创作",
@@ -3566,7 +3847,8 @@
     "suitable": "海外或跨境创作者",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "迅雷": {
     "category": "工具",
@@ -3579,7 +3861,8 @@
     "suitable": "下载资源用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "AirTroller": {
     "category": "越狱",
@@ -3592,7 +3875,8 @@
     "suitable": "越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "Grok": {
     "category": "AI",
@@ -3605,7 +3889,8 @@
     "suitable": "需要 AI 助手的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "17"
+    "minOS": "17",
+    "minOSSource": "ipa"
   },
   "VidList": {
     "category": "视频",
@@ -3618,7 +3903,8 @@
     "suitable": "影视播放用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.8"
+    "minOS": "14.8",
+    "minOSSource": "ipa"
   },
   "WQManager": {
     "category": "工具",
@@ -3631,7 +3917,8 @@
     "suitable": "工具用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "26.0"
+    "minOS": "26.0",
+    "minOSSource": "ipa"
   },
   "EnsWilde": {
     "category": "越狱",
@@ -3644,7 +3931,8 @@
     "suitable": "越狱/巨魔用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "18.0"
+    "minOS": "18.0",
+    "minOSSource": "ipa"
   },
   "CellularInfo蜂窝数据信息": {
     "category": "网络",
@@ -3657,7 +3945,8 @@
     "suitable": "网络信息查看用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.2"
+    "minOS": "12.2",
+    "minOSSource": "ipa"
   },
   "Henge": {
     "category": "工具",
@@ -3669,7 +3958,8 @@
     "suitable": "工具用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "17.0"
+    "minOS": "17.0",
+    "minOSSource": "ipa"
   },
   "再安装": {
     "category": "其他",
@@ -3678,7 +3968,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "酷狗概念版": {
     "category": "音乐",
@@ -3691,7 +3982,8 @@
     "suitable": "偏好轻量音乐应用的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "9.0"
+    "minOS": "9.0",
+    "minOSSource": "ipa"
   },
   "JitterbugLite": {
     "category": "越狱",
@@ -3704,7 +3996,8 @@
     "suitable": "越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "CarMovie": {
     "category": "视频",
@@ -3729,7 +4022,8 @@
     "suitable": "DJ 与音乐爱好者",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "经纬有方": {
     "category": "工具",
@@ -3742,7 +4036,8 @@
     "suitable": "需要坐标信息的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "BattLab": {
     "category": "工具",
@@ -3755,15 +4050,16 @@
     "suitable": "电池折腾用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "SideInstaller": {
     "category": "签名",
-    "summary": "侧载安装器，用于在设备上安装签名 IPA（以应用内说明为准）。",
+    "summary": "SideInstaller 是侧载安装器，可在设备上安装已签名的 IPA 应用。",
     "features": [
       "侧载安装",
       "IPA 安装",
-      "签名应用"
+      "签名管理"
     ],
     "suitable": "侧载用户",
     "aiGenerated": true,
@@ -3780,7 +4076,8 @@
     "suitable": "旧设备配新手表的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "batteried": {
     "category": "工具",
@@ -3793,7 +4090,8 @@
     "suitable": "关注电池的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "prefs": {
     "category": "系统",
@@ -3806,7 +4104,8 @@
     "suitable": "越狱/巨魔用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.6"
+    "minOS": "16.6",
+    "minOSSource": "ipa"
   },
   "ClearResidue": {
     "category": "工具",
@@ -3819,7 +4118,8 @@
     "suitable": "存储空间紧张的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.2"
+    "minOS": "12.2",
+    "minOSSource": "ipa"
   },
   "Derootifier转无根": {
     "category": "越狱",
@@ -3832,7 +4132,8 @@
     "suitable": "无根越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "ImmortalizerTS": {
     "category": "系统",
@@ -3845,7 +4146,8 @@
     "suitable": "需要后台运行的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.0"
+    "minOS": "12.0",
+    "minOSSource": "ipa"
   },
   "InjectWeChat": {
     "category": "越狱",
@@ -3858,7 +4160,8 @@
     "suitable": "微信插件用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "NoCameraSound": {
     "category": "系统",
@@ -3871,7 +4174,8 @@
     "suitable": "越狱/巨魔用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "PerfScan": {
     "category": "工具",
@@ -3884,7 +4188,8 @@
     "suitable": "性能调试用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "17.0"
+    "minOS": "17.0",
+    "minOSSource": "ipa"
   },
   "purekfd": {
     "category": "越狱",
@@ -3897,7 +4202,8 @@
     "suitable": "越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "RingTonesManager": {
     "category": "工具",
@@ -3910,7 +4216,8 @@
     "suitable": "需要自定义铃声的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "schemeshare": {
     "category": "工具",
@@ -3923,7 +4230,8 @@
     "suitable": "快捷指令与自动化用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "RespringApp": {
     "category": "系统",
@@ -3936,7 +4244,8 @@
     "suitable": "越狱/巨魔用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "Serotonin": {
     "category": "越狱",
@@ -3949,18 +4258,22 @@
     "suitable": "越狱插件用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.5"
+    "minOS": "15.5",
+    "minOSSource": "ipa"
   },
   "org.resonance.store": {
-    "category": "其他",
-    "summary": "名称对应 Resonance 商店/服务（bundle id），具体功能以应用内说明为准。",
+    "category": "系统",
+    "summary": "TrollApps 商店，TrollStore（巨魔）环境下安装与管理 IPA 的应用商店。",
     "features": [
-      "以应用内说明为准"
+      "应用安装",
+      "软件源管理",
+      "巨魔环境"
     ],
-    "suitable": "—",
+    "suitable": "TrollStore 用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "TrollClear": {
     "category": "工具",
@@ -3973,7 +4286,8 @@
     "suitable": "TrollStore 用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "TrollMisaka": {
     "category": "越狱",
@@ -3986,7 +4300,8 @@
     "suitable": "系统折腾用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "TrollWatcherlite": {
     "category": "系统",
@@ -3999,7 +4314,8 @@
     "suitable": "巨魔用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "Wi": {
     "category": "其他",
@@ -4008,7 +4324,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "WQToolkit": {
     "category": "工具",
@@ -4021,7 +4338,8 @@
     "suitable": "工具用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "27.0"
+    "minOS": "27.0",
+    "minOSSource": "ipa"
   },
   "XTools": {
     "category": "工具",
@@ -4034,7 +4352,8 @@
     "suitable": "越狱/巨魔用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "Tips": {
     "category": "其他",
@@ -4043,7 +4362,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.4"
+    "minOS": "16.4",
+    "minOSSource": "ipa"
   },
   "EnableQUIC": {
     "category": "网络",
@@ -4056,7 +4376,8 @@
     "suitable": "网络调试用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.2"
+    "minOS": "12.2",
+    "minOSSource": "ipa"
   },
   "巨魔分屏": {
     "category": "系统",
@@ -4069,7 +4390,8 @@
     "suitable": "需要分屏的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "蓝牙开关": {
     "category": "工具",
@@ -4082,7 +4404,8 @@
     "suitable": "需要快速切换蓝牙的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "脱壳降级工具": {
     "category": "系统",
@@ -4119,7 +4442,8 @@
     "suitable": "需要自定义铃声的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "a": {
     "category": "其他",
@@ -4128,7 +4452,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "Bili": {
     "category": "视频",
@@ -4141,7 +4466,8 @@
     "suitable": "哔哩哔哩用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "11.0"
+    "minOS": "11.0",
+    "minOSSource": "ipa"
   },
   "小米计算器": {
     "category": "效率",
@@ -4154,7 +4480,8 @@
     "suitable": "日常计算用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "应用锁": {
     "category": "工具",
@@ -4167,7 +4494,8 @@
     "suitable": "注重隐私的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "解析抖音无水印视频": {
     "category": "工具",
@@ -4180,7 +4508,8 @@
     "suitable": "短视频素材处理用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.2"
+    "minOS": "13.2",
+    "minOSSource": "ipa"
   },
   "AdGuard": {
     "category": "网络",
@@ -4193,7 +4522,8 @@
     "suitable": "去广告与隐私用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "ProCCD": {
     "category": "创作",
@@ -4206,7 +4536,8 @@
     "suitable": "喜欢复古摄影的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "PoPo日记": {
     "category": "效率",
@@ -4219,7 +4550,8 @@
     "suitable": "写日记与笔记的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "天天计算器": {
     "category": "效率",
@@ -4232,7 +4564,8 @@
     "suitable": "日常计算用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "威锋": {
     "category": "资讯",
@@ -4245,7 +4578,8 @@
     "suitable": "苹果与越狱社区用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "拦截猫": {
     "category": "工具",
@@ -4258,7 +4592,8 @@
     "suitable": "受骚扰困扰的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "小象超市": {
     "category": "购物",
@@ -4271,7 +4606,8 @@
     "suitable": "即时零售用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "拒之": {
     "category": "其他",
@@ -4280,7 +4616,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "滚动截屏Pro": {
     "category": "工具",
@@ -4293,7 +4630,8 @@
     "suitable": "需要长截图的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "百度贴吧": {
     "category": "社交",
@@ -4306,7 +4644,8 @@
     "suitable": "兴趣社区用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.0"
+    "minOS": "13.0",
+    "minOSSource": "ipa"
   },
   "盒马": {
     "category": "购物",
@@ -4319,7 +4658,8 @@
     "suitable": "生鲜到家用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.2"
+    "minOS": "12.2",
+    "minOSSource": "ipa"
   },
   "美颜相机": {
     "category": "创作",
@@ -4332,7 +4672,8 @@
     "suitable": "自拍与修图用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "知乎": {
     "category": "资讯",
@@ -4345,7 +4686,8 @@
     "suitable": "深度阅读与知识分享用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "13.0"
+    "minOS": "13.0",
+    "minOSSource": "ipa"
   },
   "腾讯新闻": {
     "category": "资讯",
@@ -4358,7 +4700,8 @@
     "suitable": "新闻资讯用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "超级应用锁": {
     "category": "工具",
@@ -4371,7 +4714,8 @@
     "suitable": "注重隐私的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "钉钉": {
     "category": "办公",
@@ -4384,7 +4728,8 @@
     "suitable": "企业团队协作",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "LocalDevVPN": {
     "category": "网络",
@@ -4397,7 +4742,8 @@
     "suitable": "开发者与网络调试用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "AdGuardPro": {
     "category": "网络",
@@ -4410,7 +4756,8 @@
     "suitable": "去广告与隐私用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "Picsart": {
     "category": "创作",
@@ -4423,7 +4770,8 @@
     "suitable": "创意图片编辑用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "Stash": {
     "category": "网络",
@@ -4436,7 +4784,8 @@
     "suitable": "网络代理用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "王者荣耀视距": {
     "category": "游戏",
@@ -4449,7 +4798,8 @@
     "suitable": "相关游戏玩家",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "1.1.1.1": {
     "category": "网络",
@@ -4462,7 +4812,8 @@
     "suitable": "关注 DNS 与隐私的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "快连": {
     "category": "网络",
@@ -4474,7 +4825,9 @@
     ],
     "suitable": "需要网络加速的用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "TulingX": {
     "category": "其他",
@@ -4483,7 +4836,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "AssppPro": {
     "category": "系统",
@@ -4496,7 +4850,8 @@
     "suitable": "需要旧版应用的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "爱啪思道AssppPro改版": {
     "category": "系统",
@@ -4509,7 +4864,8 @@
     "suitable": "需要旧版应用的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "TrollDecrypt": {
     "category": "越狱",
@@ -4535,6 +4891,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
+    "minOSSource": "ipa",
     "system": "iOS 15"
   },
   "Nugget": {
@@ -4548,7 +4905,8 @@
     "suitable": "系统美化与折腾用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "BlackHole": {
     "category": "音乐",
@@ -4561,7 +4919,8 @@
     "suitable": "音频用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.0"
+    "minOS": "12.0",
+    "minOSSource": "ipa"
   },
   "洛雪音乐": {
     "category": "音乐",
@@ -4574,7 +4933,8 @@
     "suitable": "喜欢折腾音乐源的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.0"
+    "minOS": "12.0",
+    "minOSSource": "ipa"
   },
   "墨迹天气": {
     "category": "天气",
@@ -4587,7 +4947,8 @@
     "suitable": "关注天气的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "笔趣书阁": {
     "category": "阅读",
@@ -4600,7 +4961,8 @@
     "suitable": "网文阅读用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "今日水印相机": {
     "category": "创作",
@@ -4613,7 +4975,8 @@
     "suitable": "外勤与工程记录用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "抖音pro": {
     "category": "视频",
@@ -4626,7 +4989,8 @@
     "suitable": "需要额外功能的抖音用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "小账本": {
     "category": "效率",
@@ -4639,7 +5003,8 @@
     "suitable": "轻量记账用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "剪映": {
     "category": "创作",
@@ -4652,7 +5017,8 @@
     "suitable": "短视频创作者",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "闲鱼分身": {
     "category": "购物",
@@ -4665,7 +5031,8 @@
     "suitable": "需要多账号的闲鱼用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "网易云音乐Pro": {
     "category": "音乐",
@@ -4678,7 +5045,8 @@
     "suitable": "需要额外功能的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "植物大战僵尸杂交版": {
     "category": "游戏",
@@ -4691,7 +5059,8 @@
     "suitable": "塔防游戏爱好者",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "巨魔": {
     "category": "越狱",
@@ -4704,7 +5073,8 @@
     "suitable": "巨魔用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "Asspp应用降级": {
     "category": "系统",
@@ -4717,7 +5087,8 @@
     "suitable": "需要旧版应用的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "17.0"
+    "minOS": "17.0",
+    "minOSSource": "ipa"
   },
   "Xina2.kfd.": {
     "category": "越狱",
@@ -4730,7 +5101,8 @@
     "suitable": "iOS 15 越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "Taurine.": {
     "category": "越狱",
@@ -4743,7 +5115,8 @@
     "suitable": "iOS 14 越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "清除残留": {
     "category": "工具",
@@ -4756,7 +5129,8 @@
     "suitable": "存储空间紧张的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.2"
+    "minOS": "12.2",
+    "minOSSource": "ipa"
   },
   "TS": {
     "category": "其他",
@@ -4765,7 +5139,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "Shu": {
     "category": "其他",
@@ -4774,7 +5149,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "9.1"
+    "minOS": "9.1",
+    "minOSSource": "ipa"
   },
   "PureKFD": {
     "category": "越狱",
@@ -4787,7 +5163,8 @@
     "suitable": "越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "Cowabunga": {
     "category": "系统",
@@ -4800,7 +5177,8 @@
     "suitable": "喜欢个性化系统的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "NathanLR": {
     "category": "越狱",
@@ -4813,7 +5191,8 @@
     "suitable": "越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.5.1"
+    "minOS": "16.5.1",
+    "minOSSource": "ipa"
   },
   "Chimera": {
     "category": "越狱",
@@ -4826,7 +5205,8 @@
     "suitable": "iOS 12 设备用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.2"
+    "minOS": "12.2",
+    "minOSSource": "ipa"
   },
   "彩虹氛围灯": {
     "category": "系统",
@@ -4839,7 +5219,8 @@
     "suitable": "屏幕氛围效果需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "TrollInstaller": {
     "category": "越狱",
@@ -4852,7 +5233,8 @@
     "suitable": "想安装巨魔的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "9.0"
+    "minOS": "9.0",
+    "minOSSource": "ipa"
   },
   "respringapp一键注销": {
     "category": "系统",
@@ -4865,7 +5247,8 @@
     "suitable": "越狱/巨魔用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "Coda": {
     "category": "工具",
@@ -4877,7 +5260,8 @@
     "suitable": "工具用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "16.0"
+    "minOS": "16.0",
+    "minOSSource": "ipa"
   },
   "SlayTheSpire2": {
     "category": "游戏",
@@ -4890,7 +5274,8 @@
     "suitable": "卡牌策略玩家",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "Pocket": {
     "category": "阅读",
@@ -4904,6 +5289,7 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
+    "minOSSource": "ipa",
     "system": "iOS 17.0"
   },
   "me.baba.trollwatcher.lite": {
@@ -4917,7 +5303,8 @@
     "suitable": "巨魔用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "Fugu15": {
     "category": "越狱",
@@ -4930,7 +5317,8 @@
     "suitable": "越狱研究者",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "RootHide": {
     "category": "越狱",
@@ -4943,7 +5331,8 @@
     "suitable": "越狱用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.0"
+    "minOS": "15.0",
+    "minOSSource": "ipa"
   },
   "Odyssey": {
     "category": "越狱",
@@ -4956,7 +5345,8 @@
     "suitable": "iOS 13 设备用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "Locus": {
     "category": "其他",
@@ -4965,7 +5355,8 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "18.0"
+    "minOS": "18.0",
+    "minOSSource": "ipa"
   },
   "MemModify江湖修改器": {
     "category": "工具",
@@ -4978,7 +5369,8 @@
     "suitable": "游戏修改与调试用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "微信w": {
     "category": "社交",
@@ -4991,7 +5383,8 @@
     "suitable": "需要额外功能的微信用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "酷我音乐": {
     "category": "音乐",
@@ -5004,7 +5397,8 @@
     "suitable": "综合音频用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "10.0"
+    "minOS": "10.0",
+    "minOSSource": "ipa"
   },
   "SuperVIP": {
     "category": "其他",
@@ -5013,20 +5407,22 @@
     "suitable": "—",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   },
   "WhatsApp多开": {
     "category": "社交",
-    "summary": "WhatsApp 多开/分身版本，可在同一设备上使用多个 WhatsApp 账号（具体能力以应用内说明为准）。",
+    "summary": "WhatsApp 多开版本，可在同一台设备登录多个 WhatsApp 账号。",
     "features": [
-      "多账号同时在线",
-      "基于 WhatsApp",
-      "第三方修改，注意账号安全"
+      "多开分身",
+      "多账号",
+      "消息收发"
     ],
     "suitable": "需要多账号的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "15.1"
+    "minOS": "15.1",
+    "minOSSource": "ipa"
   },
   "蜂窝网络数据": {
     "category": "网络",
@@ -5039,7 +5435,8 @@
     "suitable": "网络信息查看用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "12.2"
+    "minOS": "12.2",
+    "minOSSource": "ipa"
   },
   "手机端刷入IPCCInstaller": {
     "category": "网络",
@@ -5052,6 +5449,7 @@
     "suitable": "网络折腾用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "minOS": "14.0"
+    "minOS": "14.0",
+    "minOSSource": "ipa"
   }
 }

@@ -1272,7 +1272,7 @@
   "error": "RuntimeError: no raw_url/size"
  },
  "/其他资源/05/影视 の 音乐/🎵音乐/音乐播放器/Listenify_1.22.ipa": {
-  "error": "RuntimeError: no raw_url/size"
+  "error": "RuntimeError: no url"
  },
  "/其他资源/05/微信 の QQ/微信/微信_8.0.54/微信_8.0.54_自签14合1.ipa": {
   "minOS": "14.0",
@@ -1308,7 +1308,7 @@
   "name": "微信"
  },
  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/VidHub/VidHub_2.2.7_解锁会员.ipa": {
-  "error": "RuntimeError: no raw_url/size"
+  "error": "RuntimeError: no url"
  },
  "/其他资源/05/影视 の 音乐/🎥影视/各大播放器🎥/XPTV/XPTV_4.15源播放器.ipa": {
   "error": "RuntimeError: no raw_url/size"
@@ -1368,7 +1368,7 @@
   "error": "RuntimeError: no raw_url/size"
  },
  "/其他资源/05/海外娱乐/Telegram/第三方/Swiftgram_13.2_全功能.ipa": {
-  "error": "RuntimeError: no raw_url/size"
+  "error": "RuntimeError: no url"
  },
  "/其他资源/05/海外娱乐/Telegram/Telegram_12.9.2注入Lead.ipa": {
   "error": "RuntimeError: no raw_url/size"
@@ -1410,31 +1410,31 @@
   "name": "番茄小说"
  },
  "/其他资源/05/海外娱乐/Discord/Discord_261.0多功能.ipa": {
-  "error": "RuntimeError: no raw_url/size"
+  "error": "RuntimeError: no url"
  },
  "/其他资源/05/海外娱乐/Twitch/Twitch_26.5.ipa": {
-  "error": "RuntimeError: no raw_url/size"
+  "error": "RuntimeError: no url"
  },
  "/其他资源/05/海外娱乐/Threads/Threads 403.1.0.ipa": {
-  "error": "RuntimeError: no raw_url/size"
+  "error": "RuntimeError: no url"
  },
  "/其他资源/05/海外娱乐/WhatsApp/WhatsApp_26.25.73.ipa": {
-  "error": "RuntimeError: no raw_url/size"
+  "error": "RuntimeError: no url"
  },
  "/其他资源/05/海外娱乐/Reddit/Apollo 1.15.11注入Apollo第三方reddit.ipa": {
-  "error": "RuntimeError: no raw_url/size"
+  "error": "RuntimeError: no url"
  },
  "/其他资源/05/海外娱乐/Pinterest/Pinterest_14.15外区图片社区.ipa": {
-  "error": "RuntimeError: no raw_url/size"
+  "error": "RuntimeError: no url"
  },
  "/其他资源/05/纯净砸壳/DeepSeek/DeepSeek_1.0.7.ipa": {
-  "error": "RuntimeError: no raw_url/size"
+  "error": "RuntimeError: no url"
  },
  "/其他资源/05/纯净砸壳/Gemini_1.2026.1870008纯净砸壳.ipa": {
-  "error": "RuntimeError: no raw_url/size"
+  "error": "RuntimeError: no url"
  },
  "/其他资源/05/纯净砸壳/ChatGPT/ChatGPT_1.2025.021.ipa": {
-  "error": "RuntimeError: no raw_url/size"
+  "error": "RuntimeError: no url"
  },
  "/其他资源/05/影视 の 音乐/🎵音乐/音乐下载器和播放器_20260905.ipa": {
   "minOS": "10.0",
@@ -1497,10 +1497,16 @@
   "name": "微信"
  },
  "/其他资源/06/8064/WeChat_8064_mm_(自签只支持开发证书)_免费版_v921.ipa": {
-  "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+  "minOS": "14.0",
+  "bundle": "com.tencent.mm.xin",
+  "version": "8.0.64",
+  "name": "微信"
  },
  "/其他资源/06/8063/WeChat_8063_mm_(自签只支持开发证书)_免费版_v921.ipa": {
-  "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+  "minOS": "14.0",
+  "bundle": "com.tencent.mm.xin",
+  "version": "8.0.63",
+  "name": "微信"
  },
  "/其他资源/06/8066/WeChat_8066_mm_(自签只支持开发证书)_免费版_v921.ipa": {
   "minOS": "15.0",
@@ -1944,7 +1950,10 @@
   "name": "熊猫吃短信"
  },
  "/其他资源/06/8080/WeChat_8080_mm_(自签只支持开发证书)_免费版_v921.ipa": {
-  "error": "ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。"
+  "minOS": "15.0",
+  "bundle": "com.tencent.mm.xin",
+  "version": "8.0.80",
+  "name": "微信"
  },
  "/iOS神器/苹果/游戏/大侠立志传_1.2.105_国区商店18¥_iOS神器.ipa": {
   "minOS": "10.0",
@@ -2517,7 +2526,10 @@
   "name": "Blossom"
  },
  "/巨魔专区/清理巨魔检测/roothide_1.0.tipa": {
-  "error": "TimeoutError: The read operation timed out"
+  "minOS": null,
+  "bundle": "com.iosdump.roothide",
+  "version": "1.0",
+  "name": "RootHide"
  },
  "/iOS神器/苹果/巨魔玩家/AudioRecorder【通话录音】/AudioRecorder_6.0.2_破解 汉化_巨魔玩家.ipa": {
   "minOS": "10.0",
@@ -2649,7 +2661,8 @@
   "minOS": null,
   "bundle": "me.tomt000.ts.copylog",
   "version": null,
-  "name": "CopyLog"
+  "name": "CopyLog",
+  "error": "TimeoutError: The read operation timed out"
  },
  "/iOS神器/苹果/巨魔玩家/Cyanide【DarkSword漏洞利用工具】/CyanideX【d1y增强+汉化】/CyanideX-1.9.2.2_原版_iOS神器.ipa": {
   "minOS": "17.0",
@@ -2907,7 +2920,8 @@
   "minOS": null,
   "bundle": "com.frizzlem.sideinstaller",
   "version": "2.4.2",
-  "name": "SideInstaller"
+  "name": "SideInstaller",
+  "error": "RuntimeError: no url"
  },
  "/iOS神器/苹果/巨魔玩家/batteried【电池GIF美化】/batteried_1.0_巨魔玩家.tipa": {
   "minOS": "14.0",
@@ -2922,7 +2936,10 @@
   "name": "Legizmo"
  },
  "/其他资源/06/8058/WeChat_8058_mm_(自签只支持开发证书)_免费版_v921.ipa": {
-  "error": "TimeoutError: The read operation timed out"
+  "minOS": "14.0",
+  "bundle": "com.tencent.mm.xin",
+  "version": "8.0.58",
+  "name": "微信"
  },
  "/iOS神器/苹果/巨魔玩家/Force Duo【强制适配iPhoneDuo】/ForceDuo-2.1_iOS神器.ipa": {
   "minOS": "27.0",
@@ -3042,7 +3059,8 @@
   "minOS": null,
   "bundle": "com.developlab.RebootTools",
   "version": "1.2.1",
-  "name": "RebootTools"
+  "name": "RebootTools",
+  "error": "RuntimeError: no url"
  },
  "/iOS神器/苹果/巨魔玩家/ResolutionSetter【修改分辨率】/ResolutionSetter修改分辨率_1.3_巨魔玩家.tipa": {
   "minOS": "13.0",
@@ -3072,7 +3090,8 @@
   "minOS": null,
   "bundle": "com.iosdump.roothide",
   "version": "1.0",
-  "name": "RootHide"
+  "name": "RootHide",
+  "error": "RuntimeError: no url"
  },
  "/iOS神器/苹果/巨魔玩家/TrollApps/org.resonance.store_TrollApps_2.1_巨魔玩家.ipa": {
   "minOS": "14.0",
@@ -3291,7 +3310,10 @@
   "name": "盒马"
  },
  "/其他资源/06/8078/WeChat_8078_mm_(自签只支持开发证书)_免费版_v921.ipa": {
-  "error": "TimeoutError: The read operation timed out"
+  "minOS": "15.0",
+  "bundle": "com.tencent.mm.xin",
+  "version": "8.0.78",
+  "name": "微信"
  },
  "/iOS神器/苹果/实用工具/知乎/知乎 8.51.0[砸壳版]-王甲敬的Mac mini.ipa": {
   "minOS": "13.0",
@@ -3405,28 +3427,35 @@
   "minOS": null,
   "bundle": "com.fiore.trolldecrypt",
   "version": null,
-  "name": null
+  "name": null,
+  "error": "RuntimeError: no url"
  },
  "/iOS神器/苹果/巨魔玩家/TrollDecrypt【砸壳工具】/1.2.4/TrollDecrypt_1.2.4_巨魔玩家.tipa": {
   "minOS": null,
   "bundle": "com.fiore.trolldecrypt",
   "version": null,
-  "name": null
+  "name": null,
+  "error": "RuntimeError: no url"
  },
  "/iOS神器/苹果/巨魔玩家/TrollDecrypt【砸壳工具】/1.2.1/TrollDecrypt_1.2.1_巨魔玩家.tipa": {
   "minOS": null,
   "bundle": "com.fiore.trolldecrypt",
   "version": null,
-  "name": null
+  "name": null,
+  "error": "RuntimeError: no url"
  },
  "/iOS神器/苹果/巨魔玩家/TrollDecrypt【砸壳工具】/1.2/TrollDecrypt_1.2_巨魔玩家.tipa": {
   "minOS": null,
   "bundle": "com.fiore.trolldecrypt",
   "version": null,
-  "name": null
+  "name": null,
+  "error": "RuntimeError: no url"
  },
  "/其他资源/06/8079/WeChat_8079_mm_(自签只支持开发证书)_免费版_v921.ipa": {
-  "error": "TimeoutError: The read operation timed out"
+  "minOS": "15.0",
+  "bundle": "com.tencent.mm.xin",
+  "version": "8.0.79",
+  "name": "微信"
  },
  "/iOS神器/苹果/巨魔玩家/UiharuX【巨魔多功能工具】/TrollWatcher lite【悬浮球快捷跳转工具】/TrollWatcherlite_1.0.0_巨魔玩家.ipa": {
   "minOS": "15.0",
@@ -3438,7 +3467,8 @@
   "minOS": null,
   "bundle": "com.fiore.trolldecrypt",
   "version": null,
-  "name": null
+  "name": null,
+  "error": "RuntimeError: no url"
  },
  "/iOS神器/苹果/巨魔玩家/Filos【iOS15+现代化的开源文件管理器】/iOS 15+ 巨魔专用/Filos_0.1_trollstore_巨魔玩家.tipa": {
   "minOS": "15.0",
@@ -3492,7 +3522,8 @@
   "minOS": null,
   "bundle": "com.fiore.trolldecrypt",
   "version": null,
-  "name": null
+  "name": null,
+  "error": "RuntimeError: no url"
  },
  "/苹果应用/阅读学习/笔趣书阁_2.5.1_净化版.ipa": {
   "minOS": "10.0",
@@ -3513,7 +3544,10 @@
   "name": "微信"
  },
  "/iOS神器/苹果/实用工具/AI工具/AI Chatbot_解锁高级订阅_iOS神器.ipa": {
-  "error": "TimeoutError: The read operation timed out"
+  "minOS": "10.0",
+  "bundle": "com.aichatbot.assistant",
+  "version": "2.21",
+  "name": "AI Chatbot"
  },
  "/iOS资源/iOS游戏/Minecraft我的世界_1.26.10.ipa": {
   "minOS": "10.0",
@@ -4008,7 +4042,8 @@
   "minOS": null,
   "bundle": "com.fiore.trolldecrypt",
   "version": null,
-  "name": null
+  "name": null,
+  "error": "RuntimeError: no url"
  },
  "/WeChat/纯净版带推送/8067/WeChat_8067_官替_免费版_v911.ipa": {
   "minOS": "15.0",
@@ -4047,7 +4082,10 @@
   "name": "微信"
  },
  "/iOS神器/苹果/科学上网/快连/快连 VPN-2.7.16-ios神器.ipa": {
-  "error": "TimeoutError: The read operation timed out"
+  "minOS": "15.0",
+  "bundle": "world.letsgo.booster.ios.general",
+  "version": "2.7.16",
+  "name": "LetsVPN"
  },
  "/WeChat/纯净版带推送/8068/WeChat_8068_官替_免费版_v911.ipa": {
   "minOS": "15.0",
@@ -4110,7 +4148,10 @@
   "name": "微信"
  },
  "/HBB免费版/安装包/8067/WeChat_8067_mm_(自签只支持开发证书)_免费版_v921.ipa": {
-  "error": "TimeoutError: The read operation timed out"
+  "minOS": "15.0",
+  "bundle": "com.tencent.mm.xin",
+  "version": "8.0.67",
+  "name": "微信"
  },
  "/HBB免费版/安装包/8058/WeChat_8058_mm_(自签只支持开发证书)_免费版_v921.ipa": {
   "minOS": "14.0",
@@ -4275,7 +4316,10 @@
   "name": "微信"
  },
  "/HBB免费版/安装包/8069/WeChat_8069_mm_(自签只支持开发证书)_免费版_v921.ipa": {
-  "error": "TimeoutError: The read operation timed out"
+  "minOS": "15.0",
+  "bundle": "com.tencent.mm.xin",
+  "version": "8.0.69",
+  "name": "微信"
  },
  "/HBB赞助版/安装包/8078/WeChat_8078_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
   "minOS": "15.0",
@@ -4428,6 +4472,9 @@
   "name": "微信"
  },
  "/HBB赞助版/安装包/8050/WeChat_8050_mm_(自签只支持开发证书)_赞助版_v921.ipa": {
-  "error": "TimeoutError: The read operation timed out"
+  "minOS": "13.0",
+  "bundle": "com.tencent.mm.xin",
+  "version": "8.0.50",
+  "name": "微信"
  }
 }

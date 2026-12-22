@@ -1,0 +1,128 @@
+{
+ "‎WhatsApp多开": {
+  "minOS": "15.5",
+  "trackName": "WhatsApp Business",
+  "bundleId": "net.whatsapp.WhatsAppSMB",
+  "matchScore": 0.85
+ },
+ "元书输入法": {
+  "minOS": "16.0",
+  "trackName": "元书输入法",
+  "bundleId": "com.ihsiao.apps.Hamster3",
+  "matchScore": 1.0
+ },
+ "微信QY": {
+  "minOS": "15.0",
+  "trackName": "微信",
+  "bundleId": "com.tencent.xin",
+  "matchScore": 1.0
+ },
+ "微信Plus": {
+  "minOS": "15.0",
+  "trackName": "微信",
+  "bundleId": "com.tencent.xin",
+  "matchScore": 1.0
+ },
+ "XPTV": {
+  "minOS": "17.0",
+  "trackName": "XPTV™",
+  "bundleId": "com.mstudio.iptv",
+  "matchScore": 0.85
+ },
+ "APTV": {
+  "minOS": "15.0",
+  "trackName": "APTV",
+  "bundleId": "com.kimen.aptvpro",
+  "matchScore": 1.0
+ },
+ "VidHub": {
+  "minOS": "16.0",
+  "trackName": "VidHub - 高清影片视频播放器，快速播放云盘网盘",
+  "bundleId": "com.mac.utility.media.hub",
+  "matchScore": 0.85
+ },
+ "foxok": {
+  "minOS": "15.1",
+  "trackName": "foxok",
+  "bundleId": "qi.studio.app.ios.browser.FindQ",
+  "matchScore": 1.0
+ },
+ "Lenna": {
+  "minOS": "15.0",
+  "trackName": "Lenna - 媒体库播放器",
+  "bundleId": "com.uvov.Lenna",
+  "matchScore": 0.85
+ },
+ "tBox": {
+  "minOS": "17.6",
+  "trackName": "TBox工具箱",
+  "bundleId": "com.toolbox.master",
+  "matchScore": 0.85
+ },
+ "iPlayer": {
+  "minOS": "16",
+  "trackName": "iPlayer-本地音乐播放器&网盘音乐专属歌曲播放器",
+  "bundleId": "com.iPlayerMusic.Shark",
+  "matchScore": 0.85
+ },
+ "Swiftgram": {
+  "minOS": "15.0",
+  "trackName": "Swiftgram: Telegram mod client",
+  "bundleId": "app.swiftgram.ios",
+  "matchScore": 0.85
+ },
+ "WhatsApp": {
+  "minOS": "15.5",
+  "trackName": "WhatsApp",
+  "bundleId": "net.whatsapp.WhatsApp",
+  "matchScore": 1.0
+ },
+ "Pinterest": {
+  "minOS": "16.0",
+  "trackName": "Pinterest",
+  "bundleId": "pinterest",
+  "matchScore": 1.0
+ },
+ "Twitch": {
+  "minOS": "16.4",
+  "trackName": "Twitch: Live Streaming",
+  "bundleId": "tv.twitch",
+  "matchScore": 1.0
+ },
+ "Apollo": {
+  "minOS": "13.0",
+  "trackName": "Apollo",
+  "bundleId": "com.apollo.mobile",
+  "matchScore": 1.0
+ },
+ "Discord": {
+  "minOS": "16.0",
+  "trackName": "Discord - Talk, Play, Hang Out",
+  "bundleId": "com.hammerandchisel.discord",
+  "matchScore": 1.0
+ },
+ "ChatGPT": {
+  "minOS": "18.0",
+  "trackName": "ChatGPT",
+  "bundleId": "com.openai.chat",
+  "matchScore": 1.0
+ },
+ "DeepSeek": {
+  "minOS": "15.0",
+  "trackName": "DeepSeek - AI 智能助手",
+  "bundleId": "com.deepseek.chat",
+  "matchScore": 0.85
+ },
+ "Gemini": {
+  "minOS": "18.2",
+  "trackName": "Google Gemini",
+  "bundleId": "com.google.gemini",
+  "matchScore": 0.85
+ },
+ "Threads": {
+  "minOS": "16.3",
+  "trackName": "Threads",
+  "bundleId": "com.burbn.barcelona",
+  "matchScore": 1.0
+ }
+}

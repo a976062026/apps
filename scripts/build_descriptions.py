@@ -6,6 +6,8 @@
   - 分类 / 简介：descriptions_ai.py 中由 AI 依据应用名与公开常识整理的内容（来源标记 ai-curated）；
   - 未收录/名称无法识别：只给出「暂无准确简介，请以应用内说明为准」，不做猜测（uncollected）；
   - 最低系统：从 IPA 的 Info.plist 读取 MinimumOSVersion（Range 读取，见 extract_min_ios.py）；
+  - 最低系统（参考）：IPA 提取失败的应用，走 Apple iTunes Search API 按 App Store 目录
+    补 minimumOsVersion（见 appstore_minios.py），并标记 minOSSource=appstore；
   - 系统范围标注：目录名中如果写了支持范围（如 iOS17.0-26.0.1）会提取为 system 字段。
 
 输出按「归一化应用名」为 key，所有同名版本共享一份简介。
@@ -21,6 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 ICONS_JSON = ROOT / "icons.json"
 OUT = ROOT / "descriptions.json"
 MINIOS = ROOT / "scripts" / "minios_cache.json"
+APPSTORE_MINIOS = ROOT / "scripts" / "appstore_minios.json"
 
 BIDI = dict.fromkeys(map(ord, "\u200e\u200f\u202a\u202b\u202c\u202d\u202e"), None)
 
@@ -56,6 +59,9 @@ def main():
     minios = {}
     if MINIOS.exists():
         minios = json.loads(MINIOS.read_text(encoding="utf-8"))
+    appstore_minios = {}
+    if APPSTORE_MINIOS.exists():
+        appstore_minios = json.loads(APPSTORE_MINIOS.read_text(encoding="utf-8"))
 
     # 已有键集合（保持设备端已有 key 不丢）；同时补上目录里出现的归一化名
     if OUT.exists():
@@ -88,7 +94,7 @@ def main():
         if entry is None:
             cat, summary, feats, suitable = (
                 "其他",
-                "该应用的准确简介暂未收录，请以应用内说明为准。",
+                "暂无该应用的简介信息，请以 App 内实际功能为准。",
                 [],
                 "",
             )
@@ -125,7 +131,28 @@ def main():
         }
         if minvers:
             item["minOS"] = sorted(minvers, key=ver_tuple)[-1]
+            item["minOSSource"] = "ipa"
             with_min += 1
+        else:
+            # IPA 提取失败 → 用 App Store 目录参考值（诚实标注来源）
+            ref = appstore_minios.get(key) or appstore_minios.get(clean(key))
+            if ref and ref.get("minOS"):
+                item["minOS"] = str(ref["minOS"])
+                item["minOSSource"] = "appstore"
+                with_min += 1
+        # 目录标注过滤：目录名里的 iOS 范围常与 IPA 真实 MinimumOSVersion 冲突
+        # （如 FilzaJailedDS 目录写 iOS17-26，IPA 实际最低 7.0）。若标注下限比 minOS
+        # 高出 3 个大版本以上，视为上传者针对特定越狱/巨魔环境的标注，不作为「支持系统」
+        # 展示，避免给出与 IPA 元数据矛盾的信息。
+        if sys_labels and minvers:
+            ipa_major = (ver_tuple(sorted(minvers, key=ver_tuple)[-1]) or (0,))[0]
+            compatible = []
+            for lab in sys_labels:
+                lo = (re.findall(r"\d+", lab) or [0])[0]
+                lo = int(lo)
+                if lo == 0 or ipa_major == 0 or lo - ipa_major <= 2:
+                    compatible.append(lab)
+            sys_labels = compatible
         if sys_labels:
             pretty = []
             for lab in sys_labels[:2]:
