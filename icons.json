@@ -11183,5 +11183,20 @@
     "file": "d1ab54a2.png",
     "name": "ChargeLimiter",
     "source": "源1"
+  },
+  "/ipa资源/free/iBox/iBox_6.6.6.ipa": {
+    "file": "3e1dd09e.png",
+    "name": "iBox",
+    "source": "源1"
+  },
+  "/巨魔专区/状态栏/Helium_3.2.6.tipa": {
+    "file": "e32ee702.png",
+    "name": "Helium",
+    "source": "源1"
+  },
+  "/ipa资源/misaka（15.0-16.7.2）/misaka-v8.2.4.ipa": {
+    "file": "cff300f5.png",
+    "name": "misaka",
+    "source": "源1"
   }
 }
