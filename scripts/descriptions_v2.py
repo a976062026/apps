@@ -853,6 +853,10 @@ DESC_ALIASES = {
     "IPCCReplacer_308": "IPCCReplacer",
     "IPCCReplacer307": "IPCCReplacer",
     "IPCCReplacer_307": "IPCCReplacer",
+    "IPCCReplacer306": "IPCCReplacer",
+    "IPCCReplacer305": "IPCCReplacer",
+    "IPCCReplacer304": "IPCCReplacer",
     "IPCCReplacer308巨魔玩家": "IPCCReplacer",
     "IPCCReplacer307巨魔玩家": "IPCCReplacer",
+    "IPCC Replacer巨魔版": "IPCCReplacer",
 }
