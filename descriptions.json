@@ -1464,16 +1464,15 @@
   },
   "SpeedGG": {
     "category": "工具",
-    "summary": "SpeedGG 是变速/加速类工具（GG 体系），可调整应用运行速度，常用于单机游戏加速。",
+    "summary": "SpeedGG 是状态栏/悬浮网速显示工具，实时显示当前网络上传下载速度，并提供网络状态诊断（Z 定制版另含状态栏美化）。",
     "features": [
-      "运行速度调节",
-      "变速加速",
-      "单机用途"
+      "实时网速悬浮显示",
+      "上传/下载速度",
+      "网络状态诊断"
     ],
-    "suitable": "单机游戏修改玩家",
+    "suitable": "需要实时查看网速的用户",
     "aiGenerated": true,
     "source": "ai-curated",
-    "riskNote": "仅限单机游戏合法用途，联网游戏变速可能导致封号。",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
@@ -6510,6 +6509,18 @@
       "信号修复"
     ],
     "suitable": "信号异常排查用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "电池数据": {
+    "category": "工具",
+    "summary": "电池数据查看工具，在巨魔环境展示电池健康、电量与充电状态等详细数据（具体以应用内说明为准）。",
+    "features": [
+      "电池健康数据",
+      "电量与充电状态",
+      "巨魔环境运行"
+    ],
+    "suitable": "关注电池状态的用户",
     "aiGenerated": true,
     "source": "ai-curated"
   }
