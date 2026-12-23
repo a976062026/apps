@@ -5155,12 +5155,12 @@
     "minOSSource": "ipa"
   },
   "TS": {
-    "category": "工具",
-    "summary": "虚拟定位类工具（文件名标注「虚拟dw」、Crack 修改版），具体功能以应用内为准；仅限自身设备测试用途，注意账号风控风险。",
+    "category": "其他",
+    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
     "features": [],
     "suitable": "—",
     "aiGenerated": true,
-    "source": "manual",
+    "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
@@ -5371,12 +5371,12 @@
     "minOSSource": "ipa"
   },
   "Locus": {
-    "category": "工具",
-    "summary": "Locus：虚拟定位工具（文件名标注汉化增强版），用于模拟设备位置；仅限自身设备测试用途，注意相关应用与服务器的风控风险。",
+    "category": "其他",
+    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
     "features": [],
     "suitable": "—",
     "aiGenerated": true,
-    "source": "manual",
+    "source": "ai-curated",
     "minOS": "18.0",
     "minOSSource": "ipa"
   },
