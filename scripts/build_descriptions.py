@@ -18,6 +18,7 @@ import re
 from pathlib import Path
 
 from descriptions_ai import APPS
+from descriptions_web import WEB
 
 ROOT = Path(__file__).resolve().parent.parent
 ICONS_JSON = ROOT / "icons.json"
@@ -82,16 +83,30 @@ def main():
             keys.append(nk)
 
     apps_clean = {clean(k): v for k, v in APPS.items()}
+    web_clean = {clean(k): v for k, v in WEB.items()}
 
     result = {}
     curated = 0
+    web_hits = 0
     uncollected = 0
     with_min = 0
     with_sys = 0
 
     for key in keys:
+        web_entry = web_clean.get(clean(key))
         entry = apps_clean.get(clean(key))
-        if entry is None:
+        os_note = None
+        if web_entry is not None:
+            # web 覆盖层优先：公开文章人工核对内容（source=web-article）
+            cat = web_entry.get("category", "其他")
+            summary = web_entry.get("summary", "")
+            feats = web_entry.get("features", [])
+            suitable = web_entry.get("suitable", "")
+            os_note = web_entry.get("osNote")
+            source = "web-article"
+            curated_ok = True
+            web_hits += 1
+        elif entry is None:
             cat, summary, feats, suitable = (
                 "其他",
                 "暂无该应用的简介信息，请以 App 内实际功能为准。",
@@ -129,6 +144,8 @@ def main():
             "aiGenerated": curated_ok,
             "source": source,
         }
+        if os_note:
+            item["osNote"] = os_note
         if minvers:
             item["minOS"] = sorted(minvers, key=ver_tuple)[-1]
             item["minOSSource"] = "ipa"
@@ -164,7 +181,7 @@ def main():
         result[key] = item
 
     OUT.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"生成 {len(result)} 条简介：AI 整理 {curated}，未收录 {uncollected}")
+    print(f"生成 {len(result)} 条简介：web 文章 {web_hits}，AI 整理 {curated}，未收录 {uncollected}")
     print(f"含 minOS {with_min} 条，含目录系统标注 {with_sys} 条")
     print(f"输出: {OUT}")
 

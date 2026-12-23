@@ -556,12 +556,18 @@
     "minOSSource": "ipa"
   },
   "Picasso": {
-    "category": "其他",
-    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
-    "features": [],
-    "suitable": "—",
+    "category": "工具",
+    "summary": "Picasso 是利用 MDC / KFD 漏洞的巨魔安装辅助管理器（定位类似 Misaka），支持 iOS 15.0–16.5 及 16.6 Beta，可用于在受支持设备上安装 TrollStore 巨魔商店。",
+    "features": [
+      "利用 MDC / KFD 漏洞注入并安装 TrollStore",
+      "内置 Explore 源浏览与安装入口",
+      "若打开或注入时设备重启，多为 KFD 偏移值与设备不匹配，可多次尝试或换用其他同类工具",
+      "需自签安装（爱思助手 / 证书签名工具均可）"
+    ],
+    "suitable": "iOS 15.0–16.6 Beta 设备安装巨魔用",
     "aiGenerated": true,
-    "source": "ai-curated",
+    "source": "web-article",
+    "osNote": "公开资料标注支持 iOS 15.0–16.5 及 16.6 Beta；IPA 元数据最低版本仅代表可安装，不代表漏洞可用",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
@@ -1393,12 +1399,20 @@
     "minOSSource": "ipa"
   },
   "3105": {
-    "category": "其他",
-    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
-    "features": [],
-    "suitable": "—",
+    "category": "文件",
+    "summary": "3105 是开发者 YangJiiii（EnsWilde 作者）基于 iOS 沙盒逃逸漏洞 bad query 打造的文件管理工具，定位类似 Filza，可浏览与管理 App 容器文件，且不会被检测为越狱；附带补丁、壁纸与缓存清理功能，支持中文（首页右上角设置切换）。",
+    "features": [
+      "文件管理：复制/移动/重命名/删除/新建/分享，多个文件可压缩为 ZIP（目前仅能识别 App 数据目录）",
+      "补丁：支持补丁的创建、导入与分享，长按容器文件可一键创建补丁",
+      "壁纸：支持 .tendies 壁纸文件，与 Nugget / Pocket 互通",
+      "一键清理：按容量排序清理 Library/Caches 与 tmp，Documents、偏好设置与钥匙串保持不变",
+      "安装注意：需证书签名，不支持 SideStore / AltStore / 爱思 / LiveContainer；签名时不可更改标识符 ID，与 FilzaSlop 不能共存",
+      "风险提示：研究向开源项目，无 root 权限，仅可操作 App 容器数据；修改文件有闪退/数据丢失风险，操作前请备份"
+    ],
+    "suitable": "巨魔用户（需证书签名安装）",
     "aiGenerated": true,
-    "source": "ai-curated",
+    "source": "web-article",
+    "osNote": "实际可用范围受漏洞覆盖限制，公开资料为 iOS 17.0–18.7.x / 26.0–27.x（随工具更新变化）；IPA 元数据标注的最低安装版本不代表漏洞可用范围",
     "minOS": "16.0",
     "minOSSource": "ipa"
   },
@@ -2739,12 +2753,13 @@
     "minOSSource": "ipa"
   },
   "3106": {
-    "category": "其他",
-    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
+    "category": "文件",
+    "summary": "3106 为 3105 的系列后续版本（同一开发者 YangJiiii，基于沙盒逃逸漏洞的文件管理工具），公开资料暂少，具体差异以应用内为准。",
     "features": [],
     "suitable": "—",
     "aiGenerated": true,
-    "source": "ai-curated",
+    "source": "web-article",
+    "osNote": "系列工具实际可用范围受漏洞覆盖限制，IPA 元数据标注的最低安装版本不代表漏洞可用范围",
     "minOS": "16.0",
     "minOSSource": "ipa"
   },
@@ -4830,12 +4845,12 @@
     "minOSSource": "ipa"
   },
   "TulingX": {
-    "category": "其他",
-    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
+    "category": "工具",
+    "summary": "TulingX 是一款网络工具，经 TestFlight 渠道分发测试；具体功能以应用内为准。",
     "features": [],
     "suitable": "—",
     "aiGenerated": true,
-    "source": "ai-curated",
+    "source": "web-article",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
