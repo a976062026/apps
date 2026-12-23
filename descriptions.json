@@ -532,12 +532,19 @@
     "minOSSource": "ipa"
   },
   "iPadn": {
-    "category": "其他",
-    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
-    "features": [],
-    "suitable": "—",
+    "category": "工具",
+    "summary": "iPadn 是开发者 Meng Ang 开源的第三方 App Store 下载管理工具，主打应用降级：登录 Apple 账号后可下载应用任意历史版本与已下架应用（需账号此前获取过），并支持一键安装、原生安装、本机证书安装、隔空投送等多种安装方式；免费、中文界面。",
+    "features": [
+      "多地区商店搜索：支持应用名称、App ID 或链接搜索，可切换商店地区（国区/美区等）与平台（iPhone/iPad/Apple TV/Mac）",
+      "历史版本与已下架应用：进入详情下拉查看版本历史下载旧版；已购但下架的应用可按 App ID 找回下载",
+      "多种安装方式：一键安装（免设置）、原生安装（需配对，App Store 可识别、可保资料覆盖安装）、本机证书安装、隔空投送安装",
+      "附加功能：多地区价格比价、新版本/降价/限免/下架提醒、桌面小组件、快捷指令、WiFi 传输导出 IPA",
+      "版本说明：标准版含实时活动与小组件（需 2 个 App ID）；精简版不含扩展（1 个 App ID，适合签名受限场景）",
+      "注意：下载的 IPA 来自 App Store 且带官方签名，安装后永不过期；需登录 Apple 账号，介意者请勿使用；部分功能需 App Groups 权限与开发者模式"
+    ],
+    "suitable": "iOS 16.0+；巨魔、证书自签、ID 自签均可安装",
     "aiGenerated": true,
-    "source": "ai-curated",
+    "source": "web-article",
     "minOS": "16.0",
     "minOSSource": "ipa"
   },
@@ -2004,20 +2011,20 @@
     "minOSSource": "ipa"
   },
   "管替": {
-    "category": "其他",
-    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
+    "category": "社交",
+    "summary": "巨魔圈「官替」类安装包：基于微信官方版本（文件名标注 8.0.62）的多合一替换版本，利用 TrollStore 免签名校验特性安装，常用于多开或功能增强。修改版存在被官方检测、封号的风险，使用前务必备份聊天数据。",
     "features": [],
-    "suitable": "—",
+    "suitable": "巨魔用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "manual"
   },
   "61": {
-    "category": "其他",
-    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
+    "category": "社交",
+    "summary": "巨魔圈「官替」安装包（编号 61，社区惯例多对应微信 8.0.61 时期的官方替换版），利用 TrollStore 免签名校验特性安装，常用于多开或替换保留旧版；具体以应用内为准，修改版存在封号风险。",
     "features": [],
-    "suitable": "—",
+    "suitable": "巨魔用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "manual"
   },
   "微信QY": {
     "category": "社交",
@@ -2048,12 +2055,12 @@
     "minOSSource": "appstore"
   },
   "57": {
-    "category": "其他",
-    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
+    "category": "社交",
+    "summary": "巨魔圈「官替」安装包（编号 57，社区惯例多对应微信 8.0.57 时期的官方替换版），利用 TrollStore 免签名校验特性安装，常用于多开或替换保留旧版；具体以应用内为准，修改版存在封号风险。",
     "features": [],
-    "suitable": "—",
+    "suitable": "巨魔用户",
     "aiGenerated": true,
-    "source": "ai-curated",
+    "source": "manual",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
@@ -2196,22 +2203,22 @@
     "minOSSource": "ipa"
   },
   "foxok": {
-    "category": "其他",
-    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
+    "category": "工具",
+    "summary": "Foxok 是一款注重脚本扩展的 iOS 浏览器，支持 JavaScript 脚本（油猴类脚本）的安装与运行，可自定义增强网页功能；脚本能力较强，具体以应用内为准。",
     "features": [],
     "suitable": "—",
     "aiGenerated": true,
-    "source": "ai-curated",
+    "source": "web-article",
     "minOS": "15.1",
     "minOSSource": "appstore"
   },
   "DS": {
-    "category": "其他",
-    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
+    "category": "工具",
+    "summary": "DS Cloud：群晖（Synology）官方云同步客户端，用于在移动端与 DiskStation（NAS）之间同步指定文件夹（文件名标注自签专用）。",
     "features": [],
     "suitable": "—",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "manual"
   },
   "Lenna": {
     "category": "其他",
@@ -2511,12 +2518,12 @@
     "minOSSource": "appstore"
   },
   "仅支持": {
-    "category": "其他",
-    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
+    "category": "个性化",
+    "summary": "Blossom 动态壁纸（目录文件名含「仅支持17.0」标注）：为锁屏/桌面提供动态壁纸资源的应用；系统兼容范围以应用内与实际运行为准。",
     "features": [],
     "suitable": "—",
     "aiGenerated": true,
-    "source": "ai-curated",
+    "source": "manual",
     "minOS": "17.0",
     "minOSSource": "ipa"
   },
@@ -4333,12 +4340,12 @@
     "minOSSource": "ipa"
   },
   "Wi": {
-    "category": "其他",
-    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
+    "category": "工具",
+    "summary": "Wi-Fi 开关：巨魔环境的 Wi-Fi 快捷开关小工具（文件名标注巨魔玩家），具体功能以应用内为准。",
     "features": [],
-    "suitable": "—",
+    "suitable": "巨魔用户",
     "aiGenerated": true,
-    "source": "ai-curated",
+    "source": "manual",
     "minOS": "14.0",
     "minOSSource": "ipa"
   },
@@ -4371,12 +4378,12 @@
     "minOSSource": "ipa"
   },
   "Tips": {
-    "category": "其他",
-    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
+    "category": "娱乐",
+    "summary": "伪装成系统「提示」App 的娱乐应用（文件名标注仅供娱乐），无实际系统功能。",
     "features": [],
     "suitable": "—",
     "aiGenerated": true,
-    "source": "ai-curated",
+    "source": "manual",
     "minOS": "16.4",
     "minOSSource": "ipa"
   },
@@ -4461,12 +4468,12 @@
     "minOSSource": "ipa"
   },
   "a": {
-    "category": "其他",
-    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
+    "category": "工具",
+    "summary": "a-Shell mini：开源终端模拟器，支持常用 Unix 命令与 Python，可在本地执行脚本、管理文件；mini 为轻量版本（完整版另含 Lua/TeX 等能力）。",
     "features": [],
     "suitable": "—",
     "aiGenerated": true,
-    "source": "ai-curated",
+    "source": "manual",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
@@ -5148,22 +5155,22 @@
     "minOSSource": "ipa"
   },
   "TS": {
-    "category": "其他",
-    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
+    "category": "工具",
+    "summary": "虚拟定位类工具（文件名标注「虚拟dw」、Crack 修改版），具体功能以应用内为准；仅限自身设备测试用途，注意账号风控风险。",
     "features": [],
     "suitable": "—",
     "aiGenerated": true,
-    "source": "ai-curated",
+    "source": "manual",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "Shu": {
-    "category": "其他",
-    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
+    "category": "工具",
+    "summary": "Shu 是一款文件预览工具，支持常见文档、图片等格式的快速预览与解压管理；已从 App Store 下架（社区降级工具的已下架应用清单中收录），此前购买过的账号可找回。",
     "features": [],
     "suitable": "—",
     "aiGenerated": true,
-    "source": "ai-curated",
+    "source": "web-article",
     "minOS": "9.1",
     "minOSSource": "ipa"
   },
@@ -5364,12 +5371,12 @@
     "minOSSource": "ipa"
   },
   "Locus": {
-    "category": "其他",
-    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
+    "category": "工具",
+    "summary": "Locus：虚拟定位工具（文件名标注汉化增强版），用于模拟设备位置；仅限自身设备测试用途，注意相关应用与服务器的风控风险。",
     "features": [],
     "suitable": "—",
     "aiGenerated": true,
-    "source": "ai-curated",
+    "source": "manual",
     "minOS": "18.0",
     "minOSSource": "ipa"
   },

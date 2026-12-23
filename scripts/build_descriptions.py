@@ -18,7 +18,7 @@ import re
 from pathlib import Path
 
 from descriptions_ai import APPS
-from descriptions_web import WEB
+from descriptions_web import WEB, MANUAL as WEB_MANUAL
 
 ROOT = Path(__file__).resolve().parent.parent
 ICONS_JSON = ROOT / "icons.json"
@@ -103,7 +103,7 @@ def main():
             feats = web_entry.get("features", [])
             suitable = web_entry.get("suitable", "")
             os_note = web_entry.get("osNote")
-            source = "web-article"
+            source = "manual" if clean(key) in WEB_MANUAL else "web-article"
             curated_ok = True
             web_hits += 1
         elif entry is None:
