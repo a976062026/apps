@@ -475,20 +475,6 @@
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
-  "dirtyZero": {
-    "category": "越狱",
-    "summary": "dirtyZero 是利用系统漏洞的越狱/自定义工具（具体支持版本以应用内说明为准）。",
-    "features": [
-      "漏洞利用",
-      "系统自定义",
-      "以应用内说明为准"
-    ],
-    "suitable": "越狱用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "16.0",
-    "minOSSource": "ipa"
-  },
   "王者视距": {
     "category": "游戏",
     "summary": "王者荣耀视野/视距修改类辅助工具，属于第三方修改，存在账号与安全风险。",
@@ -548,20 +534,6 @@
     "minOS": "16.0",
     "minOSSource": "ipa"
   },
-  "ShadowLoc": {
-    "category": "工具",
-    "summary": "ShadowLoc 是虚拟定位工具，可设置设备的模拟位置（仅供开发测试，请遵守平台规则）。",
-    "features": [
-      "虚拟位置设置",
-      "地图选点",
-      "开发测试用途"
-    ],
-    "suitable": "开发测试用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "14.0",
-    "minOSSource": "ipa"
-  },
   "Picasso": {
     "category": "工具",
     "summary": "Picasso 是利用 MDC / KFD 漏洞的巨魔安装辅助管理器（定位类似 Misaka），支持 iOS 15.0–16.5 及 16.6 Beta，可用于在受支持设备上安装 TrollStore 巨魔商店。",
@@ -604,20 +576,6 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
-    "minOSSource": "ipa"
-  },
-  "iDevice": {
-    "category": "工具",
-    "summary": "iDevice 是设备信息与工具箱应用，可查看设备参数与进行常用操作。",
-    "features": [
-      "设备信息查看",
-      "常用工具",
-      "系统检测"
-    ],
-    "suitable": "设备管理用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "16.0",
     "minOSSource": "ipa"
   },
   "TrollDecrypt巨魔砸壳": {
@@ -1717,20 +1675,6 @@
     "minOS": "14.0",
     "minOSSource": "ipa"
   },
-  "虚拟定位": {
-    "category": "工具",
-    "summary": "虚拟定位工具，可设置设备的模拟位置（仅供开发测试，请遵守平台规则）。",
-    "features": [
-      "模拟位置",
-      "地图选点",
-      "开发测试用途"
-    ],
-    "suitable": "开发测试用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "10.0",
-    "minOSSource": "ipa"
-  },
   "iBox": {
     "category": "工具",
     "summary": "iBox 是应用盒子/工具类应用（具体功能以应用内说明为准）。",
@@ -1756,48 +1700,6 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
-    "minOSSource": "ipa"
-  },
-  "MilkCap一键修改": {
-    "category": "工具",
-    "summary": "一键修改类辅助工具（游戏/参数修改，具体功能以应用内说明为准）。",
-    "features": [
-      "一键修改",
-      "参数/游戏辅助",
-      "以应用内说明为准"
-    ],
-    "suitable": "修改需求用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "10.0",
-    "minOSSource": "ipa"
-  },
-  "LiveContainer": {
-    "category": "系统",
-    "summary": "LiveContainer 可在不实际安装的情况下运行多个 IPA 容器，常用于多开与测试。",
-    "features": [
-      "免安装运行 IPA",
-      "多开容器",
-      "应用数据隔离"
-    ],
-    "suitable": "需要多开或测试的用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "15.0",
-    "minOSSource": "ipa"
-  },
-  "Respring一键注销": {
-    "category": "系统",
-    "summary": "一键 Respring 注销工具，用于刷新桌面或使修改生效。",
-    "features": [
-      "一键注销",
-      "刷新 SpringBoard",
-      "系统辅助"
-    ],
-    "suitable": "越狱/巨魔用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "16.0",
     "minOSSource": "ipa"
   },
   "TrollInstallerX": {
@@ -1883,62 +1785,6 @@
     "minOS": "16.0",
     "minOSSource": "ipa",
     "system": "iOS 16"
-  },
-  "Relaxin": {
-    "category": "越狱",
-    "summary": "Relaxin 是越狱/系统相关工具（具体功能以应用内说明为准）。",
-    "features": [
-      "越狱相关",
-      "系统工具",
-      "以应用内说明为准"
-    ],
-    "suitable": "折腾用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "10.0",
-    "minOSSource": "ipa"
-  },
-  "心浪Xina": {
-    "category": "越狱",
-    "summary": "心浪（Xina）越狱相关工具/安装器，适配特定 iOS 版本与设备。",
-    "features": [
-      "越狱相关",
-      "Xina 生态",
-      "特定版本"
-    ],
-    "suitable": "越狱用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "15.0",
-    "minOSSource": "ipa"
-  },
-  "牛磺酸Taurine": {
-    "category": "越狱",
-    "summary": "牛磺酸（Taurine）是 iOS 14 无根越狱工具，配合 Sileo 包管理器使用。",
-    "features": [
-      "iOS 14 越狱",
-      "无根越狱",
-      "Sileo"
-    ],
-    "suitable": "iOS 14 越狱用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "14.0",
-    "minOSSource": "ipa"
-  },
-  "unc0ver": {
-    "category": "越狱",
-    "summary": "unc0ver 是经典 iOS 越狱工具，支持多个 iOS 版本一键越狱。",
-    "features": [
-      "一键越狱",
-      "Cydia/包管理",
-      "多版本支持"
-    ],
-    "suitable": "支持版本设备的越狱用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "11.0",
-    "minOSSource": "ipa"
   },
   "Fishing": {
     "category": "游戏",
@@ -2950,20 +2796,6 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "27.0",
-    "minOSSource": "ipa"
-  },
-  "Reloc": {
-    "category": "工具",
-    "summary": "Reloc 是位置重定位/虚拟定位类工具（具体功能以应用内说明为准，请遵守平台规则）。",
-    "features": [
-      "位置重定位",
-      "虚拟定位",
-      "开发测试用途"
-    ],
-    "suitable": "定位调试用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "16.0",
     "minOSSource": "ipa"
   },
   "玻璃助手": {
@@ -5084,20 +4916,6 @@
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
-  "巨魔": {
-    "category": "越狱",
-    "summary": "TrollStore（巨魔商店）相关工具，用于永久签名与安装 IPA。",
-    "features": [
-      "TrollStore 生态",
-      "IPA 安装与管理",
-      "以应用内说明为准"
-    ],
-    "suitable": "巨魔用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "16.0",
-    "minOSSource": "ipa"
-  },
   "Asspp应用降级": {
     "category": "系统",
     "summary": "Asspp 应用降级功能，用于下载安装 App Store 历史版本。",
@@ -5112,34 +4930,6 @@
     "minOS": "17.0",
     "minOSSource": "ipa"
   },
-  "Xina2.kfd.": {
-    "category": "越狱",
-    "summary": "XinaA15 相关越狱工具（kfd 版本），适用于特定 iOS 15 设备。",
-    "features": [
-      "iOS 15 越狱相关",
-      "kfd 漏洞",
-      "特定设备版本"
-    ],
-    "suitable": "iOS 15 越狱用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "15.0",
-    "minOSSource": "ipa"
-  },
-  "Taurine.": {
-    "category": "越狱",
-    "summary": "Taurine（牛磺酸）是 iOS 14 无根越狱工具，支持 A12-A14 等设备。",
-    "features": [
-      "iOS 14 无根越狱",
-      "Sileo 包管理",
-      "支持多设备"
-    ],
-    "suitable": "iOS 14 越狱用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "14.0",
-    "minOSSource": "ipa"
-  },
   "清除残留": {
     "category": "工具",
     "summary": "清理应用残留文件与缓存，释放设备存储空间。",
@@ -5152,16 +4942,6 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "12.2",
-    "minOSSource": "ipa"
-  },
-  "TS": {
-    "category": "其他",
-    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
-    "features": [],
-    "suitable": "—",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "Shu": {
@@ -5200,34 +4980,6 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
-    "minOSSource": "ipa"
-  },
-  "NathanLR": {
-    "category": "越狱",
-    "summary": "NathanLR 是 iOS 越狱相关工具（具体支持版本与功能以应用内说明为准）。",
-    "features": [
-      "越狱相关",
-      "系统工具",
-      "以应用内说明为准"
-    ],
-    "suitable": "越狱用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "16.5.1",
-    "minOSSource": "ipa"
-  },
-  "Chimera": {
-    "category": "越狱",
-    "summary": "Chimera 是 iOS 12 时代的越狱工具，提供越狱环境与包管理器。",
-    "features": [
-      "iOS 12 越狱",
-      "Chimera 商店",
-      "越狱环境"
-    ],
-    "suitable": "iOS 12 设备用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "12.2",
     "minOSSource": "ipa"
   },
   "彩虹氛围灯": {
@@ -5326,58 +5078,6 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
-    "minOSSource": "ipa"
-  },
-  "Fugu15": {
-    "category": "越狱",
-    "summary": "Fugu15 是面向 iOS 15 的越狱/研究项目，主要用于越狱开发与研究。",
-    "features": [
-      "iOS 15 越狱研究",
-      "开发者导向",
-      "A12+ 设备"
-    ],
-    "suitable": "越狱研究者",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "15.0",
-    "minOSSource": "ipa"
-  },
-  "RootHide": {
-    "category": "越狱",
-    "summary": "RootHide 是越狱隐藏/无根环境相关工具，用于隐藏越狱状态或适配 rootless。",
-    "features": [
-      "隐藏越狱痕迹",
-      "无根环境适配",
-      "越狱工具"
-    ],
-    "suitable": "越狱用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "15.0",
-    "minOSSource": "ipa"
-  },
-  "Odyssey": {
-    "category": "越狱",
-    "summary": "Odyssey 是 iOS 13 越狱工具，提供越狱环境与包管理。",
-    "features": [
-      "iOS 13 越狱",
-      "包管理器",
-      "越狱环境"
-    ],
-    "suitable": "iOS 13 设备用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "10.0",
-    "minOSSource": "ipa"
-  },
-  "Locus": {
-    "category": "其他",
-    "summary": "名称无法对应到具体应用，暂不提供简介，请以应用内实际内容为准。",
-    "features": [],
-    "suitable": "—",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "18.0",
     "minOSSource": "ipa"
   },
   "MemModify江湖修改器": {

@@ -79,11 +79,23 @@ def main():
         paths_by_key.setdefault(nk, []).append(k)
 
     for nk in paths_by_key:
-        if nk not in keys:
+        if nk not in keys and not any(path_blocked(p) for p in paths_by_key[nk]):
             keys.append(nk)
 
     apps_clean = {clean(k): v for k, v in APPS.items()}
     web_clean = {clean(k): v for k, v in WEB.items()}
+
+    # 屏蔽词（与 apps.json blocked_keywords 一致）：命中的资源不生成简介条目
+    blocked_kws = []
+    apps_cfg = ROOT / "apps.json"
+    if apps_cfg.exists():
+        try:
+            blocked_kws = json.loads(apps_cfg.read_text(encoding="utf-8")).get("blocked_keywords") or []
+        except Exception:
+            blocked_kws = []
+
+    def path_blocked(p):
+        return any(kw and kw in p for kw in blocked_kws)
 
     result = {}
     curated = 0
@@ -93,6 +105,9 @@ def main():
     with_sys = 0
 
     for key in keys:
+        # 屏蔽词命中的资源（如虚拟定位）不生成/保留简介条目
+        if any(path_blocked(p) for p in paths_by_key.get(key, [])):
+            continue
         web_entry = web_clean.get(clean(key))
         entry = apps_clean.get(clean(key))
         os_note = None
