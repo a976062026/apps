@@ -124,6 +124,25 @@ def parse_central_dir(url, total):
     return entries
 
 
+def unzip_entry(comp, method):
+    """zip 条目解压：0=stored, 8=deflate, 14=LZMA（zip LZMA 头: 2B版本+2B属性长度+属性+LZMA1 raw 流）。"""
+    if method == 0:
+        return comp
+    if method == 8:
+        return zlib.decompress(comp, -15)
+    if method == 14:
+        import lzma
+        psize = struct.unpack("<H", comp[2:4])[0]
+        props = comp[4:4 + psize]
+        d = props[0]
+        lc, rem, lp, pb = d % 9, d // 9, (d // 9) % 5, (d // 9) // 5
+        dict_size = struct.unpack("<I", props[1:5])[0]
+        dec = lzma.LZMADecompressor(format=lzma.FORMAT_RAW, filters=[
+            {"id": lzma.FILTER_LZMA1, "lc": lc, "lp": lp, "pb": pb, "dict_size": dict_size}])
+        return dec.decompress(comp[4 + psize:])
+    raise ValueError(f"unsupported zip method {method}")
+
+
 def extract_icon_png(url, entries):
     """定位并 Range 提取图标 PNG，返回原始字节（可能是 CgBI）。"""
     candidates = [n for n in entries
@@ -141,9 +160,7 @@ def extract_icon_png(url, entries):
             fnlen, exlen = struct.unpack("<HH", lh[26:30])
             data_start = lho + 30 + fnlen + exlen
             comp = ranged(url, data_start, data_start + comp_size - 1)
-            if method == 0:
-                return comp
-            return zlib.decompress(comp, -15)
+            return unzip_entry(comp, method)
         except Exception:
             continue
     return None
