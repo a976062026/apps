@@ -1,13 +1,13 @@
 {
   "抖音": {
     "category": "视频",
-    "summary": "抖音是字节跳动推出的短视频平台，提供音乐、舞蹈、生活、搞笑等短视频与直播内容。",
+    "summary": "抖音是字节跳动推出的短视频平台，以个性化推荐流为核心，覆盖音乐、剧情、知识与直播内容，是国内流量最大的短视频社区。",
     "features": [
-      "短视频与直播",
-      "个性化推荐",
-      "拍摄、剪辑与特效"
+      "个性化短视频推荐",
+      "直播与电商闭环",
+      "创作工具与特效丰富"
     ],
-    "suitable": "刷短视频与记录生活的用户",
+    "suitable": "短视频内容消费与创作者",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -57,27 +57,27 @@
   },
   "闲鱼": {
     "category": "购物",
-    "summary": "闲鱼是二手闲置交易平台，支持发布商品、购买闲置与沟通议价。",
+    "summary": "闲鱼是阿里巴巴旗下二手闲置交易平台，支持闲置买卖、租房与同城服务，鱼小铺与验货宝体系完善。",
     "features": [
-      "闲置物品交易",
-      "发布与搜索",
-      "聊天议价与担保"
+      "二手闲置买卖",
+      "验货宝保障",
+      "同城面交"
     ],
-    "suitable": "二手交易用户",
+    "suitable": "处理闲置物品的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "13.0",
     "minOSSource": "ipa"
   },
   "挖财记账": {
-    "category": "效率",
-    "summary": "挖财记账是个人记账应用，支持收支记录、预算管理与报表统计。",
+    "category": "生活",
+    "summary": "挖财记账是个人记账应用，支持收支记录、预算管理与账单分析，记账体系成熟。",
     "features": [
-      "收支记账",
-      "预算与报表",
-      "多账本"
+      "收支记录",
+      "预算管理",
+      "账单分析报表"
     ],
-    "suitable": "个人理财用户",
+    "suitable": "个人/家庭记账用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -85,15 +85,16 @@
   },
   "BiliBili哔哩国际": {
     "category": "视频",
-    "summary": "哔哩哔哩国际版/第三方客户端，提供 B 站视频与番剧内容浏览。",
+    "summary": "哔哩哔哩国际版/第三方客户端，提供 B 站番剧与视频内容的海外访问通道与增强播放能力。",
     "features": [
-      "视频与番剧浏览",
-      "弹幕互动",
-      "国际/第三方版本"
+      "番剧视频海外访问",
+      "播放增强与解锁",
+      "弹幕社区完整保留"
     ],
-    "suitable": "海外或偏好轻量版的用户",
+    "suitable": "海外追番用户",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "第三方客户端存在账号限制风险，风险自负。",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
@@ -113,13 +114,13 @@
   },
   "YouTube": {
     "category": "视频",
-    "summary": "YouTube 是全球视频分享平台，涵盖音乐、教程、Vlog、直播等海量内容。",
+    "summary": "YouTube 是全球视频分享平台，涵盖音乐、科技、教育、游戏与 Vlog 等海量内容，创作者是全球最大的视频生态。",
     "features": [
-      "海量视频内容",
-      "订阅与推荐",
-      "创作与直播"
+      "全球海量视频内容",
+      "频道订阅与推荐流",
+      "会员免广告与后台播放"
     ],
-    "suitable": "浏览全球视频内容的用户",
+    "suitable": "国际视频内容用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "17.0",
@@ -156,27 +157,27 @@
   },
   "X": {
     "category": "社交",
-    "summary": "X（原 Twitter）是全球实时社交平台，可发布短内容、关注热点与实时互动。",
+    "summary": "X（原 Twitter）是全球实时社交媒体平台，以短内容、话题热搜与实时讨论为核心，是新闻、体育与国际舆论的重要信息源。",
     "features": [
-      "实时动态与热点",
-      "关注、转发与评论",
-      "多媒体内容"
+      "短内容实时发布",
+      "热搜与话题时间线",
+      "直播与长文扩展"
     ],
-    "suitable": "获取实时资讯的用户",
+    "suitable": "关注国际资讯与实时热点的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "小红书": {
-    "category": "生活",
-    "summary": "小红书是生活方式分享与消费决策平台，提供图文/视频笔记与好物分享。",
+    "category": "视频",
+    "summary": "小红书是生活方式分享与消费决策平台，覆盖美妆、旅游、美食、家居等种草笔记与短视频，搜索消费决策参考价值高。",
     "features": [
-      "种草笔记与视频",
-      "攻略、穿搭与美食",
-      "互动与收藏"
+      "种草笔记与攻略",
+      "商品与店铺搜索",
+      "直播与购物闭环"
     ],
-    "suitable": "关注生活方式的用户",
+    "suitable": "消费决策与生活方式用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -198,13 +199,13 @@
   },
   "英雄大亨@小昕": {
     "category": "游戏",
-    "summary": "英雄/经营类休闲游戏（名称含修改者标注），具体玩法以应用内为准。",
+    "summary": "英雄/经营类休闲游戏（名称含修改者标注，具体内容以应用内为准，请仅用于合法用途）。",
     "features": [
-      "休闲策略/经营",
-      "关卡与养成",
-      "修改版本，注意来源风险"
+      "经营养成玩法",
+      "英雄收集",
+      "社区修改版本"
     ],
-    "suitable": "休闲游戏玩家",
+    "suitable": "休闲经营游戏玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "8.0",
@@ -222,39 +223,40 @@
   },
   "screenshotx": {
     "category": "工具",
-    "summary": "截图工具，提供截图与图片处理功能（以应用内说明为准）。",
+    "summary": "截图工具，提供截图与图片处理功能（具体以应用内说明为准）。",
     "features": [
-      "截图",
+      "截图能力",
       "图片处理",
       "以应用内说明为准"
     ],
-    "suitable": "截图需求用户",
+    "suitable": "截图处理用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "misaka": {
-    "category": "越狱",
-    "summary": "Misaka 是基于漏洞的 iOS 系统自定义工具，可修改字体、图标与系统界面（支持版本有限）。",
+    "category": "工具",
+    "summary": "Misaka 是基于 MacDirtyCow/KFD 漏洞的 iOS 系统定制工具，提供 400+ tweaks：图标主题、状态栏、动画与字体修改，也可作为老设备安装 TrollStore 的辅助器。免费应用，遇到收费渠道直接报。",
     "features": [
-      "系统界面自定义",
-      "字体/图标修改",
-      "漏洞利用"
+      "400+ 系统 tweaks",
+      "图标/状态栏/动画定制",
+      "辅助安装 TrollStore"
     ],
-    "suitable": "系统美化用户",
+    "suitable": "iOS 14-16 系统定制玩家",
     "aiGenerated": true,
     "source": "ai-curated",
+    "osNote": "iOS 14.0-16.7.x 可用（15.0-15.7.1 走 MDC、15.7.2+ 走 KFD）；免费应用，收费渠道均为骗局",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "Instagram": {
     "category": "社交",
-    "summary": "Instagram 是 Meta 旗下的图片与短视频社交平台，支持照片、Reels 与限时动态。",
+    "summary": "Instagram 是 Meta 旗下的图片与短视频社交平台，以滤镜照片、快拍和 Reels 短视频为核心，是全球主流的生活方式分享社区。",
     "features": [
-      "照片与 Reels 短视频",
-      "限时动态",
-      "关注与探索"
+      "照片快拍与 Reels 短视频",
+      "滤镜与故事模板",
+      "私信与直播"
     ],
-    "suitable": "视觉社交用户",
+    "suitable": "喜欢分享与浏览生活方式内容的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.3",
@@ -263,13 +265,13 @@
   },
   "QQ": {
     "category": "社交",
-    "summary": "QQ 是腾讯推出的即时通讯软件，支持聊天、群组、文件传输、QQ 空间与音视频通话。",
+    "summary": "QQ 是腾讯推出的即时通讯软件，支持文字、语音、视频聊天与文件传输，群组、空间、频道等社区功能完善，是国内覆盖面最广的社交平台之一。",
     "features": [
-      "好友与群聊",
-      "文件传输与闪传",
-      "QQ 空间与音视频通话"
+      "单聊群聊与语音视频通话",
+      "QQ 空间与频道社区",
+      "文件互传与收藏同步"
     ],
-    "suitable": "日常社交与群组沟通用户",
+    "suitable": "适合日常社交与办公沟通用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -277,13 +279,13 @@
   },
   "快手": {
     "category": "视频",
-    "summary": "快手是短视频与直播社区应用，以真实生活记录和创作者内容为主。",
+    "summary": "快手是短视频与直播社区应用，以真实生活记录与老铁社区氛围见长，直播带货与短剧内容体量大。",
     "features": [
-      "短视频与直播",
-      "关注流与同城",
-      "拍摄与剪辑工具"
+      "短视频与直播社区",
+      "直播带货与短剧",
+      "同城内容发现"
     ],
-    "suitable": "喜欢生活化内容的用户",
+    "suitable": "短视频与直播内容用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -291,13 +293,13 @@
   },
   "SOUL": {
     "category": "社交",
-    "summary": "Soul 是基于兴趣与性格匹配的社交应用，提供灵魂匹配、群聊与瞬间分享。",
+    "summary": "SOUL 是基于兴趣图谱与性格测试匹配的社交应用，通过灵魂判定与星球匹配推荐同好，主打匿名化、去颜值化的社交氛围。",
     "features": [
-      "兴趣与性格匹配",
-      "群聊与语音派对",
-      "瞬间动态分享"
+      "性格测试兴趣匹配",
+      "匿名广场与瞬间",
+      "语音派对与群聊"
     ],
-    "suitable": "年轻社交用户",
+    "suitable": "喜欢兴趣匹配社交的年轻用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -305,27 +307,27 @@
   },
   "IPA下载器": {
     "category": "工具",
-    "summary": "IPA 下载工具，用于获取/下载 IPA 安装包（具体来源以应用内说明为准）。",
+    "summary": "IPA 下载工具，用于获取/下载 IPA 安装包到本地，配合 TrollStore/签名工具安装使用。",
     "features": [
-      "下载 IPA",
-      "链接解析",
-      "安装包管理"
+      "IPA 资源下载",
+      "下载历史管理",
+      "配合签名工具使用"
     ],
-    "suitable": "需要下载 IPA 的用户",
+    "suitable": "IPA 资源玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "高德": {
-    "category": "地图",
-    "summary": "高德地图是导航与出行服务应用，提供驾车、公交、步行路线规划与实时路况。",
+    "category": "出行小工具",
+    "summary": "高德地图是导航与出行服务应用，提供驾车、公交、骑行导航与实时路况，聚合打车与本地生活服务。",
     "features": [
-      "多方式路线导航",
-      "实时路况",
-      "地点搜索与周边"
+      "精准导航与路况",
+      "聚合打车",
+      "公交地铁实时信息"
     ],
-    "suitable": "日常出行用户",
+    "suitable": "日常出行导航用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "13.0",
@@ -367,25 +369,25 @@
   },
   "Helium": {
     "category": "工具",
-    "summary": "Helium 是应用/侧载辅助类工具（具体功能以应用内说明为准）。",
+    "summary": "Helium 是状态栏自定义工具，可在状态栏与灵动岛显示网速、电量等自定义元素，MDC/KFD 漏洞实现免越狱。",
     "features": [
-      "应用辅助",
-      "侧载/安装相关",
-      "以应用内说明为准"
+      "状态栏网速电量",
+      "灵动岛自定义内容",
+      "免越狱常驻生效"
     ],
-    "suitable": "工具用户",
+    "suitable": "状态栏美化玩家",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "百度地图": {
-    "category": "地图",
-    "summary": "百度地图是导航与位置服务应用，提供路线规划、公交查询与实时路况。",
+    "category": "出行小工具",
+    "summary": "百度地图是导航与位置服务应用，提供驾车、公交、步行导航与实时路况，POI 数据与本地生活信息丰富。",
     "features": [
-      "导航与实时路况",
-      "公交地铁查询",
-      "地点搜索"
+      "驾车公交步行导航",
+      "实时路况与限行",
+      "周边生活信息"
     ],
-    "suitable": "出行导航用户",
+    "suitable": "日常出行导航用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "13.0",
@@ -405,14 +407,14 @@
     "minOSSource": "ipa"
   },
   "小影": {
-    "category": "创作",
-    "summary": "小影是视频剪辑与拍摄应用，提供剪辑、滤镜、字幕与模板。",
+    "category": "修图",
+    "summary": "小影是视频剪辑与拍摄应用，提供剪辑、滤镜、MV 模板与素材库，上手简单适合快速出片。",
     "features": [
-      "视频剪辑",
+      "MV 模板一键成片",
       "滤镜与特效",
-      "字幕与模板"
+      "素材库丰富"
     ],
-    "suitable": "短视频创作者",
+    "suitable": "轻量视频剪辑用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -434,12 +436,12 @@
     "system": "iOS 16.0–26.0"
   },
   "AppStorePlus应用降级": {
-    "category": "系统",
-    "summary": "AppStorePlus 应用降级功能，用于安装 App Store 旧版本应用。",
+    "category": "工具",
+    "summary": "AppStorePlus 的应用降级功能，下载安装 App Store 应用的历史旧版本。",
     "features": [
-      "应用降级",
-      "历史版本下载",
-      "版本管理"
+      "旧版本应用下载",
+      "版本列表选择",
+      "配合巨魔安装"
     ],
     "suitable": "需要旧版应用的用户",
     "aiGenerated": true,
@@ -449,41 +451,42 @@
   },
   "Telegram": {
     "category": "社交",
-    "summary": "Telegram 是注重速度与隐私的即时通讯应用，支持超大群组、频道、机器人与云端同步。",
+    "summary": "Telegram 是注重速度与隐私的即时通讯应用，支持超大群组、频道广播、机器人与文件传输，多端同步体验出色。",
     "features": [
-      "快速消息与超大群组",
-      "频道、群组与机器人",
-      "云端同步与端到端加密聊天"
+      "超大群组与频道",
+      "机器人与开放 API",
+      "多端云同步"
     ],
-    "suitable": "注重隐私与群组的用户",
+    "suitable": "注重隐私与社群运营的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "王者视距": {
-    "category": "游戏",
-    "summary": "王者荣耀视野/视距修改类辅助工具，属于第三方修改，存在账号与安全风险。",
+    "category": "工具",
+    "summary": "王者荣耀视野/视距修改类辅助工具，属于第三方修改，存在封号风险，风险自负。",
     "features": [
-      "扩展视野类辅助",
+      "视野范围调整",
       "第三方修改",
-      "使用前请评估封号风险"
+      "风险自负"
     ],
-    "suitable": "相关游戏玩家",
+    "suitable": "了解风险的王者荣耀玩家",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "使用第三方修改工具存在账号封禁风险，风险自负。",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "Deb提取": {
-    "category": "越狱",
-    "summary": "从应用或安装包中提取 deb 插件的工具。",
+    "category": "工具",
+    "summary": "从应用或安装包中提取 deb 插件的工具，供插件研究或重打包使用。",
     "features": [
-      "提取 deb 包",
-      "插件资源导出",
-      "越狱/TrollStore 环境"
+      "deb 提取",
+      "插件导出",
+      "研究用"
     ],
-    "suitable": "越狱用户",
+    "suitable": "插件研究用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -491,13 +494,13 @@
   },
   "CallAssist": {
     "category": "工具",
-    "summary": "CallAssist 是来电辅助工具，提供来电识别/拦截等电话辅助功能。",
+    "summary": "CallAssist 是来电辅助工具，提供来电信息增强显示与通话相关快捷能力（具体以应用内说明为准）。",
     "features": [
-      "来电识别",
-      "电话辅助",
-      "拦截骚扰"
+      "来电信息增强",
+      "通话快捷能力",
+      "以应用内说明为准"
     ],
-    "suitable": "电话辅助需求用户",
+    "suitable": "通话辅助需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "17.0",
@@ -538,13 +541,13 @@
   },
   "皮皮虾": {
     "category": "视频",
-    "summary": "皮皮虾是搞笑短视频与段子社区，提供短视频、GIF 与神评论内容。",
+    "summary": "皮皮虾是字节旗下的搞笑短视频与段子社区，以神评文化著称，内容以搞笑视频、段子与神评论为主。",
     "features": [
-      "搞笑短视频",
-      "段子与表情包",
-      "评论互动"
+      "搞笑视频与段子",
+      "神评论文化",
+      "内容轻松无压力"
     ],
-    "suitable": "休闲娱乐用户",
+    "suitable": "休闲搞笑内容用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "11.0",
@@ -552,67 +555,68 @@
   },
   "CarApp": {
     "category": "工具",
-    "summary": "车载/CarPlay 场景的应用辅助工具（具体功能以应用内说明为准）。",
+    "summary": "车载/CarPlay 场景的应用辅助工具，用于在车机屏幕上使用更多应用能力（具体以应用内说明为准）。",
     "features": [
-      "CarPlay/车载场景",
-      "应用辅助",
+      "CarPlay 场景增强",
+      "应用扩展",
       "以应用内说明为准"
     ],
-    "suitable": "车载用户",
+    "suitable": "CarPlay 车主",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "TrollDecrypt巨魔砸壳": {
-    "category": "越狱",
-    "summary": "TrollDecrypt 巨魔环境的砸壳工具，用于解密应用并导出 IPA。",
+    "category": "工具",
+    "summary": "TrollDecrypt（巨魔砸壳）是巨魔环境的砸壳工具，无需越狱即可导出已安装应用的解密 IPA，供研究分析或重签使用。",
     "features": [
-      "应用砸壳",
-      "导出 IPA",
-      "巨魔环境"
+      "免越狱砸壳导出 IPA",
+      "应用列表一键选择",
+      "导出供研究/重签"
     ],
-    "suitable": "应用分析用户",
+    "suitable": "需要砸壳导出 IPA 的用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "全局高刷120hz": {
-    "category": "系统",
-    "summary": "解锁全局 120Hz 高刷新率的工具（需 ProMotion 设备，巨魔/越狱环境）。",
+    "category": "工具",
+    "summary": "解锁全局 120Hz 高刷新率的工具（需设备屏幕支持），第三方应用同样享受高刷。",
     "features": [
       "全局 120Hz",
-      "ProMotion 解锁",
-      "系统调整"
+      "需硬件支持",
+      "系统级修改"
     ],
-    "suitable": "ProMotion 设备用户",
+    "suitable": "高刷新率需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "修改系统刷新率配置有异常风险，风险自负。",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "LCSign": {
-    "category": "签名",
-    "summary": "LCSign 是 IPA 签名与安装工具，支持自定义证书重签。",
+    "category": "工具",
+    "summary": "LCSign 是 IPA 签名与安装工具，支持证书导入与设备直签（具体以应用内说明为准）。",
     "features": [
-      "IPA 重签名",
-      "证书配置",
-      "应用安装"
+      "IPA 签名安装",
+      "证书导入",
+      "免电脑签名"
     ],
-    "suitable": "自签用户",
+    "suitable": "需要自行签名的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "CowabungaV": {
-    "category": "系统",
-    "summary": "Cowabunga 的衍生版本（V），用于系统美化与界面自定义。",
+    "category": "工具",
+    "summary": "Cowabunga 的衍生版本（V），面向特定漏洞通道的系统美化工具（具体支持范围以应用内说明为准）。",
     "features": [
-      "系统美化",
-      "界面自定义",
-      "衍生版本"
+      "系统美化 tweaks",
+      "Cowabunga 衍生版",
+      "以应用内说明为准"
     ],
-    "suitable": "个性化用户",
+    "suitable": "iOS 美化玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
@@ -620,27 +624,27 @@
   },
   "Blacklist": {
     "category": "工具",
-    "summary": "黑名单/拦截工具，用于管理电话或短信黑名单。",
+    "summary": "黑名单/拦截工具，用于管理电话或短信黑名单，屏蔽骚扰号码（配合系统拦截能力使用）。",
     "features": [
       "黑名单管理",
-      "拦截骚扰",
-      "规则设置"
+      "骚扰号码屏蔽",
+      "规则过滤"
     ],
-    "suitable": "需要拦截的用户",
+    "suitable": "骚扰拦截需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
     "minOSSource": "ipa"
   },
   "TrollSpeed": {
-    "category": "系统",
-    "summary": "TrollSpeed 是巨魔环境的系统速度/动效调节工具。",
+    "category": "工具",
+    "summary": "TrollSpeed 是巨魔环境的系统网速显示工具，在状态栏实时显示上下行网速，TrollStore 直装常驻生效。",
     "features": [
-      "动效/速度调节",
-      "性能优化",
-      "巨魔环境"
+      "状态栏实时网速",
+      "上下行分离显示",
+      "重启后常驻"
     ],
-    "suitable": "巨魔用户",
+    "suitable": "关注实时网速的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -648,55 +652,55 @@
   },
   "搜狗输入法": {
     "category": "输入法",
-    "summary": "搜狗输入法是中文输入法，词库丰富，支持拼音、手写、语音与皮肤。",
+    "summary": "搜狗输入法是老牌中文输入法，词库丰富、联想准确，皮肤市场与表情包生态完善。",
     "features": [
-      "拼音与手写输入",
-      "语音输入",
-      "词库与皮肤"
+      "海量词库联想准",
+      "皮肤与表情生态",
+      "多端同步词库"
     ],
-    "suitable": "中文打字用户",
+    "suitable": "日常中文输入用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "12.2",
     "minOSSource": "ipa"
   },
   "IPCC": {
-    "category": "网络",
-    "summary": "运营商配置文件（IPCC）管理与替换工具（越狱/巨魔环境）。",
+    "category": "工具",
+    "summary": "运营商配置文件（IPCC）管理与替换工具，用于更新/切换运营商配置，修复信号与 VoLTE 相关问题。",
     "features": [
-      "IPCC 文件管理",
-      "运营商配置",
-      "网络优化"
+      "IPCC 配置替换",
+      "运营商设置更新",
+      "信号问题修复"
     ],
-    "suitable": "网络折腾用户",
+    "suitable": "信号异常排查用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
     "minOSSource": "ipa"
   },
   "真后台ImmortalizerTS": {
-    "category": "系统",
-    "summary": "ImmortalizerTS 用于应用后台保活/常驻，减少被系统挂起（巨魔环境）。",
+    "category": "工具",
+    "summary": "ImmortalizerTS（真后台）用于增强应用后台存活能力，让音乐/下载类应用真正常驻后台。",
     "features": [
-      "后台保活",
-      "应用常驻",
+      "真后台保活",
+      "防止后台被杀",
       "巨魔环境"
     ],
-    "suitable": "需要后台运行的用户",
+    "suitable": "需要应用常驻后台的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "12.0",
     "minOSSource": "ipa"
   },
   "Cyanide": {
-    "category": "越狱",
-    "summary": "Cyanide 是越狱/系统相关工具（具体支持版本与功能以应用内说明为准）。",
+    "category": "工具",
+    "summary": "Cyanide 是越狱/巨魔生态相关工具（具体功能与支持范围以应用内说明为准）。",
     "features": [
-      "越狱相关",
-      "系统工具",
+      "系统级工具",
+      "巨魔/越狱环境",
       "以应用内说明为准"
     ],
-    "suitable": "越狱用户",
+    "suitable": "高级玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "17.0",
@@ -704,14 +708,14 @@
     "system": "iOS 17.0–18.7"
   },
   "FilzaJailedDS": {
-    "category": "文件",
-    "summary": "FilzaJailedDS 是 Filza 免越狱版本的衍生分支，基于 Filza 文件管理器提供文件浏览、编辑与解压功能。",
+    "category": "工具",
+    "summary": "FilzaJailedDS 是 FilzaJailed 的衍生版本，在免越狱环境下提供文件浏览与管理能力（DS 为版本分支标注）。",
     "features": [
-      "文件浏览与编辑",
-      "解压与权限管理",
-      "TrollStore/越狱环境使用"
+      "免越狱文件管理",
+      "沙盒文件浏览",
+      "常用文件操作"
     ],
-    "suitable": "TrollStore 用户",
+    "suitable": "未越狱设备文件管理",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "7.0",
@@ -719,27 +723,27 @@
   },
   "法克工具箱": {
     "category": "工具",
-    "summary": "法克工具箱是常用工具合集（具体功能以应用内说明为准）。",
+    "summary": "法克工具箱是常用工具合集，聚合巨魔/越狱环境下的实用小工具与调试能力（具体以应用内说明为准）。",
     "features": [
-      "工具合集",
-      "常用辅助",
-      "以应用内说明为准"
+      "实用工具合集",
+      "调试辅助",
+      "巨魔环境"
     ],
-    "suitable": "工具用户",
+    "suitable": "巨魔玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "[官方]巨魔分屏": {
-    "category": "系统",
-    "summary": "面向巨魔环境的分屏/多窗口工具（官方版本）。",
+    "category": "工具",
+    "summary": "面向巨魔环境的分屏/多窗口工具（官方版本），在屏幕上同时运行两个应用，窗口大小与位置可调。",
     "features": [
-      "分屏与多窗口",
-      "巨魔环境",
-      "多任务"
+      "双应用同屏",
+      "官方版本",
+      "窗口可调"
     ],
-    "suitable": "需要分屏的用户",
+    "suitable": "多任务用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -747,11 +751,11 @@
   },
   "ChargeLimiter": {
     "category": "工具",
-    "summary": "充电上限控制工具，可设置充电阈值以保护电池（需越狱/巨魔或特定环境）。",
+    "summary": "ChargeLimiter 是充电上限控制工具，可设置充电阈值（如 80%）自动停充/恢复，保护电池延长寿命。",
     "features": [
-      "充电上限设置",
-      "电池保护",
-      "充电控制"
+      "充电阈值设置",
+      "自动停充恢复",
+      "电池健康管理"
     ],
     "suitable": "关注电池寿命的用户",
     "aiGenerated": true,
@@ -760,26 +764,26 @@
     "minOSSource": "ipa"
   },
   "DumpDecrypter砸壳": {
-    "category": "越狱",
-    "summary": "DumpDecrypter 砸壳工具，用于解密 App Store 应用并导出 IPA。",
+    "category": "工具",
+    "summary": "DumpDecrypter（砸壳）工具，将已安装应用的加密 IPA 解密导出，供逆向研究或重签使用。",
     "features": [
-      "应用脱壳",
-      "导出 IPA",
-      "越狱环境"
+      "IPA 解密导出",
+      "应用列表选择",
+      "研究分析用"
     ],
-    "suitable": "逆向与备份用户",
+    "suitable": "应用逆向研究用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "应用降级": {
-    "category": "系统",
-    "summary": "应用版本降级工具，帮助下载并安装 App 的历史版本。",
+    "category": "工具",
+    "summary": "应用版本降级工具，帮助下载并安装应用的历史旧版本（具体通道以应用内说明为准）。",
     "features": [
-      "应用降级",
-      "历史版本",
-      "版本管理"
+      "应用版本降级",
+      "旧版下载",
+      "配合安装环境"
     ],
     "suitable": "需要旧版应用的用户",
     "aiGenerated": true,
@@ -789,28 +793,28 @@
     "system": "iOS 17.0–18.7"
   },
   "TrollNFC": {
-    "category": "系统",
-    "summary": "TrollNFC 是 NFC 辅助工具，用于 NFC 功能模拟/管理（巨魔环境，以应用内说明为准）。",
+    "category": "工具",
+    "summary": "TrollNFC 是 NFC 辅助工具，扩展系统 NFC 读取能力（门禁卡模拟等玩法受硬件与加密限制，具体以应用内说明为准）。",
     "features": [
-      "NFC 辅助",
-      "卡片管理",
-      "巨魔环境"
+      "NFC 读取增强",
+      "标签读写",
+      "巨魔直装"
     ],
-    "suitable": "巨魔折腾用户",
+    "suitable": "NFC 玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "OTADisabler": {
-    "category": "系统",
-    "summary": "OTADisabler 用于禁用系统 OTA 更新，防止设备自动升级。",
+    "category": "工具",
+    "summary": "OTADisabler 用于禁用系统 OTA 更新提醒与描述文件屏蔽，避免误升级导致巨魔/越狱失效。",
     "features": [
       "屏蔽 OTA 更新",
-      "防止误升级",
-      "系统配置"
+      "消除更新红点",
+      "保护巨魔/越狱环境"
     ],
-    "suitable": "想保留当前系统的用户",
+    "suitable": "不想升级系统的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14",
@@ -818,14 +822,14 @@
     "system": "iOS 14.0–16.6"
   },
   "全能签+": {
-    "category": "签名",
-    "summary": "全能签增强版，提供 IPA 重签、证书管理与安装功能。",
+    "category": "工具",
+    "summary": "全能签增强版，提供 IPA 重签、证书管理与批量签名能力，功能较原版扩展。",
     "features": [
       "IPA 重签",
-      "证书管理",
-      "在线安装"
+      "证书批量管理",
+      "签名增强"
     ],
-    "suitable": "自签用户",
+    "suitable": "需要自行签名的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "12.0",
@@ -833,13 +837,13 @@
   },
   "TrollCM": {
     "category": "工具",
-    "summary": "TrollCM 是巨魔环境的辅助工具（触摸轨迹类功能），用于显示触控轨迹。",
+    "summary": "TrollCM 是巨魔环境的触摸辅助工具，提供屏幕触摸轨迹显示等调试能力（CM 为 Cursor Mode 标注）。",
     "features": [
       "触摸轨迹显示",
-      "录屏演示辅助",
-      "巨魔环境"
+      "触控调试辅助",
+      "巨魔直装"
     ],
-    "suitable": "录屏演示用户",
+    "suitable": "录屏演示与触控调试用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
@@ -847,27 +851,28 @@
   },
   "‎WhatsApp多开": {
     "category": "社交",
-    "summary": "WhatsApp 多开版本，可在同一台设备登录多个 WhatsApp 账号。",
+    "summary": "WhatsApp 的多开版本，可在同一设备运行多个 WhatsApp 账号，消息独立推送。",
     "features": [
-      "多开分身",
-      "多账号",
-      "消息收发"
+      "多账号同时在线",
+      "消息独立推送",
+      "无需切换登录"
     ],
-    "suitable": "需要多账号的用户",
+    "suitable": "WhatsApp 多账号用户",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "第三方多开与插件存在账号风控风险，风险自负。",
     "minOS": "15.5",
     "minOSSource": "appstore"
   },
   "MultiWin": {
-    "category": "系统",
-    "summary": "MultiWin 是多窗口/分屏工具，可在 iOS 上实现多个窗口同时显示。",
+    "category": "工具",
+    "summary": "MultiWin 是多窗口/分屏工具，可在巨魔环境下创建多个可拖动窗口同屏使用。",
     "features": [
-      "多窗口与分屏",
-      "多任务处理",
-      "系统辅助"
+      "多窗口拖动",
+      "窗口层叠管理",
+      "巨魔环境"
     ],
-    "suitable": "需要多任务的用户",
+    "suitable": "多任务用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "17.0",
@@ -887,27 +892,27 @@
   },
   "淘宝": {
     "category": "购物",
-    "summary": "淘宝是阿里巴巴旗下的综合电商平台，提供商品购买、店铺浏览与订单管理。",
+    "summary": "淘宝是阿里巴巴旗下综合电商平台，商品品类齐全，直播带货与个性化推荐丰富，天猫旗舰店体系完善。",
     "features": [
-      "海量商品",
-      "购物车与订单",
-      "直播与优惠活动"
+      "海量商品与店铺",
+      "直播购物与比价",
+      "多场景生活服务"
     ],
-    "suitable": "网购用户",
+    "suitable": "日常网购用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "Filza": {
-    "category": "文件",
-    "summary": "Filza 是 iOS 文件管理器，可浏览与编辑文件系统、解压文件、管理应用与安装包（需越狱或 TrollStore 环境）。",
+    "category": "工具",
+    "summary": "Filza 是 iOS 端最强文件管理器之一，可浏览全盘文件与目录，支持压缩解压、属性修改、插件包安装等系统级操作，越狱/巨魔环境必备。",
     "features": [
-      "文件系统浏览与管理",
-      "编辑、解压与权限操作",
-      "应用/IPA 管理"
+      "全盘文件浏览",
+      "压缩解压与权限修改",
+      "deb/插件包安装"
     ],
-    "suitable": "越狱/TrollStore 用户",
+    "suitable": "需要文件管理能力的玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -916,41 +921,42 @@
   },
   "LingDongGG": {
     "category": "工具",
-    "summary": "灵动 GG 是游戏修改/辅助工具（GG 修改器类），支持内存搜索与脚本。",
+    "summary": "灵动 GG 是游戏修改/辅助工具（GG 修改器体系），用于单机游戏内存数值修改（请仅用于单机合法用途）。",
     "features": [
-      "游戏修改",
-      "内存搜索",
-      "脚本支持"
+      "内存搜索修改",
+      "数值锁定",
+      "单机游戏修改"
     ],
-    "suitable": "游戏修改用户",
+    "suitable": "单机游戏修改玩家",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "仅限单机游戏合法用途，联网游戏作弊可能导致封号。",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "TrollOpen": {
-    "category": "越狱",
-    "summary": "TrollStore 生态的辅助工具（文件/应用打开相关，具体以应用内说明为准）。",
+    "category": "工具",
+    "summary": "TrollStore 生态的辅助工具，提供应用快速打开/跳转能力（具体以应用内说明为准）。",
     "features": [
-      "TrollStore 辅助",
-      "应用/文件打开",
-      "以应用内说明为准"
+      "应用快速打开",
+      "Scheme 跳转",
+      "巨魔直装"
     ],
-    "suitable": "巨魔用户",
+    "suitable": "巨魔玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.6",
     "minOSSource": "ipa"
   },
   "图标库": {
-    "category": "系统",
-    "summary": "图标库应用，用于浏览、管理与替换应用图标（视环境支持）。",
+    "category": "工具",
+    "summary": "图标库应用，用于浏览、管理与替换应用图标资源。",
     "features": [
-      "图标浏览与管理",
+      "图标资源浏览",
       "图标替换",
-      "系统美化"
+      "桌面美化"
     ],
-    "suitable": "系统美化用户",
+    "suitable": "桌面美化用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -958,51 +964,52 @@
   },
   "H5GG": {
     "category": "工具",
-    "summary": "H5GG 是游戏修改/内存修改引擎，支持脚本与内存读写，常用于游戏辅助调试。",
+    "summary": "H5GG 是游戏修改/内存修改引擎，支持加载 JS 脚本修改游戏内存数值，常见于单机游戏数值修改（请仅用于单机合法用途）。",
     "features": [
-      "游戏内存修改",
-      "JavaScript 脚本",
-      "内存搜索"
+      "内存搜索修改",
+      "JS 脚本扩展",
+      "单机游戏数值修改"
     ],
-    "suitable": "游戏修改与调试用户",
+    "suitable": "单机游戏修改玩家",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "仅限单机游戏合法用途，联网游戏作弊可能导致封号。",
     "minOS": "12.0",
     "minOSSource": "ipa"
   },
   "WriteNowLite": {
-    "category": "效率",
-    "summary": "WriteNowLite 是文本写作/笔记工具，支持快速记录与编辑文字。",
+    "category": "工具",
+    "summary": "WriteNowLite 是文本写作/笔记应用，轻量编辑与草稿管理（具体以应用内说明为准）。",
     "features": [
-      "文本编辑",
-      "快速记录",
-      "简洁写作"
+      "文本写作",
+      "草稿管理",
+      "轻量编辑"
     ],
-    "suitable": "需要文字记录的用户",
+    "suitable": "写作笔记用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "剪切板CopyLog": {
     "category": "工具",
-    "summary": "CopyLog 剪贴板历史工具，记录复制过的文本并支持快速调用。",
+    "summary": "CopyLog 剪贴板历史工具，记录复制的内容历史，随时回溯粘贴。",
     "features": [
       "剪贴板历史记录",
-      "快速粘贴",
-      "记录管理"
+      "内容回溯粘贴",
+      "隐私提示"
     ],
-    "suitable": "需要剪贴板历史的用户",
+    "suitable": "剪贴板重度用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "Residue": {
     "category": "工具",
-    "summary": "残留文件清理工具，扫描并清理应用遗留数据。",
+    "summary": "残留文件清理工具，扫描并清理应用遗留数据与缓存。",
     "features": [
-      "残留数据扫描",
-      "清理与释放空间",
-      "以应用内说明为准"
+      "残留扫描",
+      "缓存清理",
+      "空间回收"
     ],
-    "suitable": "存储空间紧张的用户",
+    "suitable": "空间清理用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
@@ -1021,26 +1028,26 @@
     "minOSSource": "ipa"
   },
   "新文件管理Fila": {
-    "category": "文件",
-    "summary": "Fila 文件管理器（新版本），提供文件浏览、整理与传输功能。",
+    "category": "工具",
+    "summary": "Fila 文件管理器（新版本），提供文件浏览、压缩解压与传输分享能力。",
     "features": [
-      "文件浏览与管理",
-      "文件整理",
-      "新版本界面"
+      "文件浏览管理",
+      "压缩解压",
+      "文件分享"
     ],
-    "suitable": "需要文件管理的用户",
+    "suitable": "文件管理用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "蜂窝切换器": {
-    "category": "网络",
-    "summary": "蜂窝网络切换辅助工具，用于双卡/网络模式切换（以应用内说明为准）。",
+    "category": "工具",
+    "summary": "蜂窝网络切换辅助工具，用于双卡/网络模式快速切换，减少层层设置点按。",
     "features": [
-      "双卡/蜂窝切换",
-      "网络模式管理",
-      "系统辅助"
+      "双卡快速切换",
+      "网络模式切换",
+      "一键操作"
     ],
     "suitable": "双卡用户",
     "aiGenerated": true,
@@ -1049,14 +1056,14 @@
     "minOSSource": "ipa"
   },
   "DarkSpeed": {
-    "category": "系统",
-    "summary": "DarkSpeed 是系统加速/动效与性能调节工具（以应用内说明为准）。",
+    "category": "工具",
+    "summary": "DarkSpeed 是系统加速/动效与性能调节工具，优化动画与运行速度（具体以应用内说明为准）。",
     "features": [
-      "系统加速",
-      "动效调节",
-      "性能优化"
+      "动效优化",
+      "性能调节",
+      "以应用内说明为准"
     ],
-    "suitable": "性能优化用户",
+    "suitable": "系统性能玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
@@ -1064,14 +1071,14 @@
     "system": "iOS 16 / iOS 17.0–18.6"
   },
   "CarWall": {
-    "category": "系统",
-    "summary": "车载壁纸/CarPlay 壁纸相关工具（具体功能以应用内说明为准）。",
+    "category": "工具",
+    "summary": "车载壁纸/CarPlay 壁纸工具，自定义车机屏幕壁纸与背景（具体以应用内说明为准）。",
     "features": [
-      "车载壁纸",
-      "CarPlay 场景",
+      "CarPlay 壁纸自定义",
+      "背景更换",
       "以应用内说明为准"
     ],
-    "suitable": "车载用户",
+    "suitable": "CarPlay 美化用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -1080,12 +1087,13 @@
   },
   "Tonedit": {
     "category": "工具",
-    "summary": "Tonedit 是编辑类工具（具体功能以应用内说明为准）。",
+    "summary": "音频编辑类工具，用于裁剪音频、制作铃声素材（具体以应用内说明为准）。",
     "features": [
-      "编辑工具",
-      "以应用内说明为准"
+      "音频裁剪",
+      "铃声素材制作",
+      "本地编辑"
     ],
-    "suitable": "工具用户",
+    "suitable": "音频编辑用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -1093,29 +1101,30 @@
     "system": "iOS 17.0–18.7"
   },
   "Fontfix": {
-    "category": "系统",
-    "summary": "Fontfix 用于修复/替换系统字体显示问题（越狱/巨魔环境）。",
+    "category": "工具",
+    "summary": "Fontfix 用于修复/替换系统字体显示，解决字体异常或更换字体风格（操作前请备份）。",
     "features": [
-      "字体修复",
-      "字体管理",
-      "系统工具"
+      "字体替换修复",
+      "字体风格更换",
+      "操作前备份"
     ],
-    "suitable": "系统美化用户",
+    "suitable": "字体美化用户",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "替换系统字体有异常风险，操作前务必备份，风险自负。",
     "minOS": "15.0",
     "minOSSource": "ipa",
     "system": "iOS 17.0–18.7"
   },
   "Fastclean": {
     "category": "工具",
-    "summary": "Fastclean 是系统清理工具，可清理缓存、垃圾文件与残留数据。",
+    "summary": "Fastclean 是系统清理工具，可清理缓存、临时文件与无用数据，提升可用空间。",
     "features": [
-      "缓存与垃圾清理",
-      "残留扫描",
-      "释放存储空间"
+      "缓存清理",
+      "临时文件删除",
+      "空间释放"
     ],
-    "suitable": "存储空间紧张的用户",
+    "suitable": "空间清理用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -1123,28 +1132,28 @@
     "system": "iOS 17.0–18.7"
   },
   "宝宝巴士": {
-    "category": "学习",
-    "summary": "宝宝巴士是儿童启蒙教育应用，提供儿歌、动画与益智互动内容。",
+    "category": "生活",
+    "summary": "宝宝巴士是儿童启蒙教育应用，提供儿歌、动画、互动游戏等内容，按年龄分段设计，家长中心可控时长。",
     "features": [
-      "儿童儿歌与动画",
-      "启蒙益智游戏",
-      "亲子内容"
+      "分龄启蒙内容",
+      "儿歌动画互动游戏",
+      "家长控制时长"
     ],
-    "suitable": "幼儿家长",
+    "suitable": "3-8 岁儿童家长",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "13.0",
     "minOSSource": "ipa"
   },
   "TrollInstallerDark": {
-    "category": "越狱",
-    "summary": "TrollStore 安装器变体（Dark 版），用于特定系统版本安装巨魔。",
+    "category": "工具",
+    "summary": "TrollStore 安装器变体（Dark 版本标注），用于在支持的系统版本安装 TrollStore（通道差异以应用内说明为准）。",
     "features": [
-      "安装 TrollStore",
-      "特定版本适配",
-      "巨魔安装工具"
+      "TrollStore 安装器",
+      "Dark 变体通道",
+      "官方发布"
     ],
-    "suitable": "巨魔用户",
+    "suitable": "首次安装巨魔的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
@@ -1152,14 +1161,14 @@
     "system": "iOS 15.7"
   },
   "FilzaJailed": {
-    "category": "文件",
-    "summary": "Filza 的免越狱版本（FilzaJailed），通过 TrollStore 安装，可访问应用沙盒与部分系统目录。",
+    "category": "工具",
+    "summary": "Filza 的免越狱版本（Filza Jailed），在未越狱沙盒内提供文件浏览与常用文件操作能力，部分系统目录受限。",
     "features": [
       "免越狱文件管理",
-      "应用沙盒访问",
-      "文件编辑与解压"
+      "浏览 App 沙盒与文档",
+      "压缩解压支持"
     ],
-    "suitable": "TrollStore 用户",
+    "suitable": "未越狱设备文件管理",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "7.0",
@@ -1180,56 +1189,56 @@
     "minOSSource": "ipa"
   },
   "TrollAgent": {
-    "category": "越狱",
-    "summary": "TrollAgent 是 TrollStore 生态的辅助/代理工具（具体功能以应用内说明为准）。",
+    "category": "工具",
+    "summary": "TrollAgent 是 TrollStore 相关辅助工具，提供巨魔环境管理能力（具体功能以应用内说明为准）。",
     "features": [
-      "TrollStore 辅助",
-      "后台代理",
+      "巨魔环境辅助",
+      "应用管理",
       "以应用内说明为准"
     ],
-    "suitable": "巨魔用户",
+    "suitable": "巨魔玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "TrollHaper插件开发工具": {
-    "category": "越狱",
-    "summary": "TrollHaper 是面向巨魔环境的插件开发辅助工具。",
+    "category": "工具",
+    "summary": "TrollHaper 是面向巨魔环境的插件开发工具，帮助开发者编写、调试与分发 dylib 插件。",
     "features": [
-      "插件开发辅助",
-      "巨魔环境",
+      "插件开发调试",
+      "dylib 工程模板",
       "面向开发者"
     ],
-    "suitable": "插件开发者",
+    "suitable": "巨魔插件开发者",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "iOSspeed": {
-    "category": "系统",
-    "summary": "iOS 性能/速度调节工具，用于优化或加速系统动效（以应用内说明为准）。",
+    "category": "工具",
+    "summary": "iOS 性能/速度调节工具，用于优化或加速系统运行表现（具体以应用内说明为准）。",
     "features": [
-      "系统加速",
-      "动效调节",
-      "性能优化"
+      "性能调节",
+      "速度优化",
+      "以应用内说明为准"
     ],
-    "suitable": "性能优化用户",
+    "suitable": "系统性能玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
     "minOSSource": "ipa"
   },
   "QPEhelper": {
-    "category": "系统",
-    "summary": "QPE 模式辅助工具，用于双卡/蜂窝网络配置与切换（以应用内说明为准）。",
+    "category": "工具",
+    "summary": "QPE 模式辅助工具，用于 eSIM 双卡/蜂窝网络配置辅助（QPE 为 Q弹 eSIM 方案相关）。",
     "features": [
-      "QPE/双卡辅助",
-      "蜂窝配置",
-      "系统工具"
+      "eSIM 配置辅助",
+      "双卡管理",
+      "蜂窝设置"
     ],
-    "suitable": "双卡与网络折腾用户",
+    "suitable": "eSIM 双卡用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
@@ -1237,11 +1246,11 @@
   },
   "iGBA": {
     "category": "游戏",
-    "summary": "iGBA 是 Game Boy Advance 模拟器，可在 iPhone/iPad 上运行 GBA 游戏。",
+    "summary": "iGBA 是 Game Boy Advance 模拟器，运行 GBA ROM 游戏，支持触屏按键、手柄与加速功能。",
     "features": [
       "GBA 游戏模拟",
-      "存档与金手指",
-      "导入 ROM"
+      "手柄与触屏支持",
+      "即时存档"
     ],
     "suitable": "GBA 怀旧玩家",
     "aiGenerated": true,
@@ -1251,13 +1260,13 @@
   },
   "NiceCaller": {
     "category": "工具",
-    "summary": "NiceCaller 是来电识别与电话辅助工具，提供来电显示与拦截。",
+    "summary": "NiceCaller 是来电识别与电话辅助工具，识别骚扰/推销来电并显示号码信息（具体以应用内说明为准）。",
     "features": [
-      "来电识别",
-      "骚扰拦截",
-      "电话管理"
+      "来电号码识别",
+      "骚扰提示",
+      "号码标记"
     ],
-    "suitable": "电话较多或需拦截骚扰的用户",
+    "suitable": "来电识别需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
@@ -1265,13 +1274,13 @@
   },
   "Delta": {
     "category": "游戏",
-    "summary": "Delta 是 iOS 平台的游戏模拟器，支持 GBA、DS、SNES 等多种掌机/主机游戏。",
+    "summary": "Delta 是 iOS 平台的游戏模拟器前端，支持 GBA/NDS/N64 等多平台复古游戏 ROM，手柄与云存档支持完善。",
     "features": [
-      "多平台模拟器",
-      "手柄与存档支持",
-      "导入游戏 ROM"
+      "多平台复古游戏模拟",
+      "手柄与触屏按键",
+      "云存档与皮肤"
     ],
-    "suitable": "怀旧游戏玩家",
+    "suitable": "复古游戏玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
@@ -1279,27 +1288,27 @@
   },
   "RingTonesManager铃声助手": {
     "category": "工具",
-    "summary": "铃声助手：管理并设置自定义来电/提示铃声。",
+    "summary": "铃声助手：管理并设置自定义来电/提示铃声，导入本地音频生成铃声。",
     "features": [
-      "自定义铃声",
-      "铃声导入",
-      "铃声管理"
+      "铃声导入生成",
+      "来电短信铃声设置",
+      "免电脑"
     ],
-    "suitable": "需要自定义铃声的用户",
+    "suitable": "铃声自定义用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
     "minOSSource": "ipa"
   },
   "MuteOTA": {
-    "category": "系统",
-    "summary": "MuteOTA 用于屏蔽系统更新提醒与 OTA 更新。",
+    "category": "工具",
+    "summary": "MuteOTA 用于屏蔽系统更新提醒与小红点，保持系统版本稳定（巨魔/越狱用户建议安装）。",
     "features": [
-      "屏蔽更新提醒",
-      "禁用 OTA",
-      "保留当前系统"
+      "屏蔽系统更新",
+      "消除设置红点",
+      "巨魔环境适用"
     ],
-    "suitable": "想停留在当前系统的用户",
+    "suitable": "不想升级系统的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
@@ -1321,31 +1330,33 @@
     "minOSSource": "ipa"
   },
   "Asspp爱啪思道": {
-    "category": "系统",
-    "summary": "Asspp（爱啪思道）是 App Store 旧版本下载工具，可下载历史版本 IPA。",
+    "category": "工具",
+    "summary": "Asspp（爱啪思道）是 App Store 多账号管理工具，可同时管理多个 Apple ID，下载不同区域与历史版本的应用。",
     "features": [
-      "下载旧版 App",
-      "多区账号",
-      "版本管理"
+      "多 Apple ID 管理",
+      "历史版本下载",
+      "区域切换"
     ],
-    "suitable": "需要旧版应用的用户",
+    "suitable": "多区 Apple ID 用户",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "第三方多账号工具存在账号风险，风险自负。",
     "minOS": "17.0",
     "minOSSource": "ipa",
     "system": "iOS 17"
   },
   "全局高刷": {
-    "category": "系统",
-    "summary": "解锁/强制全局高刷新率工具（需设备屏幕支持，巨魔/越狱环境）。",
+    "category": "工具",
+    "summary": "解锁/强制全局高刷新率工具（需设备屏幕支持 ProMotion），让第三方应用也享受高刷体验。",
     "features": [
-      "全局高刷新率",
-      "刷新率解锁",
-      "系统调整"
+      "强制全局高刷",
+      "需硬件支持",
+      "系统级修改"
     ],
-    "suitable": "支持高刷设备的用户",
+    "suitable": "高刷新率需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "修改系统刷新率配置有异常风险，风险自负。",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
@@ -1369,25 +1380,25 @@
   },
   "DLiPA": {
     "category": "工具",
-    "summary": "IPA 下载/解析工具（具体以应用内说明为准）。",
+    "summary": "DLiPA 是 IPA 下载/解析工具，用于获取与解析 IPA 安装包信息（具体以应用内说明为准）。",
     "features": [
       "IPA 下载",
-      "链接解析",
-      "安装包管理"
+      "包信息解析",
+      "本地管理"
     ],
-    "suitable": "需要下载 IPA 的用户",
+    "suitable": "IPA 资源管理用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "13.0",
     "minOSSource": "ipa"
   },
   "AppRetro": {
-    "category": "系统",
-    "summary": "应用历史版本下载/降级工具（以应用内说明为准）。",
+    "category": "工具",
+    "summary": "AppRetro 是应用历史版本下载/降级工具，可获取应用旧版本 IPA 并安装（以应用内说明为准）。",
     "features": [
-      "下载旧版应用",
-      "版本管理",
-      "以应用内说明为准"
+      "历史版本获取",
+      "旧版 IPA 下载",
+      "降级安装"
     ],
     "suitable": "需要旧版应用的用户",
     "aiGenerated": true,
@@ -1397,13 +1408,13 @@
   },
   "CyMusic": {
     "category": "音乐",
-    "summary": "CyMusic 是第三方音乐播放/下载工具，支持搜索与播放网络音乐（以应用内实际功能为准）。",
+    "summary": "CyMusic 是第三方聚合音乐播放器，支持多音源自定义与歌单导入，界面简洁，本地播放能力完整。",
     "features": [
-      "音乐搜索与播放",
-      "歌单管理",
-      "第三方工具"
+      "多音源自定义",
+      "歌单与本地音乐管理",
+      "简洁无广告界面"
     ],
-    "suitable": "音乐播放用户",
+    "suitable": "喜欢聚合音源的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "13.4",
@@ -1411,13 +1422,13 @@
   },
   "读一刀": {
     "category": "阅读",
-    "summary": "读一刀是小说/网文阅读应用，提供多书源与阅读设置。",
+    "summary": "读一刀是小说/网文阅读应用，提供多书源与聚合搜索，界面简洁，支持本地导入与排版自定义。",
     "features": [
-      "小说阅读",
-      "书源切换",
-      "书架管理"
+      "多书源聚合搜索",
+      "本地 TXT 导入",
+      "排版自定义"
     ],
-    "suitable": "小说阅读用户",
+    "suitable": "网文阅读用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
@@ -1438,14 +1449,14 @@
     "minOSSource": "ipa"
   },
   "IconLib": {
-    "category": "系统",
-    "summary": "IconLib 是图标库/图标替换工具（越狱/巨魔环境）。",
+    "category": "工具",
+    "summary": "IconLib 是图标库/图标替换工具，浏览与管理自定义图标资源（具体以应用内说明为准）。",
     "features": [
-      "图标库管理",
-      "替换应用图标",
-      "系统美化"
+      "图标资源管理",
+      "图标替换",
+      "以应用内说明为准"
     ],
-    "suitable": "系统美化用户",
+    "suitable": "桌面美化用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -1453,53 +1464,54 @@
   },
   "SpeedGG": {
     "category": "工具",
-    "summary": "SpeedGG 是变速/加速类工具（游戏加速或系统加速，具体以应用内说明为准）。",
+    "summary": "SpeedGG 是变速/加速类工具（GG 体系），可调整应用运行速度，常用于单机游戏加速。",
     "features": [
-      "变速/加速",
-      "游戏或系统辅助",
-      "以应用内说明为准"
+      "运行速度调节",
+      "变速加速",
+      "单机用途"
     ],
-    "suitable": "需要变速/加速的用户",
+    "suitable": "单机游戏修改玩家",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "仅限单机游戏合法用途，联网游戏变速可能导致封号。",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "AppStore++": {
-    "category": "系统",
-    "summary": "AppStore++ 是越狱插件，可下载/安装 App Store 应用的旧版本。",
+    "category": "工具",
+    "summary": "AppStore++ 是越狱插件，可在 App Store 中下载应用的历史旧版本，配合巨魔/免签环境使用体验更佳。",
     "features": [
-      "应用降级",
-      "安装历史版本",
+      "App Store 内降级",
+      "历史版本任选",
       "越狱插件"
     ],
-    "suitable": "需要旧版应用的用户",
+    "suitable": "需要降级安装旧版应用的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "12.0",
     "minOSSource": "ipa"
   },
   "Loon": {
-    "category": "网络",
-    "summary": "Loon 是 iOS 网络代理工具，支持规则分流、插件与抓包。",
+    "category": "工具",
+    "summary": "Loon 是 iOS 网络代理工具，支持多种协议分流规则与脚本扩展，界面精致，功能与 Surge/Surge 体系相近。",
     "features": [
-      "代理与分流规则",
-      "插件与脚本",
-      "抓包调试"
+      "多协议代理分流",
+      "脚本与 MITM 扩展",
+      "规则订阅管理"
     ],
-    "suitable": "网络代理用户",
+    "suitable": "网络代理高级用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "DowngradeApp": {
-    "category": "系统",
-    "summary": "DowngradeApp 是应用版本降级工具，用于安装旧版 App。",
+    "category": "工具",
+    "summary": "DowngradeApp 是应用版本降级工具，帮助下载并安装应用的历史旧版本。",
     "features": [
-      "应用降级",
-      "历史版本安装",
-      "版本管理"
+      "应用版本降级",
+      "旧版下载",
+      "配合安装环境"
     ],
     "suitable": "需要旧版应用的用户",
     "aiGenerated": true,
@@ -1508,14 +1520,14 @@
     "minOSSource": "ipa"
   },
   "Quantumult": {
-    "category": "网络",
-    "summary": "Quantumult 是网络代理与调试工具，支持规则、抓包与多种协议。",
+    "category": "工具",
+    "summary": "Quantumult 是网络代理与调试工具，支持分流规则、测速与 HTTP 抓包调试（前代产品，现多为 Quantumult X）。",
     "features": [
-      "代理与规则",
-      "抓包调试",
-      "网络工具"
+      "分流规则配置",
+      "网络测速",
+      "HTTP 调试"
     ],
-    "suitable": "网络进阶用户",
+    "suitable": "网络调试用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "13.0",
@@ -1523,11 +1535,11 @@
   },
   "TheBall": {
     "category": "游戏",
-    "summary": "3D 弹球/球类休闲游戏，通过控制球体完成关卡（具体玩法以应用内为准）。",
+    "summary": "3D 弹球/球类休闲游戏，通过控制球体完成关卡挑战（具体玩法以应用内为准）。",
     "features": [
-      "3D 休闲玩法",
+      "3D 球体物理",
       "关卡挑战",
-      "触控操作"
+      "休闲玩法"
     ],
     "suitable": "休闲游戏玩家",
     "aiGenerated": true,
@@ -1536,14 +1548,14 @@
     "minOSSource": "ipa"
   },
   "WiFiList": {
-    "category": "网络",
-    "summary": "WiFiList 用于查看已保存的 WiFi 列表与信息（越狱/巨魔环境，具体以应用内为准）。",
+    "category": "工具",
+    "summary": "WiFiList 用于查看已保存的 Wi-Fi 网络信息与密码（需相应权限/环境支持）。",
     "features": [
-      "WiFi 列表查看",
-      "网络信息",
-      "系统工具"
+      "已保存 Wi-Fi 查看",
+      "网络信息展示",
+      "密码查看（需环境）"
     ],
-    "suitable": "网络管理用户",
+    "suitable": "Wi-Fi 信息查询用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -1551,13 +1563,13 @@
   },
   "TrollCarApp": {
     "category": "工具",
-    "summary": "TrollCarApp 是 CarPlay/车载相关的巨魔辅助工具（具体功能以应用内说明为准）。",
+    "summary": "TrollCarApp 是 CarPlay 场景增强工具，可将更多应用内容投到车机 CarPlay 使用（具体支持以应用内说明为准）。",
     "features": [
-      "CarPlay/车载相关",
-      "巨魔环境",
-      "以应用内说明为准"
+      "CarPlay 应用扩展",
+      "车机增强",
+      "巨魔直装"
     ],
-    "suitable": "车载折腾用户",
+    "suitable": "CarPlay 车主",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -1565,13 +1577,13 @@
   },
   "iOSCleanPro": {
     "category": "工具",
-    "summary": "iOSCleanPro 是系统清理/优化工具，用于清理缓存与垃圾文件。",
+    "summary": "iOSCleanPro 是系统清理/优化工具，清理缓存与垃圾数据，提供存储管理建议。",
     "features": [
-      "缓存清理",
-      "垃圾文件扫描",
-      "存储空间管理"
+      "系统清理",
+      "垃圾数据删除",
+      "存储管理"
     ],
-    "suitable": "存储空间紧张的用户",
+    "suitable": "空间清理用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
@@ -1579,27 +1591,28 @@
   },
   "ProcFlowGG": {
     "category": "工具",
-    "summary": "ProcFlowGG 是进程/内存类修改或分析工具（具体功能以应用内说明为准）。",
+    "summary": "ProcFlowGG 是进程/内存类修改工具（GG 体系），用于单机游戏数值修改与进程查看。",
     "features": [
-      "进程/内存工具",
-      "调试/修改",
-      "以应用内说明为准"
+      "进程查看",
+      "内存修改",
+      "单机用途"
     ],
-    "suitable": "调试与折腾用户",
+    "suitable": "单机游戏修改玩家",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "仅限单机游戏合法用途，联网游戏作弊可能导致封号。",
     "minOS": "14.0",
     "minOSSource": "ipa"
   },
   "分屏": {
-    "category": "系统",
-    "summary": "分屏/多窗口辅助工具，用于在同一屏幕同时显示多个应用。",
+    "category": "工具",
+    "summary": "分屏/多窗口辅助工具，用于在同一屏幕同时显示两个应用窗口（巨魔环境实现，具体以应用内说明为准）。",
     "features": [
-      "分屏与多窗口",
-      "多任务",
-      "系统辅助"
+      "双窗口同屏",
+      "窗口大小可调",
+      "巨魔环境"
     ],
-    "suitable": "需要分屏的用户",
+    "suitable": "多任务用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -1607,27 +1620,27 @@
   },
   "26BatteryStatus": {
     "category": "工具",
-    "summary": "电池状态显示/小组件工具，可在界面显示电量与充电信息。",
+    "summary": "电池状态显示/小组件工具，可在界面与桌面显示电量、充放电状态。",
     "features": [
-      "电池状态显示",
-      "小组件/悬浮窗",
-      "电量信息"
+      "电量状态显示",
+      "桌面小组件",
+      "充放电监控"
     ],
-    "suitable": "关注电量的用户",
+    "suitable": "电量信息需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
     "minOSSource": "ipa"
   },
   "FocusIcon": {
-    "category": "系统",
-    "summary": "FocusIcon 用于自定义专注模式/桌面图标外观（越狱/巨魔环境）。",
+    "category": "工具",
+    "summary": "FocusIcon 用于自定义专注模式/应用图标显示（具体以应用内说明为准）。",
     "features": [
-      "专注模式图标",
-      "图标自定义",
-      "系统美化"
+      "专注模式自定义",
+      "图标切换",
+      "以应用内说明为准"
     ],
-    "suitable": "系统美化用户",
+    "suitable": "图标自定义用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
@@ -1663,12 +1676,13 @@
   },
   "iBox": {
     "category": "工具",
-    "summary": "iBox 是应用盒子/工具类应用（具体功能以应用内说明为准）。",
+    "summary": "iBox 是应用盒子/工具类应用，聚合常用工具与功能入口（具体以应用内说明为准）。",
     "features": [
-      "应用/工具集合",
+      "工具盒子",
+      "功能聚合",
       "以应用内说明为准"
     ],
-    "suitable": "工具用户",
+    "suitable": "工具玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "11.0",
@@ -1676,41 +1690,41 @@
   },
   "Minecraft我的世界": {
     "category": "游戏",
-    "summary": "我的世界（Minecraft）是沙盒建造游戏，可探索、采集、合成与自由创造。",
+    "summary": "我的世界（Minecraft）是沙盒建造游戏，在方块世界中自由采集、建造与生存，支持多人联机与模组扩展。",
     "features": [
-      "沙盒建造与生存",
-      "多人联机",
-      "模组与地图"
+      "无限沙盒建造",
+      "生存/创造模式",
+      "多人联机与模组"
     ],
-    "suitable": "沙盒游戏爱好者",
+    "suitable": "沙盒建造游戏玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "TrollInstallerX": {
-    "category": "越狱",
-    "summary": "TrollStore 安装器的增强版本，适配更多 iOS 版本与设备。",
+    "category": "工具",
+    "summary": "TrollStore 安装器的增强版本（X），面向可利用版本提供更通用的巨魔安装通道（具体支持范围以发布页为准）。",
     "features": [
-      "安装 TrollStore",
-      "多系统版本适配",
-      "设备选择"
+      "TrollStore 安装器",
+      "增强通用通道",
+      "以发布页说明为准"
     ],
-    "suitable": "巨魔用户",
+    "suitable": "首次安装巨魔的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
     "minOSSource": "ipa"
   },
   "TrollFools": {
-    "category": "越狱",
-    "summary": "TrollFools 是巨魔环境的插件注入工具，可向已安装应用注入 dylib 插件。",
+    "category": "工具",
+    "summary": "TrollFools（巨魔注入器）是 TrollStore 生态的插件注入工具，可将 dylib/deb 插件注入任意已安装 App，实现去广告、功能增强等改造，操作图形化，注入可随时还原。",
     "features": [
-      "向应用注入 dylib",
-      "插件管理",
-      "TrollStore 环境"
+      "向任意 App 注入插件",
+      "图形化操作可还原",
+      "支持 dylib/deb"
     ],
-    "suitable": "巨魔插件用户",
+    "suitable": "想给应用加插件的玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
@@ -1730,42 +1744,42 @@
     "minOSSource": "ipa"
   },
   "全能签": {
-    "category": "签名",
-    "summary": "全能签是 iOS 签名工具，支持 IPA 重签、多证书管理与在线安装。",
+    "category": "工具",
+    "summary": "全能签是 iOS 签名工具，支持 IPA 自签、证书管理与设备安装，免电脑完成签名流程。",
     "features": [
-      "IPA 重签名",
-      "多证书管理",
-      "在线安装"
+      "IPA 自签安装",
+      "证书管理",
+      "免电脑操作"
     ],
-    "suitable": "自签与分发用户",
+    "suitable": "需要自行签名的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "13.0",
     "minOSSource": "ipa"
   },
   "轻松签": {
-    "category": "签名",
-    "summary": "轻松签是 iOS 签名工具，支持 IPA 签名、安装与多证书管理。",
+    "category": "工具",
+    "summary": "轻松签是 iOS 签名工具，支持 IPA 自签、证书管理与在线安装，界面友好操作简单。",
     "features": [
-      "IPA 签名安装",
-      "多证书管理",
-      "一键签名"
+      "IPA 自签安装",
+      "证书管理",
+      "免电脑操作"
     ],
-    "suitable": "自签用户",
+    "suitable": "需要自行签名的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "11.0",
     "minOSSource": "ipa"
   },
   "Feather": {
-    "category": "签名",
-    "summary": "Feather 是 iOS 侧载/签名工具，可导入证书对 IPA 签名并安装。",
+    "category": "工具",
+    "summary": "Feather 是 iOS 侧载/签名工具，支持 IPA 签名、证书管理与设备安装，开源免费。",
     "features": [
       "IPA 签名安装",
-      "证书导入",
-      "应用管理"
+      "开源免费",
+      "证书管理"
     ],
-    "suitable": "侧载与自签用户",
+    "suitable": "需要自行签名的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
@@ -1774,13 +1788,13 @@
   },
   "Fishing": {
     "category": "游戏",
-    "summary": "钓鱼主题休闲游戏，模拟垂钓与收集鱼类（以应用内玩法为准）。",
+    "summary": "钓鱼主题休闲游戏，模拟垂钓与收集鱼类，解锁图鉴与升级钓具（具体以应用内为准）。",
     "features": [
-      "钓鱼模拟",
-      "休闲收集",
-      "关卡挑战"
+      "拟真垂钓手感",
+      "鱼类图鉴收集",
+      "钓具升级"
     ],
-    "suitable": "休闲游戏玩家",
+    "suitable": "休闲钓鱼游戏玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -1788,27 +1802,27 @@
   },
   "哔哩哔哩": {
     "category": "视频",
-    "summary": "哔哩哔哩（B站）是视频弹幕社区，涵盖番剧、动画、游戏、知识、生活等多元内容。",
+    "summary": "哔哩哔哩（B站）是视频弹幕社区，涵盖番剧动画、游戏知识、生活科技等全品类内容，弹幕互动与 UP 主生态是核心特色。",
     "features": [
-      "番剧、国创与纪录片",
-      "UP 主视频与弹幕互动",
-      "直播与会员内容"
+      "番剧动画正版版权",
+      "弹幕互动社区",
+      "高清画质与离线缓存"
     ],
-    "suitable": "二次元与多元视频爱好者",
+    "suitable": "年轻内容消费者与二次元用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "12.0",
     "minOSSource": "ipa"
   },
   "高德地图": {
-    "category": "地图",
-    "summary": "高德地图是导航与出行服务应用，提供驾车、公交、步行路线规划与实时路况。",
+    "category": "出行小工具",
+    "summary": "高德地图是导航与出行服务应用，提供驾车、公交、骑行导航与实时路况，聚合打车与本地生活服务。",
     "features": [
-      "多方式路线导航",
-      "实时路况",
-      "地点搜索与周边"
+      "精准导航与路况",
+      "聚合打车",
+      "公交地铁实时信息"
     ],
-    "suitable": "日常出行用户",
+    "suitable": "日常出行导航用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "11.0",
@@ -1816,11 +1830,11 @@
   },
   "元书输入法": {
     "category": "输入法",
-    "summary": "元书输入法是中文输入法应用，提供拼音输入与个性化词库。",
+    "summary": "元书输入法是中文输入法应用，提供拼音输入与词库管理（具体特色功能以应用内说明为准）。",
     "features": [
-      "中文拼音输入",
-      "词库与联想",
-      "个性化设置"
+      "拼音输入",
+      "词库管理",
+      "界面自定义"
     ],
     "suitable": "中文输入用户",
     "aiGenerated": true,
@@ -1898,27 +1912,27 @@
   },
   "企业微信": {
     "category": "办公",
-    "summary": "企业微信是腾讯推出的企业沟通与办公平台，可与微信互通，支持客户联系、审批与会议。",
+    "summary": "企业微信是腾讯推出的企业沟通与办公平台，支持企业通讯录、审批汇报、日程会议与客户联系，与微信生态互通。",
     "features": [
-      "与微信客户互通",
-      "企业通讯录与审批",
-      "会议与文档协作"
+      "企业通讯录与组织架构",
+      "审批/汇报/打卡流程",
+      "与微信互联互通"
     ],
-    "suitable": "企业团队与对外沟通",
+    "suitable": "企业员工与管理者",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "TIM": {
-    "category": "社交",
-    "summary": "TIM 是腾讯面向办公场景推出的 QQ 版本，界面简洁，主打高效沟通与文档协作。",
+    "category": "办公",
+    "summary": "TIM 是腾讯面向办公场景推出的轻量通讯应用，在 QQ 基础上突出在线文档、日程与邮件协作，界面简洁无广告，适合工作沟通。",
     "features": [
-      "简洁的办公向聊天界面",
-      "文档与日程协作",
-      "与 QQ 账号互通"
+      "在线文档多人协作",
+      "日程与待办管理",
+      "继承 QQ 通讯能力无广告"
     ],
-    "suitable": "轻办公沟通场景",
+    "suitable": "适合用 QQ 体系做办公协作的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -1926,13 +1940,13 @@
   },
   "汽水音乐": {
     "category": "音乐",
-    "summary": "汽水音乐是字节跳动推出的音乐应用，主打年轻化曲库与个性化推荐。",
+    "summary": "汽水音乐是字节跳动推出的音乐应用，与抖音曲库打通，以「听感推荐」为核心，界面极简，适合刷到哪听到哪。",
     "features": [
-      "潮流曲库与推荐",
-      "短视频配乐",
-      "简洁播放体验"
+      "抖音热歌与推荐流",
+      "极简播放界面",
+      "听歌习惯智能推荐"
     ],
-    "suitable": "年轻音乐用户",
+    "suitable": "抖音重度用户与年轻听歌群体",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "13.0",
@@ -1940,13 +1954,13 @@
   },
   "Spotify": {
     "category": "音乐",
-    "summary": "Spotify 是全球流媒体音乐平台，支持海量歌曲、歌单与播客。",
+    "summary": "Spotify 是全球最大的流媒体音乐平台，曲库覆盖全球，Discover Weekly 等算法歌单推荐业界领先，播客内容丰富。",
     "features": [
-      "海量正版曲库",
-      "个性化歌单",
-      "播客与专辑"
+      "全球曲库与歌单算法",
+      "Discover Weekly 个性推荐",
+      "播客与离线下载"
     ],
-    "suitable": "流媒体听歌用户",
+    "suitable": "海外曲库需求的音乐用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -1954,25 +1968,25 @@
   },
   "Listenify": {
     "category": "音乐",
-    "summary": "Listenify 是第三方音乐播放/听歌应用，提供搜索与播放功能（以应用内实际功能为准）。",
+    "summary": "Listenify 是第三方音乐播放/听歌工具，支持多音源聚合与歌单管理（具体音源以应用内配置为准）。",
     "features": [
-      "音乐播放",
-      "搜索与歌单",
-      "第三方客户端"
+      "多音源聚合播放",
+      "歌单收藏管理",
+      "后台播放"
     ],
-    "suitable": "音乐用户",
+    "suitable": "第三方音乐播放器用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "音乐下载器和播放器": {
     "category": "音乐",
-    "summary": "音乐搜索下载与本地播放工具，可下载歌曲后离线播放。",
+    "summary": "音乐搜索下载与本地播放工具，可搜索歌曲下载到本地后用内置播放器管理播放，支持歌词与歌单。",
     "features": [
-      "在线搜索与下载",
-      "本地音乐播放",
-      "歌单管理"
+      "音乐搜索与下载",
+      "本地歌单管理",
+      "歌词显示"
     ],
-    "suitable": "需要离线听歌的用户",
+    "suitable": "需要下载管理本地音乐的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -1980,13 +1994,13 @@
   },
   "XPTV": {
     "category": "视频",
-    "summary": "XPTV 是 iOS 端 TV/IPTV 播放器，支持添加直播源与频道列表观看电视直播。",
+    "summary": "XPTV 是 iOS 端 TV/IPTV 播放器，支持直播源、点播源订阅与 WebDAV 挂载，界面简洁、源管理能力强。",
     "features": [
-      "IPTV 直播播放",
-      "自定义订阅源",
-      "频道列表管理"
+      "IPTV 直播源订阅",
+      "点播与 WebDAV 支持",
+      "多格式播放"
     ],
-    "suitable": "想看直播电视的用户",
+    "suitable": "IPTV 与网盘影音用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "17.0",
@@ -2008,13 +2022,13 @@
   },
   "VidHub": {
     "category": "视频",
-    "summary": "VidHub 是媒体库播放器，可连接网盘/WebDAV/Emby 等来源，刮削海报并播放视频。",
+    "summary": "VidHub 是媒体库播放器，可连接网盘与家庭 NAS，自动刮削海报墙整理影视库，播放能力覆盖主流格式。",
     "features": [
-      "连接网盘与媒体服务器",
-      "海报墙与刮削",
-      "多格式视频播放"
+      "网盘/NAS 媒体库",
+      "海报墙自动刮削",
+      "多格式硬解播放"
     ],
-    "suitable": "搭建私人媒体库的用户",
+    "suitable": "影视收藏与网盘观影用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
@@ -2022,13 +2036,13 @@
   },
   "Infuse": {
     "category": "视频",
-    "summary": "Infuse 是功能强大的视频播放器，支持多种格式、字幕与 NAS/网盘媒体库。",
+    "summary": "Infuse 是 iOS 端功能强大的视频播放器，支持 SMB/WebDAV/网盘直连与杜比视界、HDR 解码，海报墙媒体库体验出色。",
     "features": [
-      "多格式与 HDR 播放",
-      "自动刮削与海报墙",
-      "支持 NAS/WebDAV/网盘"
+      "杜比视界与 HDR 解码",
+      "网盘/SMB/WebDAV 直连",
+      "海报墙媒体库"
     ],
-    "suitable": "本地与网络视频播放用户",
+    "suitable": "本地高清影音收藏玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "18.0",
@@ -2064,12 +2078,13 @@
   },
   "tBox": {
     "category": "工具",
-    "summary": "tBox 是工具盒类应用（具体功能以应用内说明为准）。",
+    "summary": "tBox 是工具盒类应用，聚合常用工具与资源入口（具体以应用内说明为准）。",
     "features": [
-      "工具盒",
-      "以应用内说明为准"
+      "工具聚合",
+      "资源入口",
+      "巨魔环境"
     ],
-    "suitable": "工具用户",
+    "suitable": "巨魔玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "17.6",
@@ -2077,25 +2092,26 @@
   },
   "磁力宅播放器": {
     "category": "视频",
-    "summary": "磁力宅播放器用于播放磁力/网络影视资源，支持边下边播与投屏（具体功能以应用内说明为准）。",
+    "summary": "磁力宅播放器用于播放磁力/网络影视资源，支持磁力链接边下边播与本地视频管理（请遵守版权法规）。",
     "features": [
-      "磁力链接播放",
-      "网络视频播放",
-      "投屏与字幕"
+      "磁力链接边下边播",
+      "本地视频管理",
+      "硬解与字幕支持"
     ],
-    "suitable": "网络影视播放用户",
+    "suitable": "磁力资源播放用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "riskNote": "请遵守版权法规，仅用于合法授权内容。"
   },
   "SenPlayer": {
     "category": "视频",
-    "summary": "SenPlayer 是多媒体播放器，支持本地、网盘与媒体服务器视频播放。",
+    "summary": "SenPlayer 是 iOS 多媒体播放器，支持 WebDAV/SMB/云盘挂载与多种视频格式硬解，弹幕、字幕与画中画支持完善。",
     "features": [
-      "多格式播放",
-      "网盘/媒体服务器",
-      "字幕与播放设置"
+      "多协议挂载播放",
+      "弹幕与外挂字幕",
+      "画中画与后台播放"
     ],
-    "suitable": "视频播放用户",
+    "suitable": "网盘观影用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -2103,13 +2119,13 @@
   },
   "iPlayer": {
     "category": "视频",
-    "summary": "iPlayer 是 iOS 端视频播放器，支持本地与网络媒体播放。",
+    "summary": "iPlayer 是 iOS 端视频播放器，支持本地与网络视频播放，格式覆盖广，字幕与倍速功能完善。",
     "features": [
-      "本地/网络视频播放",
-      "多格式支持",
-      "播放列表"
+      "多格式视频播放",
+      "字幕与倍速",
+      "网络与本地资源"
     ],
-    "suitable": "视频播放用户",
+    "suitable": "本地视频播放用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16",
@@ -2131,13 +2147,13 @@
   },
   "番茄小说": {
     "category": "阅读",
-    "summary": "番茄小说是免费网络小说阅读应用，提供言情、都市、玄幻等海量书源。",
+    "summary": "番茄小说是字节旗下免费网文阅读应用，以「广告解锁免费读」为特色，正版网文量大，听书与个性化推荐完善。",
     "features": [
-      "免费小说书源",
-      "个性化推荐",
-      "离线下载与听书"
+      "海量免费正版网文",
+      "听书功能",
+      "个性化书城推荐"
     ],
-    "suitable": "小说阅读用户",
+    "suitable": "喜欢免费网文的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -2145,40 +2161,40 @@
   },
   "Yomu": {
     "category": "阅读",
-    "summary": "Yomu 是 iOS 漫画阅读器，支持本地或网络漫画文件阅读与书库管理。",
+    "summary": "Yomu 是 iOS 漫画阅读器，支持本地漫画压缩包与文件夹导入，双页/裁边/阅读方向等漫画细节设置完善。",
     "features": [
-      "漫画阅读",
-      "本地/网络导入",
-      "书库与阅读设置"
+      "本地漫画包导入",
+      "双页与裁边设置",
+      "阅读进度记忆"
     ],
-    "suitable": "漫画爱好者",
+    "suitable": "本地漫画收藏玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "万能签+【支持A12": {
-    "category": "签名",
-    "summary": "万能签+（支持 A12 设备）的签名工具，用于 IPA 重签与安装，名称被文件名截断。",
+    "category": "工具",
+    "summary": "万能签+（支持 A12 设备）的签名工具，支持 IPA 自签、重签与证书管理，兼容 arm64e 机型。",
     "features": [
-      "IPA 重签名",
-      "支持 A12 设备",
-      "证书/应用安装"
+      "IPA 自签重签",
+      "A12+ 设备支持",
+      "证书管理"
     ],
-    "suitable": "自签用户",
+    "suitable": "A12+ 设备签名用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "system": "iOS 14–15.4"
   },
   "轻松签+": {
-    "category": "签名",
-    "summary": "轻松签增强版，提供 IPA 重签、证书管理与安装功能。",
+    "category": "工具",
+    "summary": "轻松签增强版，提供 IPA 重签、证书管理与签名安装扩展能力。",
     "features": [
-      "IPA 签名",
+      "IPA 重签",
       "证书管理",
-      "安装应用"
+      "签名增强"
     ],
-    "suitable": "自签用户",
+    "suitable": "需要自行签名的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "11.0",
@@ -2197,27 +2213,28 @@
   },
   "Swiftgram": {
     "category": "社交",
-    "summary": "Swiftgram 是 Telegram 的第三方客户端，提供额外的隐私与自定义选项。",
+    "summary": "Swiftgram 是 Telegram 的第三方增强客户端，提供隐藏已读、消息防删、下载增强等实用扩展，同时保持官方界面风格。",
     "features": [
-      "Telegram 第三方客户端",
-      "隐私与界面自定义",
-      "支持多账号与话题"
+      "隐藏已读/在线状态",
+      "消息防删除保护",
+      "媒体批量下载"
     ],
-    "suitable": "Telegram 进阶用户",
+    "suitable": "Telegram 重度用户",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "第三方客户端存在账号限制风险，风险自负。",
     "minOS": "15.0",
     "minOSSource": "appstore"
   },
   "伪装计算机": {
-    "category": "系统",
-    "summary": "设备伪装/型号修改类工具，可修改设备标识以兼容特定功能（以应用内说明为准）。",
+    "category": "工具",
+    "summary": "设备伪装/型号修改类工具，可修改设备标识信息（用于特定场景的设备信息伪装，具体以应用内说明为准）。",
     "features": [
-      "修改设备标识",
-      "设备伪装",
-      "系统工具"
+      "设备标识修改",
+      "型号伪装",
+      "以应用内说明为准"
     ],
-    "suitable": "系统折腾用户",
+    "suitable": "设备信息测试用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -2225,13 +2242,13 @@
   },
   "WhatsApp": {
     "category": "社交",
-    "summary": "WhatsApp 是 Meta 旗下的即时通讯应用，支持文字、语音、视频通话与端到端加密。",
+    "summary": "WhatsApp 是 Meta 旗下的即时通讯应用，采用端到端加密，支持文字、语音通话与群组，是全球使用人数最多的通讯工具之一。",
     "features": [
-      "端到端加密消息",
-      "语音与视频通话",
-      "群组与状态"
+      "端到端加密通讯",
+      "语音视频通话与群组",
+      "跨平台同步"
     ],
-    "suitable": "国际沟通用户",
+    "suitable": "有海外通讯需求的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.5",
@@ -2253,11 +2270,11 @@
   },
   "Twitch": {
     "category": "视频",
-    "summary": "Twitch 是游戏直播平台，支持观看游戏直播、聊天互动与主播订阅。",
+    "summary": "Twitch 是亚马逊旗下的游戏直播平台，游戏电竞直播与主播社区全球领先，支持订阅、彩蛋互动与 clipped 短视频。",
     "features": [
-      "游戏与兴趣直播",
-      "实时聊天互动",
-      "订阅与频道"
+      "游戏电竞直播",
+      "订阅与主播互动",
+      " clips 短视频"
     ],
     "suitable": "游戏直播观众",
     "aiGenerated": true,
@@ -2281,13 +2298,13 @@
   },
   "Threads": {
     "category": "社交",
-    "summary": "Threads 是 Meta 推出的文字社交应用，与 Instagram 账号互通，主打轻量对话与动态分享。",
+    "summary": "Threads 是 Meta 推出的文字社交应用，与 Instagram 账号互通，主打轻量文字讨论流，对标 Twitter/X 的公共讨论场景。",
     "features": [
-      "文字动态与回复",
-      "与 Instagram 联动",
-      "兴趣社区"
+      "Instagram 账号直接登录",
+      "文字动态与回复串",
+      "与 IG 好友关系互通"
     ],
-    "suitable": "轻量社交用户",
+    "suitable": "喜欢文字讨论与观点交流的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.3",
@@ -2295,13 +2312,13 @@
   },
   "Discord": {
     "category": "社交",
-    "summary": "Discord 是面向社区的语音、文字与视频聊天平台，广泛用于游戏与兴趣社群。",
+    "summary": "Discord 是面向社区与游戏的语音、文字聊天平台，支持服务器分区、频道权限、语音房间与机器人集成，是游戏社群的事实标准。",
     "features": [
-      "语音频道与服务器",
-      "文字聊天与表情",
-      "屏幕共享与直播"
+      "服务器与频道体系",
+      "高质量语音房间",
+      "机器人与集成扩展"
     ],
-    "suitable": "游戏与兴趣社群用户",
+    "suitable": "游戏玩家与社群运营者",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
@@ -2309,13 +2326,13 @@
   },
   "ChatGPT": {
     "category": "AI",
-    "summary": "ChatGPT 是 OpenAI 的 AI 对话助手，支持问答、写作、翻译、图像与语音交互。",
+    "summary": "ChatGPT 是 OpenAI 的 AI 对话助手，支持多轮对话、写作、编程与图像理解，GPT 系列模型能力全面。",
     "features": [
-      "AI 对话与问答",
-      "写作、翻译与总结",
-      "图像与语音交互"
+      "多轮智能对话",
+      "写作/编程/翻译",
+      "图像与语音理解"
     ],
-    "suitable": "需要 AI 辅助的用户",
+    "suitable": "需要 AI 助手的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "18.0",
@@ -2323,13 +2340,13 @@
   },
   "DeepSeek": {
     "category": "AI",
-    "summary": "DeepSeek 是深度求索推出的 AI 助手，擅长中文问答、推理与代码。",
+    "summary": "DeepSeek 是深度求索推出的 AI 对话助手，国产大模型能力出众，数学与代码推理强，免费可用。",
     "features": [
-      "中文 AI 对话",
-      "深度推理",
-      "代码与写作辅助"
+      "深度推理能力",
+      "数学与代码强项",
+      "免费开放使用"
     ],
-    "suitable": "需要 AI 问答与推理的用户",
+    "suitable": "AI 对话与推理需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -2337,13 +2354,13 @@
   },
   "Gemini": {
     "category": "AI",
-    "summary": "Gemini 是 Google 推出的 AI 助手，支持多模态对话、问答与内容生成。",
+    "summary": "Gemini 是 Google 推出的 AI 助手，多模态理解能力强，与谷歌生态（搜索/Gmail/相册）深度整合。",
     "features": [
-      "AI 对话与问答",
       "多模态理解",
-      "写作与创作辅助"
+      "Google 生态整合",
+      "长文本与代码能力"
     ],
-    "suitable": "需要 AI 助手的用户",
+    "suitable": "谷歌生态用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "18.2",
@@ -2361,55 +2378,55 @@
   },
   "TrollGames": {
     "category": "游戏",
-    "summary": "TrollStore 环境下的游戏相关工具/合集（具体内容以应用内说明为准）。",
+    "summary": "TrollStore 环境下的游戏相关工具/合集，提供巨魔可直装的游戏资源或辅助（具体以应用内说明为准）。",
     "features": [
-      "游戏相关",
-      "巨魔环境",
+      "巨魔直装游戏",
+      "游戏工具合集",
       "以应用内说明为准"
     ],
-    "suitable": "巨魔游戏用户",
+    "suitable": "巨魔游戏玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "IPCCInstaller": {
-    "category": "网络",
-    "summary": "IPCC 运营商配置文件安装工具，用于导入自定义 IPCC。",
+    "category": "工具",
+    "summary": "IPCC 运营商配置文件安装工具，用于导入安装 IPCC 配置更新运营商设置。",
     "features": [
-      "安装 IPCC",
-      "运营商配置",
-      "网络优化"
+      "IPCC 导入安装",
+      "运营商配置更新",
+      "手机端直刷"
     ],
-    "suitable": "网络折腾用户",
+    "suitable": "运营商配置用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
     "minOSSource": "ipa"
   },
   "Santander": {
-    "category": "支付",
-    "summary": "Santander 是西班牙桑坦德银行的官方应用，支持账户查询、转账与银行卡管理。",
+    "category": "金融",
+    "summary": "Santander 是西班牙桑坦德银行的官方手机银行，支持账户查询、转账与卡管理（面向海外银行客户）。",
     "features": [
-      "账户查询",
-      "转账支付",
+      "账户余额与流水",
+      "转账与支付",
       "银行卡管理"
     ],
-    "suitable": "Santander 银行用户",
+    "suitable": "桑坦德银行客户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
     "minOSSource": "ipa"
   },
   "SuperIcons": {
-    "category": "系统",
-    "summary": "SuperIcons 用于自定义/美化应用图标（越狱/巨魔环境）。",
+    "category": "工具",
+    "summary": "SuperIcons 用于自定义/美化应用图标，替换桌面图标与名称，无需捷径自动化（巨魔/MDC 环境）。",
     "features": [
-      "自定义图标",
-      "图标主题",
-      "系统美化"
+      "应用图标替换",
+      "名称自定义",
+      "巨魔环境生效"
     ],
-    "suitable": "系统美化用户",
+    "suitable": "桌面美化用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
@@ -2428,28 +2445,29 @@
     "source": "ai-curated"
   },
   "RebootTools": {
-    "category": "系统",
-    "summary": "RebootTools 提供重启/关机/注销等系统电源操作（越狱/巨魔环境）。",
+    "category": "工具",
+    "summary": "RebootTools 提供重启/关机/安全模式等快捷操作入口，无需组合键即可执行。",
     "features": [
-      "重启/关机",
-      "注销系统",
-      "系统工具"
+      "快捷重启关机",
+      "安全模式入口",
+      "免组合键"
     ],
-    "suitable": "系统折腾用户",
+    "suitable": "系统维护用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "ResolutionSetter修改分辨率": {
-    "category": "系统",
-    "summary": "修改设备屏幕分辨率/渲染分辨率的工具（越狱/巨魔环境）。",
+    "category": "工具",
+    "summary": "修改设备屏幕分辨率/渲染分辨率的工具（越狱/巨魔环境，修改有显示异常风险，请先了解恢复方法）。",
     "features": [
-      "修改分辨率",
-      "显示参数调整",
-      "系统级工具"
+      "分辨率调整",
+      "渲染分辨率修改",
+      "需巨魔/越狱"
     ],
-    "suitable": "显示折腾用户",
+    "suitable": "屏幕参数玩家",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "修改分辨率可能导致显示异常，请先了解恢复方法，风险自负。",
     "minOS": "13.0",
     "minOSSource": "ipa"
   },
@@ -2468,70 +2486,70 @@
     "minOSSource": "ipa"
   },
   "TrollHelper64e": {
-    "category": "越狱",
-    "summary": "TrollHelper 的 64e 版本，用于特定设备/系统安装 TrollStore。",
+    "category": "工具",
+    "summary": "TrollHelper 的 64e（arm64e 设备）版本，为 A12 及以上机型提供 TrollStore 安装辅助通道。",
     "features": [
-      "TrollStore 安装辅助",
-      "特定设备适配",
-      "巨魔工具"
+      "arm64e 设备安装辅助",
+      "官方通道",
+      "配合 TrollStore 使用"
     ],
-    "suitable": "巨魔用户",
+    "suitable": "A12+ 设备安装巨魔",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "9.0",
     "minOSSource": "ipa"
   },
   "TrollHelper": {
-    "category": "越狱",
-    "summary": "TrollHelper 是 TrollStore 安装/辅助工具，帮助完成巨魔环境配置。",
+    "category": "工具",
+    "summary": "TrollHelper 是 TrollStore 官方安装辅助，在特定系统版本上通过系统 App 替换等方式安装 TrollStore。",
     "features": [
-      "TrollStore 安装辅助",
-      "环境配置",
-      "巨魔工具"
+      "官方安装辅助",
+      "特定版本通道",
+      "配合 TrollStore 使用"
     ],
-    "suitable": "巨魔用户",
+    "suitable": "首次安装巨魔的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "9.0",
     "minOSSource": "ipa"
   },
   "NSKSignInstall": {
-    "category": "签名",
-    "summary": "NSKSignInstall 是签名安装工具，用于重签并安装 IPA。",
+    "category": "工具",
+    "summary": "NSKSignInstall 是签名安装工具，支持 IPA 重签与设备安装（具体以应用内说明为准）。",
     "features": [
-      "IPA 签名",
-      "应用安装",
-      "证书配置"
+      "IPA 签名安装",
+      "重签支持",
+      "设备直装"
     ],
-    "suitable": "自签用户",
+    "suitable": "需要自行签名的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "ESign": {
-    "category": "签名",
-    "summary": "ESign（轻松签）是 iOS 签名与安装工具，可对 IPA 重签名并安装到设备。",
+    "category": "工具",
+    "summary": "ESign（轻松签）是 iOS 签名与安装工具，支持 IPA 自签、证书管理与在线安装，无需电脑即可完成应用签名。",
     "features": [
-      "IPA 重签名",
-      "证书与描述文件管理",
-      "在线安装"
+      "IPA 自签与安装",
+      "证书导入管理",
+      "免电脑签名"
     ],
-    "suitable": "自签用户",
+    "suitable": "需要自行签名的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "ESign+": {
-    "category": "签名",
-    "summary": "ESign 的增强版本，用于 IPA 重签名、证书管理与安装。",
+    "category": "工具",
+    "summary": "ESign 的增强版本，用于 IPA 重签、证书管理与签名安装，功能较原版更全。",
     "features": [
-      "IPA 重签名",
-      "证书管理",
-      "安装应用"
+      "IPA 重签",
+      "证书管理增强",
+      "签名安装一体"
     ],
-    "suitable": "自签用户",
+    "suitable": "需要自行签名的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "11.0",
@@ -2539,53 +2557,53 @@
   },
   "活字印刷免授权版": {
     "category": "工具",
-    "summary": "活字印刷免授权版是字体/文字排版相关工具（具体功能以应用内说明为准）。",
+    "summary": "活字印刷免授权版是字体/文字排版相关工具的免授权版本（第三方修改，请支持正版）。",
     "features": [
-      "字体/文字排版",
+      "字体排版工具",
       "免授权版本",
       "以应用内说明为准"
     ],
-    "suitable": "排版与字体用户",
+    "suitable": "字体排版用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "roothide": {
-    "category": "越狱",
-    "summary": "roothide 是 rootless 越狱相关组件/工具，用于无根越狱环境。",
+    "category": "工具",
+    "summary": "roothide 是 rootless 方式的越狱方案衍生版本，将越狱文件隐藏在系统分区中，隐蔽性更好，配套插件源生态独立。",
     "features": [
-      "无根越狱",
-      "越狱环境组件",
-      "rootless 适配"
+      "隐蔽性 rootless 越狱",
+      "独立插件源生态",
+      "支持较新系统版本"
     ],
-    "suitable": "越狱用户",
+    "suitable": "使用 roothide 越狱的用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "QUIC": {
-    "category": "网络",
-    "summary": "QUIC/HTTP3 相关网络工具，用于启用或测试 QUIC 协议（以应用内说明为准）。",
+    "category": "工具",
+    "summary": "QUIC/HTTP3 相关网络工具，用于测试或启用 QUIC 协议连接（具体以应用内说明为准）。",
     "features": [
       "QUIC 协议支持",
       "网络测试",
-      "系统级配置"
+      "以应用内说明为准"
     ],
-    "suitable": "网络技术用户",
+    "suitable": "网络协议爱好者",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "12.2",
     "minOSSource": "ipa"
   },
   "CellularInfo": {
-    "category": "网络",
-    "summary": "蜂窝网络信息查看工具，显示信号、运营商与网络制式等信息。",
+    "category": "工具",
+    "summary": "蜂窝网络信息查看工具，显示信号强度、运营商与网络类型等详细数据。",
     "features": [
-      "蜂窝信号信息",
-      "运营商/网络制式",
-      "网络状态查看"
+      "信号强度查看",
+      "运营商信息",
+      "网络类型显示"
     ],
-    "suitable": "网络信息查看用户",
+    "suitable": "信号排查用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "12.2",
@@ -2618,13 +2636,13 @@
   },
   "MiniWatts": {
     "category": "工具",
-    "summary": "MiniWatts 用于查看充电功率/瓦数等电池充电信息。",
+    "summary": "MiniWatts 用于查看充电功率/瓦时数据，实时监控充电速度与电池状态。",
     "features": [
-      "充电功率查看",
-      "电池状态",
-      "充电监测"
+      "充电功率实时显示",
+      "瓦时统计",
+      "充电速度监控"
     ],
-    "suitable": "关注充电功率的用户",
+    "suitable": "关注充电速度的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "17.0",
@@ -2632,13 +2650,13 @@
   },
   "AirBeep": {
     "category": "工具",
-    "summary": "AirBeep 是提示音/充电音效类工具（具体功能以应用内说明为准）。",
+    "summary": "AirBeep 是提示音/充电音效类工具，自定义充电动画音效等提示反馈（具体以应用内说明为准）。",
     "features": [
-      "系统提示音",
-      "音效自定义",
+      "自定义提示音",
+      "充电音效",
       "以应用内说明为准"
     ],
-    "suitable": "系统美化用户",
+    "suitable": "音效自定义用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "18.0",
@@ -2646,13 +2664,13 @@
   },
   "airbeep": {
     "category": "工具",
-    "summary": "AirBeep 是提示音/音效类工具（具体功能以应用内说明为准）。",
+    "summary": "AirBeep 是提示音/音效类工具，自定义系统提示音与充电音效。",
     "features": [
-      "系统提示音",
-      "音效自定义",
-      "以应用内说明为准"
+      "自定义提示音",
+      "音效替换",
+      "巨魔环境"
     ],
-    "suitable": "系统美化用户",
+    "suitable": "音效自定义用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "26.0",
@@ -2715,42 +2733,43 @@
     "minOSSource": "ipa"
   },
   "GestaltX": {
-    "category": "系统",
-    "summary": "GestaltX 用于修改设备 Gestalt 配置，调整设备识别信息（以应用内说明为准）。",
+    "category": "工具",
+    "summary": "GestaltX 用于修改设备 Gestalt 标识配置，解锁机型相关系统特性（修改有变砖风险，请先备份）。",
     "features": [
-      "Gestalt 配置修改",
-      "设备信息调整",
-      "系统工具"
+      "机型标识修改",
+      "解锁系统特性",
+      "配置备份"
     ],
-    "suitable": "系统折腾用户",
+    "suitable": "系统个性化玩家",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "修改 Gestalt 配置有变砖风险，操作前请备份，风险自负。",
     "minOS": "26.0",
     "minOSSource": "ipa"
   },
   "聊天记录迁移": {
     "category": "工具",
-    "summary": "聊天记录备份与迁移辅助工具，用于在设备间转移或备份聊天数据。",
+    "summary": "聊天记录备份与迁移辅助工具，用于在设备间迁移聊天数据（具体支持的应用以应用内说明为准）。",
     "features": [
       "聊天记录备份",
-      "跨设备迁移",
-      "操作前请自行保留原始数据"
+      "设备间迁移",
+      "数据导入导出"
     ],
-    "suitable": "更换设备的用户",
+    "suitable": "换机迁移用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "26.0",
     "minOSSource": "ipa"
   },
   "开幕Camlo动态壁纸": {
-    "category": "系统",
-    "summary": "动态壁纸应用（Camlo），提供动态/景深壁纸效果。",
+    "category": "工具",
+    "summary": "动态壁纸应用（Camlo），提供动态/景深壁纸资源与设置能力。",
     "features": [
-      "动态壁纸",
-      "壁纸设置",
-      "系统美化"
+      "动态壁纸资源",
+      "景深效果",
+      "壁纸设置"
     ],
-    "suitable": "个性化桌面用户",
+    "suitable": "壁纸美化用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "26.0",
@@ -2758,24 +2777,24 @@
   },
   "ALink": {
     "category": "工具",
-    "summary": "ALink 是链接与网盘资源处理工具，用于解析与打开分享链接。",
+    "summary": "ALink 是链接与网盘资源处理工具，用于解析/管理各类资源链接（具体以应用内说明为准）。",
     "features": [
       "链接解析",
-      "网盘资源",
-      "分享打开"
+      "网盘资源处理",
+      "分享管理"
     ],
-    "suitable": "网盘资源用户",
+    "suitable": "资源链接用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "ForceDuo": {
-    "category": "系统",
-    "summary": "ForceDuo 是分屏/多任务相关工具（以应用内说明为准）。",
+    "category": "工具",
+    "summary": "ForceDuo 是分屏/多任务相关工具，强制启用设备的双窗口能力（具体以应用内说明为准）。",
     "features": [
-      "分屏/多任务",
-      "系统辅助",
+      "强制双窗口",
+      "多任务增强",
       "以应用内说明为准"
     ],
     "suitable": "多任务用户",
@@ -2785,14 +2804,14 @@
     "minOSSource": "ipa"
   },
   "玻璃助手": {
-    "category": "系统",
-    "summary": "玻璃助手用于设置或增强 iOS 的液态玻璃（Liquid Glass）视觉风格（支持版本有限）。",
+    "category": "工具",
+    "summary": "玻璃助手用于设置或增强 iOS 的液态玻璃（Liquid Glass）视觉效果，可调节玻璃强度、透明度与开关状态。",
     "features": [
-      "Liquid Glass 效果",
-      "界面美化管理",
-      "系统自定义"
+      "液态玻璃效果调节",
+      "透明度与强度设置",
+      "系统视觉增强"
     ],
-    "suitable": "系统美化用户",
+    "suitable": "系统视觉美化用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "26.0",
@@ -2810,13 +2829,13 @@
   },
   "大侠立志传": {
     "category": "游戏",
-    "summary": "大侠立志传是像素风武侠角色扮演游戏，可在江湖中自由探索、结交与习武。",
+    "summary": "大侠立志传是像素风武侠角色扮演游戏，开放江湖中自由抉择门派、武学与人际关系，多结局剧情。",
     "features": [
-      "武侠开放世界",
-      "角色养成与选择",
-      "像素风 RPG"
+      "像素武侠开放江湖",
+      "门派武学自由搭配",
+      "多结局剧情"
     ],
-    "suitable": "武侠与像素 RPG 玩家",
+    "suitable": "武侠 RPG 玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -2824,13 +2843,13 @@
   },
   "讯飞输入法": {
     "category": "输入法",
-    "summary": "讯飞输入法以语音识别见长，支持方言识别、拼音与手写输入。",
+    "summary": "讯飞输入法以语音识别见长，支持方言识别与免打字语音输入，中文拼音输入与表情生态同样完善。",
     "features": [
-      "语音输入与方言识别",
-      "拼音/手写",
-      "词库与皮肤"
+      "语音识别业界领先",
+      "23 种方言识别",
+      "bubble 蜂巢输入"
     ],
-    "suitable": "偏好语音输入的用户",
+    "suitable": "语音输入重度用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -2838,11 +2857,11 @@
   },
   "樱花动漫": {
     "category": "视频",
-    "summary": "樱花动漫是动漫番剧观看应用，聚合动画番剧与剧场版内容。",
+    "summary": "樱花动漫是动漫番剧观看应用，聚合动画番剧与漫画资源，追番列表与更新提醒功能完善（内容来自网络聚合）。",
     "features": [
-      "动漫番剧播放",
-      "分类与连载更新",
-      "具体片源以应用内为准"
+      "动漫番剧聚合",
+      "追番与更新提醒",
+      "离线缓存"
     ],
     "suitable": "动漫爱好者",
     "aiGenerated": true,
@@ -2852,13 +2871,13 @@
   },
   "熊猫吃短信": {
     "category": "工具",
-    "summary": "熊猫吃短信是垃圾短信拦截工具，基于规则过滤骚扰与营销短信。",
+    "summary": "熊猫吃短信是垃圾短信拦截工具，基于本地规则模型过滤推广/诈骗短信，数据不上传云端。",
     "features": [
-      "垃圾短信过滤",
-      "自定义规则",
-      "拦截记录查看"
+      "本地短信过滤模型",
+      "数据不上传",
+      "分类统计"
     ],
-    "suitable": "受骚扰短信困扰的用户",
+    "suitable": "垃圾短信困扰用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "13.0",
@@ -2866,13 +2885,13 @@
   },
   "阿里巴巴": {
     "category": "购物",
-    "summary": "阿里巴巴是国内 B2B/批发采购平台（1688 类），可寻找货源与厂家。",
+    "summary": "阿里巴巴（1688）是国内 B2B 批发采购平台，汇聚源头工厂与批发商，进货、代发与产业带采购首选。",
     "features": [
-      "批发货源与厂家",
-      "商品询价与下单",
-      "交易保障"
+      "源头工厂批发价",
+      "一键铺货与代发",
+      "产业带货源"
     ],
-    "suitable": "小商家与采购用户",
+    "suitable": "电商卖家与批发采购用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -2889,14 +2908,14 @@
     "minOSSource": "ipa"
   },
   "Fila": {
-    "category": "文件",
-    "summary": "Fila 是第三方文件管理应用，提供文件浏览、整理与传输功能。",
+    "category": "工具",
+    "summary": "Fila 是第三方文件管理应用，提供文件浏览、压缩解压与传输能力（与 Filza 无关，为独立应用）。",
     "features": [
-      "文件浏览与管理",
-      "文件整理与传输",
-      "第三方文件管理器"
+      "文件浏览管理",
+      "压缩解压",
+      "文件传输分享"
     ],
-    "suitable": "需要文件管理的用户",
+    "suitable": "文件管理用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -2905,27 +2924,27 @@
   },
   "cymusic": {
     "category": "音乐",
-    "summary": "CyMusic 是第三方音乐播放/下载工具，支持搜索与播放网络音乐（以应用内实际功能为准）。",
+    "summary": "CyMusic 是第三方聚合音乐播放器，支持多音源自定义与歌单导入，界面简洁，本地播放能力完整。",
     "features": [
-      "音乐搜索与播放",
-      "歌单管理",
-      "第三方工具"
+      "多音源自定义",
+      "歌单与本地音乐管理",
+      "简洁无广告界面"
     ],
-    "suitable": "音乐播放用户",
+    "suitable": "喜欢聚合音源的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "13.4",
     "minOSSource": "ipa"
   },
   "黄柚水印": {
-    "category": "创作",
-    "summary": "黄柚水印是短视频去水印/加水印工具，用于处理视频水印与导出。",
+    "category": "工具",
+    "summary": "黄柚水印是短视频去水印/加水印工具，用于解析短视频无水印下载与批量添加自定义水印（请尊重原创版权）。",
     "features": [
-      "视频去水印",
-      "添加水印",
-      "批量处理（视版本）"
+      "短视频去水印解析",
+      "批量加水印",
+      "无水印下载"
     ],
-    "suitable": "短视频内容创作者",
+    "suitable": "短视频搬运与创作用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -2933,11 +2952,11 @@
   },
   "BatteryInfo": {
     "category": "工具",
-    "summary": "电池信息查看工具，可查看电池健康度、循环次数与温度等。",
+    "summary": "电池信息查看工具，可查看电池健康度、循环次数、设计与实际容量等详细数据（比系统设置更全面）。",
     "features": [
-      "电池健康信息",
-      "充电状态",
-      "电池数据查看"
+      "电池健康与循环次数",
+      "设计/实际容量对比",
+      "充电状态监控"
     ],
     "suitable": "关注电池健康的用户",
     "aiGenerated": true,
@@ -2947,13 +2966,13 @@
   },
   "网易云音乐": {
     "category": "音乐",
-    "summary": "网易云音乐是在线音乐播放应用，主打歌单、乐评与个性化推荐。",
+    "summary": "网易云音乐以歌单与乐评社区见长，个性化推荐准确，涵盖华语/日韩/欧美全品类曲库，另有播客与有声内容。",
     "features": [
-      "海量曲库与歌单",
-      "每日推荐",
-      "乐评与音乐社区"
+      "每日推荐与私人FM",
+      "乐评与歌单社区",
+      "播客与有声书"
     ],
-    "suitable": "音乐爱好者",
+    "suitable": "喜欢歌单推荐与音乐社区的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -2961,13 +2980,13 @@
   },
   "CarWithin": {
     "category": "工具",
-    "summary": "车载/CarPlay 场景辅助工具（具体功能以应用内说明为准）。",
+    "summary": "车载/CarPlay 场景辅助工具，扩展车机可用能力（具体功能以应用内说明为准）。",
     "features": [
-      "车载场景",
-      "CarPlay 辅助",
+      "CarPlay 增强",
+      "车机辅助",
       "以应用内说明为准"
     ],
-    "suitable": "车载用户",
+    "suitable": "CarPlay 车主",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
@@ -2989,41 +3008,41 @@
   },
   "今日头条": {
     "category": "资讯",
-    "summary": "今日头条是资讯与内容推荐应用，聚合新闻、视频与微头条。",
+    "summary": "今日头条是资讯与内容推荐应用，聚合新闻、图文与短视频，个性化推荐算法成熟，覆盖媒体、自媒体与问答内容。",
     "features": [
-      "个性化资讯推荐",
-      "热点与要闻",
-      "图文视频内容"
+      "个性化资讯推荐流",
+      "图文视频全覆盖",
+      "头条号创作者生态"
     ],
-    "suitable": "资讯阅读用户",
+    "suitable": "日常资讯阅读用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "剪映国外版": {
-    "category": "创作",
-    "summary": "剪映的海外版本（CapCut 系），提供视频剪辑、模板与特效。",
+    "category": "修图",
+    "summary": "剪映的海外版本（CapCut 体系），剪辑能力与国内版一致，模板曲库为海外内容，无国内水印限制。",
     "features": [
-      "视频剪辑",
-      "模板与特效",
-      "海外版本"
+      "CapCut 国际模板",
+      "智能字幕与特效",
+      "无国内平台水印"
     ],
-    "suitable": "海外或跨境创作者",
+    "suitable": "海外内容创作者",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "Shadowrocket": {
-    "category": "网络",
-    "summary": "Shadowrocket 是 iOS 网络代理工具，支持多种代理协议与分流规则。",
+    "category": "工具",
+    "summary": "Shadowrocket（小火箭）是 iOS 轻量网络代理工具，支持多协议、按规则分流与实时流量统计，配置订阅生态成熟。",
     "features": [
-      "多协议代理",
-      "规则分流",
-      "流量统计"
+      "多协议支持",
+      "规则分流与订阅",
+      "实时流量统计"
     ],
-    "suitable": "网络代理配置用户",
+    "suitable": "网络代理用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "12.0",
@@ -3057,13 +3076,13 @@
   },
   "快手极速版": {
     "category": "视频",
-    "summary": "快手极速版是快手的轻量版本，安装包更小，保留短视频浏览与基础互动功能。",
+    "summary": "快手极速版是快手的轻量版本，安装包更小、运行更流畅，同时提供金币任务体系（看视频赚金币提现）。",
     "features": [
-      "轻量安装包",
-      "短视频浏览",
-      "基础互动与任务"
+      "安装包小启动快",
+      "金币任务体系",
+      "核心短视频功能完整"
     ],
-    "suitable": "偏好轻量应用的用户",
+    "suitable": "低配设备与薅羊毛用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -3071,13 +3090,13 @@
   },
   "燃烧的蔬菜4": {
     "category": "游戏",
-    "summary": "燃烧的蔬菜4是休闲弹射塔防游戏，通过弹射蔬菜抵御敌人。",
+    "summary": "燃烧的蔬菜4是休闲弹射塔防游戏，通过弹射蔬菜抵御怪物进攻，关卡丰富、上手轻松。",
     "features": [
       "弹射塔防玩法",
-      "关卡挑战",
-      "休闲益智"
+      "多样蔬菜角色",
+      "关卡丰富"
     ],
-    "suitable": "休闲游戏玩家",
+    "suitable": "休闲塔防玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "8.0",
@@ -3085,42 +3104,42 @@
     "system": "iOS 6.0 / iOS 8.0"
   },
   "DumpDecrypter": {
-    "category": "越狱",
-    "summary": "DumpDecrypter 是应用砸壳/解密工具，用于导出已解密 IPA（需越狱环境）。",
+    "category": "工具",
+    "summary": "DumpDecrypter 是应用砸壳/解密工具，将加密 IPA 解密导出，供逆向研究或重签安装使用。",
     "features": [
-      "应用内存解密",
-      "导出脱壳 IPA",
-      "越狱环境"
+      "IPA 解密导出",
+      "支持本地应用选择",
+      "供研究分析"
     ],
-    "suitable": "逆向与备份用户",
+    "suitable": "应用逆向研究用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "FilzaSlop": {
-    "category": "文件",
-    "summary": "FilzaSlop 是 Filza 的衍生/移植版本，提供 iOS 文件管理与编辑能力。",
+    "category": "工具",
+    "summary": "FilzaSlop 是 Filza 的衍生版本，提供文件管理能力并附带社区增强改动（具体以应用内说明为准）。",
     "features": [
-      "文件浏览与管理",
-      "文件编辑/解压",
-      "TrollStore/越狱环境使用"
+      "文件全盘管理",
+      "社区增强功能",
+      "Filza 血统"
     ],
-    "suitable": "TrollStore 用户",
+    "suitable": "文件管理玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "7.0",
     "minOSSource": "ipa"
   },
   "Unsharp": {
-    "category": "创作",
-    "summary": "图片锐化/增强工具，用于提升照片清晰度。",
+    "category": "修图",
+    "summary": "图片锐化/增强工具，用于提升照片清晰度与细节表现，支持批量锐化与参数微调。",
     "features": [
-      "图片锐化",
-      "细节增强",
-      "参数调节"
+      "照片锐化增强",
+      "批量处理",
+      "参数可调"
     ],
-    "suitable": "图片处理用户",
+    "suitable": "照片清晰度优化用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
@@ -3128,13 +3147,13 @@
   },
   "狐猴浏览器": {
     "category": "工具",
-    "summary": "狐猴浏览器（Lemur Browser）支持 Chrome 扩展的移动浏览器。",
+    "summary": "狐猴浏览器（Lemur Browser）是支持 Chrome 扩展的 iOS 浏览器，可在移动端安装桌面级插件，适配油猴脚本。",
     "features": [
-      "支持浏览器扩展",
-      "多标签与隐私模式",
-      "下载管理"
+      "支持 Chrome 扩展",
+      "油猴脚本适配",
+      "多标签与暗色模式"
     ],
-    "suitable": "需要扩展的浏览器用户",
+    "suitable": "需要扩展能力的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -3152,11 +3171,11 @@
   },
   "TrollCM触摸轨迹": {
     "category": "工具",
-    "summary": "TrollCM 触摸轨迹功能，用于在屏幕上显示触控位置，便于录屏演示。",
+    "summary": "TrollCM 触摸轨迹功能，在屏幕上显示手指触摸轨迹，适合录屏演示与触控调试。",
     "features": [
-      "显示触摸轨迹",
-      "录屏演示辅助",
-      "巨魔环境"
+      "触摸轨迹可视化",
+      "录屏演示友好",
+      "巨魔直装"
     ],
     "suitable": "录屏演示用户",
     "aiGenerated": true,
@@ -3165,14 +3184,14 @@
     "minOSSource": "ipa"
   },
   "TrollLEDs": {
-    "category": "系统",
-    "summary": "TrollLEDs 用于控制设备 LED 指示灯（巨魔/越狱环境，以应用内说明为准）。",
+    "category": "工具",
+    "summary": "TrollLEDs 用于控制设备 LED 闪烁灯效，可自定义充电/通知灯颜色与模式（需设备带 LED 灯）。",
     "features": [
-      "LED 指示灯控制",
-      "系统调节",
-      "巨魔环境"
+      "LED 灯效自定义",
+      "充电/通知灯控制",
+      "巨魔直装"
     ],
-    "suitable": "折腾用户",
+    "suitable": "喜欢灯效自定义的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -3180,13 +3199,13 @@
   },
   "百度网盘": {
     "category": "工具",
-    "summary": "百度网盘是云存储应用，支持文件备份、分享与在线预览。",
+    "summary": "百度网盘是国内主流云存储服务，支持文件备份、在线预览与分享传输，空间大、资源生态丰富。",
     "features": [
-      "云端存储与备份",
-      "文件分享",
-      "在线预览与播放"
+      "大容量云存储",
+      "在线预览与解压",
+      "高速离线下载（会员）"
     ],
-    "suitable": "云存储与分享用户",
+    "suitable": "需要云备份与资料传输的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -3208,13 +3227,13 @@
   },
   "提取App": {
     "category": "工具",
-    "summary": "从设备或备份中提取已安装应用的 IPA 包。",
+    "summary": "从设备或备份中提取已安装应用的 IPA 安装包，导出后可重签或用 TrollStore 安装。",
     "features": [
-      "提取已安装应用",
-      "导出 IPA",
-      "备份辅助"
+      "已装应用导出 IPA",
+      "批量提取",
+      "配合重签/巨魔安装"
     ],
-    "suitable": "需要备份应用的用户",
+    "suitable": "IPA 提取需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "12.2",
@@ -3222,13 +3241,13 @@
   },
   "Doodle": {
     "category": "游戏",
-    "summary": "涂鸦/休闲类小游戏（具体玩法以应用内为准）。",
+    "summary": "涂鸦/休闲类小游戏，以手绘风格玩法为主（具体玩法以应用内为准）。",
     "features": [
+      "手绘风格",
       "休闲玩法",
-      "触控操作",
-      "以应用内为准"
+      "轻松上手"
     ],
-    "suitable": "休闲游戏玩家",
+    "suitable": "休闲小游戏玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
@@ -3236,13 +3255,13 @@
   },
   "Alook": {
     "category": "工具",
-    "summary": "Alook 是 iOS 浏览器，支持视频嗅探/悬浮播放、广告拦截与下载管理。",
+    "summary": "Alook 是 iOS 极简浏览器，无广告无新闻流，内置视频悬浮、翻译、二维码与文件管理器，正字号体验突出。",
     "features": [
-      "浏览器与广告拦截",
-      "视频嗅探/悬浮播放",
-      "下载与文件管理"
+      "无广告无推送",
+      "视频悬浮小窗",
+      "内置翻译与文件管理"
     ],
-    "suitable": "常用浏览器用户",
+    "suitable": "追求干净浏览体验的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "11.0",
@@ -3264,13 +3283,13 @@
   },
   "SimpleLive直播聚合": {
     "category": "视频",
-    "summary": "Simple Live 是直播聚合播放器，可在一个应用内切换多个直播平台。",
+    "summary": "Simple Live 是开源直播聚合播放器，一个应用同时观看斗鱼、虎牙、B站、抖音等平台直播，界面简洁无广告。",
     "features": [
       "多平台直播聚合",
-      "分类与搜索",
-      "弹幕与播放设置"
+      "开源无广告",
+      "关注主播跨平台管理"
     ],
-    "suitable": "集中看直播的用户",
+    "suitable": "多平台直播观众",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "13.0",
@@ -3278,25 +3297,25 @@
   },
   "蛋花小说": {
     "category": "阅读",
-    "summary": "蛋花小说是免费小说阅读应用，提供多题材网文书源。",
+    "summary": "蛋花小说是免费小说阅读应用，提供多题材网文与听书，以轻量流畅与任务福利为特色。",
     "features": [
-      "海量小说书源",
-      "阅读设置",
-      "离线缓存"
+      "免费网文书城",
+      "听书与离线",
+      "轻量流畅"
     ],
-    "suitable": "小说阅读用户",
+    "suitable": "免费小说读者",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "AppStorePlus": {
-    "category": "系统",
-    "summary": "应用版本降级工具，用于下载安装 App Store 历史版本。",
+    "category": "工具",
+    "summary": "应用版本降级工具，用于下载安装 App Store 应用的历史旧版本（通过目录接口获取版本列表）。",
     "features": [
-      "应用降级",
-      "历史版本",
-      "版本管理"
+      "历史版本下载",
+      "版本列表选择",
+      "配合巨魔安装"
     ],
     "suitable": "需要旧版应用的用户",
     "aiGenerated": true,
@@ -3305,14 +3324,14 @@
     "minOSSource": "ipa"
   },
   "AnimationSpeed": {
-    "category": "系统",
-    "summary": "调整系统动画速度的工具（越狱/巨魔环境），可加快界面过渡。",
+    "category": "工具",
+    "summary": "调整系统动画速度的工具（越狱/巨魔环境），可加快或减慢系统过渡动画，让设备手感更快。",
     "features": [
-      "动画速度调节",
-      "界面加速",
-      "系统工具"
+      "系统动画速度调节",
+      "全局生效",
+      "越狱/巨魔环境"
     ],
-    "suitable": "喜欢更快动画的用户",
+    "suitable": "追求系统手感的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "12.2",
@@ -3320,13 +3339,13 @@
   },
   "AudioRecorder": {
     "category": "工具",
-    "summary": "音频/通话录音工具，用于录制并保存音频文件。",
+    "summary": "AudioRecorder 是音频/通话录音工具，可录制通话与环境音频并按规则自动保存，越狱/巨魔环境下的老牌录音方案。",
     "features": [
-      "音频录制",
-      "录音文件管理",
-      "后台录音（视系统权限）"
+      "通话与环境录音",
+      "按规则自动保存",
+      "录音列表管理"
     ],
-    "suitable": "需要录音的用户",
+    "suitable": "需要录音能力的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -3347,27 +3366,28 @@
   },
   "iMemScan": {
     "category": "工具",
-    "summary": "iMemScan 是内存扫描/修改工具，用于搜索与修改进程内存数据。",
+    "summary": "iMemScan 是内存扫描/修改工具，用于单机游戏数值搜索修改（请仅用于单机合法用途）。",
     "features": [
       "内存扫描",
       "数值修改",
-      "调试辅助"
+      "单机用途"
     ],
-    "suitable": "逆向与调试用户",
+    "suitable": "单机游戏修改玩家",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "仅限单机游戏合法用途，联网游戏作弊可能导致封号。",
     "minOS": "13.0",
     "minOSSource": "ipa"
   },
   "TrollSIMSwitcher": {
-    "category": "系统",
-    "summary": "TrollSIMSwitcher 用于双卡/运营商切换辅助（巨魔环境）。",
+    "category": "工具",
+    "summary": "TrollSIMSwitcher 用于双卡设备快速切换 SIM 卡数据/语音配置，无需进设置层层点按。",
     "features": [
-      "双卡切换",
-      "运营商管理",
-      "巨魔环境"
+      "双卡快速切换",
+      "一键切数据卡",
+      "巨魔直装"
     ],
-    "suitable": "双卡用户",
+    "suitable": "双卡 iPhone 用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
@@ -3375,27 +3395,27 @@
   },
   "TrollVNC": {
     "category": "工具",
-    "summary": "TrollVNC 在设备上提供 VNC 远程桌面服务，便于远程操作（巨魔环境）。",
+    "summary": "TrollVNC 在设备上提供 VNC 远程桌面服务，可通过电脑远程查看与控制 iPhone 屏幕（巨魔环境，无需越狱）。",
     "features": [
-      "VNC 远程控制",
-      "屏幕共享",
-      "巨魔环境"
+      "设备远程桌面",
+      "电脑端查看与控制",
+      "免越狱常驻"
     ],
-    "suitable": "远程管理用户",
+    "suitable": "需要远程控制设备的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
     "minOSSource": "ipa"
   },
   "ProKnockout": {
-    "category": "创作",
-    "summary": "ProKnockout 是智能抠图与图片编辑工具，支持人像抠图、换背景与拼图。",
+    "category": "修图",
+    "summary": "ProKnockout 是智能抠图与图片合成应用，支持人像/物体一键抠图、背景替换与批量处理。",
     "features": [
-      "智能抠图",
-      "换背景与图片编辑",
-      "拼图与海报"
+      "一键智能抠图",
+      "背景替换合成",
+      "批量处理"
     ],
-    "suitable": "电商与设计用户",
+    "suitable": "抠图合成需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -3403,27 +3423,27 @@
   },
   "GTA：Vice": {
     "category": "游戏",
-    "summary": "侠盗猎车手：罪恶都市（GTA: Vice City）的移植/修改版本，开放世界动作冒险游戏。",
+    "summary": "侠盗猎车手：罪恶都市（GTA: Vice City）移植版，在开放都市中自由探索、驾驶与任务，复古 80 年代迈阿密风格。",
     "features": [
-      "开放世界与任务",
-      "驾驶与战斗",
-      "移植/修改版本"
+      "开放世界自由探索",
+      "经典剧情任务",
+      "载具与武器系统"
     ],
-    "suitable": "GTA 系列玩家",
+    "suitable": "开放世界游戏玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "CyanideX": {
-    "category": "越狱",
-    "summary": "Cyanide 的衍生版本（X），用于越狱/系统相关操作（以应用内说明为准）。",
+    "category": "工具",
+    "summary": "Cyanide 的衍生版本（X），面向越狱/巨魔环境的系统工具（具体功能以应用内说明为准）。",
     "features": [
-      "越狱相关",
-      "系统工具",
-      "衍生版本"
+      "系统级工具",
+      "Cyanide 衍生版",
+      "以应用内说明为准"
     ],
-    "suitable": "越狱用户",
+    "suitable": "高级玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "17.0",
@@ -3431,41 +3451,41 @@
   },
   "DJ多多": {
     "category": "音乐",
-    "summary": "DJ多多是车载 DJ 舞曲音乐播放应用，提供串烧、舞曲与电台内容。",
+    "summary": "DJ 多多是车载与广场舞场景的 DJ 舞曲音乐应用，聚合中文 DJ、动感车载音乐与串烧舞曲，支持离线缓存与车载模式。",
     "features": [
-      "DJ 舞曲与串烧",
-      "车载/蓝牙播放",
-      "离线下载"
+      "海量中文 DJ 舞曲",
+      "车载模式大按钮",
+      "离线缓存播放"
     ],
-    "suitable": "喜欢 DJ 舞曲的用户",
+    "suitable": "车载音乐与广场舞用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "LiveContainer+SideStore": {
-    "category": "系统",
-    "summary": "LiveContainer 与 SideStore 组合版本，结合免安装容器与侧载签名。",
+    "category": "工具",
+    "summary": "LiveContainer 与 SideStore 的组合安装包：LiveContainer 容器化运行多个 IPA（单容器多开），SideStore 提供免电脑自签侧载，两者配合实现无巨魔设备的侧载方案。",
     "features": [
-      "免安装运行 IPA",
-      "SideStore 侧载",
-      "多开与测试"
+      "容器化多开应用",
+      "免电脑自签侧载",
+      "组合安装一步到位"
     ],
-    "suitable": "侧载与多开用户",
+    "suitable": "非巨魔系统版本的侧载用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "mdc0": {
-    "category": "越狱",
-    "summary": "mdc0 基于 MacDirtyCow 漏洞的系统修改/越狱辅助工具。",
+    "category": "工具",
+    "summary": "mdc0 是 MacDirtyCow 漏洞的底层利用/测试工具，面向开发者验证 MDC 写入能力（工具性质，不面向普通用户）。",
     "features": [
-      "MacDirtyCow",
-      "系统修改辅助",
-      "特定系统版本"
+      "MDC 漏洞底层工具",
+      "开发者向",
+      "验证写入能力"
     ],
-    "suitable": "系统折腾用户",
+    "suitable": "漏洞研究者",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -3487,13 +3507,13 @@
   },
   "AlDente": {
     "category": "工具",
-    "summary": "AlDente 是电池充电限制与管理工具，用于设置充电上限保护电池。",
+    "summary": "AlDente 是电池充电限制与管理工具，可设置充电上限阈值，长期插电使用时保护电池健康（Mac 端同名工具的 iOS 移植思路）。",
     "features": [
-      "充电上限控制",
-      "电池健康保护",
-      "充电管理"
+      "充电上限阈值",
+      "过充保护",
+      "电池健康管理"
     ],
-    "suitable": "关注电池寿命的用户",
+    "suitable": "长期插电使用用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -3501,107 +3521,108 @@
   },
   "CopyLog": {
     "category": "工具",
-    "summary": "CopyLog 是剪贴板历史工具，可记录并快速调用复制过的文本。",
+    "summary": "CopyLog 是剪贴板历史工具，可记录复制的内容并随时调出粘贴（注意剪贴板隐私）。",
     "features": [
       "剪贴板历史",
-      "快速粘贴",
-      "记录管理"
+      "快速回溯粘贴",
+      "本地存储"
     ],
-    "suitable": "需要剪贴板历史的用户",
+    "suitable": "剪贴板重度用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "GestaltEdit": {
-    "category": "系统",
-    "summary": "修改 Gestalt 设备标识/系统配置的工具（越狱/巨魔环境）。",
+    "category": "工具",
+    "summary": "修改 Gestalt 设备标识/系统配置的工具，可伪造机型解锁系统特性（如灵动岛、连续互通），修改有风险。",
     "features": [
-      "修改设备标识",
-      "系统配置",
-      "越狱/巨魔工具"
+      "伪造机型标识",
+      "解锁隐藏特性",
+      "配置备份还原"
     ],
-    "suitable": "系统折腾用户",
+    "suitable": "系统个性化玩家",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "修改 Gestalt 配置有变砖风险，操作前请备份，风险自负。",
     "minOS": "27.0",
     "minOSSource": "ipa"
   },
   "mdcX": {
-    "category": "越狱",
-    "summary": "mdcX 是 MacDirtyCow 相关系统修改/越狱辅助工具。",
+    "category": "工具",
+    "summary": "mdcX 是 MacDirtyCow 相关利用工具（具体功能以应用内说明为准，面向高级玩家）。",
     "features": [
-      "MacDirtyCow",
-      "系统修改辅助",
-      "特定系统版本"
+      "MDC 相关工具",
+      "高级玩家向",
+      "以应用内说明为准"
     ],
-    "suitable": "系统折腾用户",
+    "suitable": "漏洞研究者",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.6",
     "minOSSource": "ipa"
   },
   "Repo4Tweak": {
-    "category": "越狱",
-    "summary": "越狱插件源/仓库管理工具，用于添加与管理软件源。",
+    "category": "工具",
+    "summary": "越狱插件源/仓库管理工具，用于添加与管理 tweak 源、浏览安装插件包。",
     "features": [
-      "软件源管理",
-      "插件仓库",
-      "越狱环境"
+      "插件源管理",
+      "插件浏览安装",
+      "源地址收藏"
     ],
-    "suitable": "越狱用户",
+    "suitable": "越狱插件用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "TrollAppDuplicator": {
-    "category": "系统",
-    "summary": "TrollAppDuplicator 用于克隆/多开已安装应用（巨魔环境）。",
+    "category": "工具",
+    "summary": "TrollAppDuplicator 用于复制/多开已安装应用，同一应用生成多个副本独立运行（数据互相隔离）。",
     "features": [
-      "应用多开",
-      "克隆已安装应用",
-      "巨魔环境"
+      "应用复制多开",
+      "数据隔离",
+      "巨魔直装"
     ],
-    "suitable": "需要多开的用户",
+    "suitable": "需要应用多开的用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "一键注销": {
-    "category": "系统",
-    "summary": "一键 Respring/注销工具，用于刷新桌面或使插件生效。",
+    "category": "工具",
+    "summary": "一键 Respring/注销工具，用于快速刷新系统界面（SpringBoard）。",
     "features": [
       "一键注销",
-      "刷新 SpringBoard",
-      "插件生效"
+      "快速刷新",
+      "轻量工具"
     ],
-    "suitable": "越狱/巨魔用户",
+    "suitable": "系统修改玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
     "minOSSource": "ipa"
   },
   "TrollInstallerMDC": {
-    "category": "越狱",
-    "summary": "基于 MacDirtyCow 漏洞的 TrollStore 安装器变体。",
+    "category": "工具",
+    "summary": "基于 MacDirtyCow 漏洞的 TrollStore 安装器，适用于 iOS 15.x-16.1.x 等 MDC 可利用版本。",
     "features": [
-      "MacDirtyCow 安装方式",
-      "安装 TrollStore",
-      "适配特定系统"
+      "MDC 漏洞通道安装",
+      "iOS 15.x-16.1.x",
+      "官方发布"
     ],
-    "suitable": "巨魔用户",
+    "suitable": "老系统安装巨魔",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "9.0",
     "minOSSource": "ipa"
   },
   "TrollStarTE": {
-    "category": "越狱",
-    "summary": "TrollStore 安装/辅助工具（StarTE 版本），具体以应用内说明为准。",
+    "category": "工具",
+    "summary": "TrollStar（TE 版）是状态栏增强工具，基于巨魔环境显示自定义状态栏内容与小组件信息。",
     "features": [
-      "TrollStore 辅助",
-      "安装/管理",
-      "特定版本"
+      "状态栏自定义",
+      "小组件信息显示",
+      "巨魔环境常驻"
     ],
-    "suitable": "巨魔用户",
+    "suitable": "状态栏美化玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
@@ -3609,27 +3630,28 @@
   },
   "一键修改": {
     "category": "工具",
-    "summary": "一键修改类辅助工具（游戏/参数修改，具体功能以应用内说明为准）。",
+    "summary": "一键修改类辅助工具（游戏/参数修改，具体以应用内说明为准，请仅用于单机合法用途）。",
     "features": [
-      "一键修改",
-      "参数/游戏辅助",
-      "以应用内说明为准"
+      "一键数值修改",
+      "辅助脚本",
+      "单机用途"
     ],
-    "suitable": "修改需求用户",
+    "suitable": "单机游戏修改玩家",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "仅限单机游戏合法用途，联网游戏作弊可能导致封号。",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "twoyi": {
     "category": "工具",
-    "summary": "TwoYi 是安卓容器/模拟器，可在支持的 iOS 环境运行 Android 应用（以应用内说明为准）。",
+    "summary": "TwoYi（两仪）是安卓容器/模拟器，可在部分机型上运行轻量 Android 环境（性能与兼容性有限）。",
     "features": [
-      "运行安卓应用",
-      "容器/模拟",
-      "需特定环境支持"
+      "运行轻量 Android",
+      "容器隔离",
+      "应用双开场景"
     ],
-    "suitable": "需要安卓应用的用户",
+    "suitable": "尝鲜安卓容器的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -3637,68 +3659,69 @@
   },
   "AI": {
     "category": "AI",
-    "summary": "名称为 AI 的应用，具体功能与模型来源以应用内说明为准。",
+    "summary": "名称为 AI 的应用，一般用于接入 AI 模型对话/绘图的壳应用（具体功能与模型来源以应用内说明为准）。",
     "features": [
-      "AI 相关能力",
-      "具体功能以应用内说明为准"
+      "AI 对话/绘图",
+      "具体模型以应用内为准",
+      "界面按应用配置"
     ],
-    "suitable": "对 AI 工具感兴趣的用户",
+    "suitable": "AI 工具尝鲜用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "TIM官替": {
-    "category": "社交",
-    "summary": "TIM 的官方替代/定制版本，提供即时通讯与办公协作功能，具体改动以来源说明为准。",
+    "category": "办公",
+    "summary": "TIM 的官方替代安装包（官替），功能与官方 TIM 一致，由社区从官方渠道提取重签，供 TrollStore 直接安装。",
     "features": [
-      "即时通讯与办公协作",
-      "基于 TIM",
-      "第三方修改版本"
+      "官方版本功能一致",
+      "TrollStore 直装免签",
+      "聊天/文档/日程完整可用"
     ],
-    "suitable": "需要 TIM 定制的用户",
+    "suitable": "使用 TrollStore 的办公用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "剪映国际版": {
-    "category": "创作",
-    "summary": "剪映的国际版本，提供视频剪辑、字幕与模板功能。",
+    "category": "修图",
+    "summary": "剪映的国际版本，提供视频剪辑、字幕与模板能力，模板与曲库面向海外平台（TikTok 体系）。",
     "features": [
-      "视频剪辑",
-      "字幕与特效",
-      "模板创作"
+      "TikTok 体系模板",
+      "剪辑字幕特效",
+      "多语言界面"
     ],
-    "suitable": "海外或跨境创作者",
+    "suitable": "TikTok 创作者",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "迅雷": {
-    "category": "工具",
-    "summary": "迅雷是下载工具，支持 HTTP/BT/磁力下载与云盘加速。",
+    "category": "下载",
+    "summary": "迅雷是老牌下载工具，支持磁力、BT、种子与 HTTP 高速下载，配合离线下载空间与云盘在线播放。",
     "features": [
-      "高速下载",
-      "BT/磁力任务",
-      "云盘与离线下载"
+      "磁力/BT 下载",
+      "离线下载空间",
+      "云盘在线播放"
     ],
-    "suitable": "下载资源用户",
+    "suitable": "有资源下载需求的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "AirTroller": {
-    "category": "越狱",
-    "summary": "AirTroller 是 iOS 越狱/漏洞相关工具（适配特定旧版本系统）。",
+    "category": "工具",
+    "summary": "AirTroller 是 AirDrop 隔空投送工具，可向附近设备批量投送图片/文件（恶搞场景请适度使用）。",
     "features": [
-      "越狱相关",
-      "漏洞利用",
-      "特定系统版本"
+      "AirDrop 批量投送",
+      "无需双方确认（老漏洞）",
+      "测试与恶搞场景"
     ],
-    "suitable": "越狱用户",
+    "suitable": "AirDrop 玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
@@ -3706,13 +3729,13 @@
   },
   "Grok": {
     "category": "AI",
-    "summary": "Grok 是 xAI 推出的 AI 助手，支持对话、实时信息与创意生成。",
+    "summary": "Grok 是 xAI 推出的 AI 助手，接入 X 平台实时信息流，回答风格直接，支持图像生成与理解。",
     "features": [
-      "AI 对话",
-      "实时信息检索",
-      "创作辅助"
+      "X 实时信息接入",
+      "图像生成理解",
+      "多轮对话推理"
     ],
-    "suitable": "需要 AI 助手的用户",
+    "suitable": "X 平台与 AI 用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "17",
@@ -3720,13 +3743,13 @@
   },
   "VidList": {
     "category": "视频",
-    "summary": "VidList 是视频列表播放应用，用于整理与播放影视资源列表。",
+    "summary": "VidList 是视频列表播放应用，用于整理与连续播放网盘或本地视频资源，支持批量列表管理与记忆播放进度。",
     "features": [
       "视频列表管理",
-      "影视资源播放",
-      "具体源以应用内说明为准"
+      "记忆播放进度",
+      "网盘/本地资源支持"
     ],
-    "suitable": "影视播放用户",
+    "suitable": "批量观影用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.8",
@@ -3761,14 +3784,14 @@
     "minOSSource": "ipa"
   },
   "CellularInfo蜂窝数据信息": {
-    "category": "网络",
-    "summary": "蜂窝数据信息查看工具，显示信号强度、运营商与网络制式等。",
+    "category": "工具",
+    "summary": "蜂窝数据信息查看工具，显示流量使用、信号强度与运营商数据。",
     "features": [
-      "蜂窝数据信息",
-      "信号与制式",
-      "网络状态查看"
+      "流量使用统计",
+      "信号强度",
+      "运营商信息"
     ],
-    "suitable": "网络信息查看用户",
+    "suitable": "流量监控用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "12.2",
@@ -3799,53 +3822,53 @@
   },
   "酷狗概念版": {
     "category": "音乐",
-    "summary": "酷狗概念版是酷狗音乐的轻量/概念版本，主打简洁播放与年轻化内容。",
+    "summary": "酷狗概念版是酷狗音乐的轻量版本，界面极简、去社交化，保留核心听歌与曲库能力，适合只想安静听歌的用户。",
     "features": [
-      "简洁音乐播放",
-      "海量曲库",
-      "年轻化推荐"
+      "极简界面无社交干扰",
+      "保留酷狗正版曲库",
+      "安装包与内存占用更小"
     ],
-    "suitable": "偏好轻量音乐应用的用户",
+    "suitable": "喜欢简洁听歌体验的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "9.0",
     "minOSSource": "ipa"
   },
   "JitterbugLite": {
-    "category": "越狱",
-    "summary": "JitterbugLite 是越狱/漏洞辅助工具（具体功能以应用内说明为准）。",
+    "category": "工具",
+    "summary": "JitterbugLite 是基于 WebKit 漏洞的免越狱调试/注入辅助工具（面向开发者，可配合 lldb 进行应用调试）。",
     "features": [
-      "越狱辅助",
-      "漏洞利用",
-      "以应用内说明为准"
+      "免越狱应用调试",
+      "开发者向工具",
+      "配合 lldb 使用"
     ],
-    "suitable": "越狱用户",
+    "suitable": "iOS 开发者",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
     "minOSSource": "ipa"
   },
   "CarMovie": {
-    "category": "视频",
-    "summary": "车载/车机场景视频播放工具，用于在 CarPlay 或车载屏幕播放视频。",
+    "category": "工具",
+    "summary": "车载/车机场景视频播放工具，用于在 CarPlay 或车载屏幕上播放视频（请停车时使用，行车安全第一）。",
     "features": [
-      "车载视频播放",
-      "适配车机/CarPlay",
-      "具体支持以应用内说明为准"
+      "车机视频播放",
+      "CarPlay 场景",
+      "行车中请勿观看"
     ],
-    "suitable": "车载娱乐用户",
+    "suitable": "车载观影用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "djay": {
     "category": "音乐",
-    "summary": "djay 是 Algoriddim 推出的 DJ 混音应用，支持搓盘、混音与播放列表。",
+    "summary": "djay 是 Algoriddim 推出的专业 DJ 混音应用，支持双转盘打碟、实时分离人声/鼓点/伴奏，可连接实体 DJ 控制器。",
     "features": [
-      "双唱盘混音",
-      "搓盘与效果器",
-      "流媒体曲库"
+      "Neural Mix 人声伴奏分离",
+      "双转盘实时混音",
+      "支持主流 DJ 控制器"
     ],
-    "suitable": "DJ 与音乐爱好者",
+    "suitable": "DJ 爱好者与电子音乐玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -3853,13 +3876,13 @@
   },
   "经纬有方": {
     "category": "工具",
-    "summary": "经纬有方是经纬度与坐标辅助工具，可用于查看坐标、定位与地图标记（以应用内说明为准）。",
+    "summary": "经纬有方是经纬度与坐标辅助工具，可用于查询坐标、格式转换与位置分享。",
     "features": [
-      "经纬度查看",
-      "坐标定位",
-      "地图标记"
+      "经纬度查询",
+      "坐标格式转换",
+      "位置分享"
     ],
-    "suitable": "需要坐标信息的用户",
+    "suitable": "户外与测绘爱好者",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -3867,25 +3890,25 @@
   },
   "BattLab": {
     "category": "工具",
-    "summary": "BattLab 是电池实验室/电池信息工具，用于查看电池状态与充电数据。",
+    "summary": "BattLab 是电池实验室/电池信息工具，查看电池健康数据与充电过程曲线（具体以应用内说明为准）。",
     "features": [
-      "电池健康与充电数据",
-      "电池测试",
-      "状态查看"
+      "电池健康数据",
+      "充电曲线",
+      "容量监控"
     ],
-    "suitable": "电池折腾用户",
+    "suitable": "关注电池健康的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
     "minOSSource": "ipa"
   },
   "SideInstaller": {
-    "category": "签名",
-    "summary": "SideInstaller 是侧载安装器，可在设备上安装已签名的 IPA 应用。",
+    "category": "工具",
+    "summary": "SideInstaller 是侧载安装器，用于在设备端安装 IPA（配合 SideStore/巨魔等环境使用）。",
     "features": [
-      "侧载安装",
-      "IPA 安装",
-      "签名管理"
+      "设备端 IPA 安装",
+      "侧载辅助",
+      "配合侧载环境"
     ],
     "suitable": "侧载用户",
     "aiGenerated": true,
@@ -3907,27 +3930,27 @@
   },
   "batteried": {
     "category": "工具",
-    "summary": "电池管理/充电提示工具，提供电池状态与充电相关信息。",
+    "summary": "电池管理/充电提示工具，提供电池状态与充电完成提醒（具体以应用内说明为准）。",
     "features": [
-      "电池状态",
-      "充电提示",
-      "电池管理"
+      "电池状态查看",
+      "充电完成提醒",
+      "电量监控"
     ],
-    "suitable": "关注电池的用户",
+    "suitable": "电池管理用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
     "minOSSource": "ipa"
   },
   "prefs": {
-    "category": "系统",
-    "summary": "偏好设置/插件配置管理工具（越狱/巨魔环境，以应用内说明为准）。",
+    "category": "工具",
+    "summary": "偏好设置/插件配置管理工具，集中管理越狱插件的配置项（越狱/巨魔环境）。",
     "features": [
-      "偏好设置管理",
-      "插件配置",
-      "系统工具"
+      "插件配置集中管理",
+      "偏好项编辑",
+      "越狱环境"
     ],
-    "suitable": "越狱/巨魔用户",
+    "suitable": "越狱插件用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.6",
@@ -3935,41 +3958,41 @@
   },
   "ClearResidue": {
     "category": "工具",
-    "summary": "ClearResidue 用于清理应用卸载后的残留文件与缓存（以应用内路径为准）。",
+    "summary": "ClearResidue 用于清理应用卸载后的残留文件与数据，释放存储空间（巨魔环境可访问更多目录）。",
     "features": [
-      "残留文件清理",
-      "缓存清理",
-      "释放存储空间"
+      "卸载残留清理",
+      "存储空间回收",
+      "扫描预览后删除"
     ],
-    "suitable": "存储空间紧张的用户",
+    "suitable": "空间清理用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "12.2",
     "minOSSource": "ipa"
   },
   "Derootifier转无根": {
-    "category": "越狱",
-    "summary": "将有根越狱插件转换为无根（rootless）环境可用的工具。",
+    "category": "工具",
+    "summary": "将有根越狱插件转换为无根（rootless）形式的工具，让老插件兼容 rootless/roothide 环境。",
     "features": [
-      "有根转无根",
-      "插件适配",
-      "越狱插件工具"
+      "有根插件转无根",
+      "兼容 rootless 环境",
+      "插件迁移必备"
     ],
-    "suitable": "无根越狱用户",
+    "suitable": "越狱插件迁移用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "ImmortalizerTS": {
-    "category": "系统",
-    "summary": "ImmortalizerTS 用于应用后台保活，让应用在后台持续运行（巨魔环境）。",
+    "category": "工具",
+    "summary": "ImmortalizerTS 用于应用后台常驻（保活）能力增强，让指定应用在后台不被系统杀死（巨魔环境）。",
     "features": [
-      "后台保活",
-      "应用常驻",
+      "应用后台保活",
+      "防止后台被杀",
       "巨魔环境"
     ],
-    "suitable": "需要后台运行的用户",
+    "suitable": "需要应用常驻后台的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "12.0",
@@ -3990,14 +4013,14 @@
     "minOSSource": "ipa"
   },
   "NoCameraSound": {
-    "category": "系统",
-    "summary": "关闭相机快门声的工具（越狱/巨魔环境，使用前请遵守当地法律法规）。",
+    "category": "工具",
+    "summary": "关闭相机快门声的工具（越狱/巨魔环境，使用前请了解当地法规——部分地区快门声为强制要求）。",
     "features": [
-      "关闭快门声",
-      "系统级开关",
-      "越狱/巨魔环境"
+      "关闭快门音",
+      "静音拍照",
+      "需巨魔/越狱环境"
     ],
-    "suitable": "越狱/巨魔用户",
+    "suitable": "静音拍照需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
@@ -4018,14 +4041,14 @@
     "minOSSource": "ipa"
   },
   "purekfd": {
-    "category": "越狱",
-    "summary": "purekfd 是基于 kfd 漏洞的越狱辅助工具，用于安装与管理插件。",
+    "category": "工具",
+    "summary": "PureKFD 是基于 KFD 漏洞的 iOS 系统定制工具，类似 Misaka 的 tweaks 管理器，支持主题、动画与系统行为修改。",
     "features": [
-      "kfd 漏洞利用",
-      "越狱辅助",
-      "包管理"
+      "KFD 漏洞定制",
+      "主题与动画 tweaks",
+      "免费开源"
     ],
-    "suitable": "越狱用户",
+    "suitable": "iOS 16.x-17.0 定制玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -4033,13 +4056,13 @@
   },
   "RingTonesManager": {
     "category": "工具",
-    "summary": "铃声管理工具，可导入、设置与管理自定义铃声。",
+    "summary": "铃声管理工具，可导入、设置与管理自定义来电/短信铃声。",
     "features": [
-      "自定义铃声",
-      "铃声导入",
-      "铃声管理"
+      "铃声导入设置",
+      "铃声库管理",
+      "免电脑操作"
     ],
-    "suitable": "需要自定义铃声的用户",
+    "suitable": "铃声自定义用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
@@ -4047,41 +4070,41 @@
   },
   "schemeshare": {
     "category": "工具",
-    "summary": "URL Scheme 查询/分享工具，用于查看应用的跳转链接。",
+    "summary": "URL Scheme 查询/分享工具，用于查询应用的 Scheme 与分享跳转链接。",
     "features": [
       "URL Scheme 查询",
-      "快捷指令联动",
-      "链接分享"
+      "跳转链接分享",
+      "应用入口聚合"
     ],
-    "suitable": "快捷指令与自动化用户",
+    "suitable": "效率工具玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
     "minOSSource": "ipa"
   },
   "RespringApp": {
-    "category": "系统",
-    "summary": "一键注销（Respring）工具，用于刷新桌面与 SpringBoard。",
+    "category": "工具",
+    "summary": "一键注销（Respring）工具，用于快速刷新系统界面（SpringBoard），修改配置后常用。",
     "features": [
-      "一键 Respring",
-      "刷新桌面",
-      "失效后恢复"
+      "一键注销刷新",
+      "调试必备",
+      "轻量工具"
     ],
-    "suitable": "越狱/巨魔用户",
+    "suitable": "系统修改玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
     "minOSSource": "ipa"
   },
   "org.resonance.store": {
-    "category": "系统",
-    "summary": "TrollApps 商店，TrollStore（巨魔）环境下安装与管理 IPA 的应用商店。",
+    "category": "工具",
+    "summary": "TrollApps 商店（bundleId: org.resonance.store），TrollStore 生态的第三方应用商店客户端，浏览与安装社区分发的巨魔应用。",
     "features": [
-      "应用安装",
-      "软件源管理",
-      "巨魔环境"
+      "巨魔应用商店",
+      "社区源浏览安装",
+      "开源客户端"
     ],
-    "suitable": "TrollStore 用户",
+    "suitable": "巨魔玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
@@ -4089,41 +4112,41 @@
   },
   "TrollClear": {
     "category": "工具",
-    "summary": "TrollClear 是 TrollStore 环境的清理工具，用于清理缓存与残留。",
+    "summary": "TrollClear 是 TrollStore 环境的清理工具，一键清理缓存与残留数据，释放存储空间。",
     "features": [
-      "TrollStore 环境清理",
-      "缓存/残留清理",
-      "释放空间"
+      "一键缓存清理",
+      "存储空间回收",
+      "巨魔直装"
     ],
-    "suitable": "TrollStore 用户",
+    "suitable": "空间清理需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "TrollMisaka": {
-    "category": "越狱",
-    "summary": "TrollMisaka 结合 Misaka 的系统修改/漏洞辅助工具（巨魔环境）。",
+    "category": "工具",
+    "summary": "TrollMisaka 结合 Misaka 与巨魔环境的定制工具，提供系统 tweaks 与巨魔安装辅助能力。",
     "features": [
-      "系统自定义辅助",
-      "Misaka 相关",
-      "巨魔环境"
+      "系统 tweaks",
+      "巨魔安装辅助",
+      "MDC/KFD 通道"
     ],
-    "suitable": "系统折腾用户",
+    "suitable": "系统定制玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
     "minOSSource": "ipa"
   },
   "TrollWatcherlite": {
-    "category": "系统",
-    "summary": "TrollWatcher Lite 是巨魔环境下的后台监控/守护工具（以应用内说明为准）。",
+    "category": "工具",
+    "summary": "TrollWatcher Lite 是巨魔环境监控工具的轻量版，查看设备基础运行状态。",
     "features": [
-      "后台守护",
-      "状态监控",
-      "TrollStore 环境"
+      "轻量系统监控",
+      "基础状态查看",
+      "巨魔直装"
     ],
-    "suitable": "巨魔用户",
+    "suitable": "设备状态查看用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -4155,13 +4178,13 @@
   },
   "XTools": {
     "category": "工具",
-    "summary": "XTools 是工具箱类应用（越狱/巨魔环境，具体功能以应用内说明为准）。",
+    "summary": "XTools 是工具箱类应用（越狱/巨魔环境），集系统信息查看、文件操作与常用调试能力于一体。",
     "features": [
-      "工具箱",
-      "系统辅助",
-      "以应用内说明为准"
+      "系统信息查看",
+      "文件与调试工具",
+      "工具箱合集"
     ],
-    "suitable": "越狱/巨魔用户",
+    "suitable": "巨魔/越狱高级玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
@@ -4178,28 +4201,28 @@
     "minOSSource": "ipa"
   },
   "EnableQUIC": {
-    "category": "网络",
-    "summary": "启用 HTTP/3（QUIC）协议的系统级开关工具（越狱/巨魔环境）。",
+    "category": "工具",
+    "summary": "启用 HTTP/3（QUIC）协议的系统增强工具，让支持 QUIC 的应用走更快的传输通道。",
     "features": [
-      "开启 QUIC/HTTP3",
-      "网络协议调整",
-      "系统级工具"
+      "启用 HTTP/3 QUIC",
+      "传输速度提升",
+      "系统级增强"
     ],
-    "suitable": "网络调试用户",
+    "suitable": "网络性能玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "12.2",
     "minOSSource": "ipa"
   },
   "巨魔分屏": {
-    "category": "系统",
-    "summary": "面向巨魔环境的分屏/多窗口工具，可在屏幕上同时运行多个应用。",
+    "category": "工具",
+    "summary": "面向巨魔环境的分屏/多窗口工具，可在屏幕上同时运行两个应用，窗口大小与位置可调。",
     "features": [
-      "分屏多任务",
-      "多窗口",
-      "巨魔环境"
+      "双应用同屏",
+      "窗口大小位置可调",
+      "TrollStore 直装"
     ],
-    "suitable": "需要分屏的用户",
+    "suitable": "多任务用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -4207,39 +4230,39 @@
   },
   "蓝牙开关": {
     "category": "工具",
-    "summary": "蓝牙快捷开关工具，用于一键开启或关闭蓝牙。",
+    "summary": "蓝牙快捷开关工具，用于一键开启或关闭蓝牙，减少设置层级点按。",
     "features": [
-      "一键开关蓝牙",
+      "蓝牙一键开关",
       "快捷操作",
-      "以系统权限为准"
+      "状态提示"
     ],
-    "suitable": "需要快速切换蓝牙的用户",
+    "suitable": "快捷开关需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
     "minOSSource": "ipa"
   },
   "脱壳降级工具": {
-    "category": "系统",
-    "summary": "应用脱壳与版本降级工具，用于导出 IPA 或安装旧版本（以应用内说明为准）。",
+    "category": "工具",
+    "summary": "应用脱壳与版本降级工具合集，用于导出 IPA 解密包与降级安装旧版应用（具体功能以应用内说明为准）。",
     "features": [
-      "应用脱壳",
-      "版本降级",
-      "以应用内说明为准"
+      "应用脱壳导出",
+      "旧版应用降级",
+      "工具合集"
     ],
-    "suitable": "应用备份与降级用户",
+    "suitable": "应用研究与降级用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "网络测速": {
     "category": "工具",
-    "summary": "网络测速工具，可测试当前网络的下载、上传速度与延迟。",
+    "summary": "网络测速工具，可测试当前网络的下载、上传速度与延迟，支持多服务器选择。",
     "features": [
       "下载/上传测速",
       "延迟与抖动",
-      "网络信息查看"
+      "多服务器节点"
     ],
-    "suitable": "检测网络质量的用户",
+    "suitable": "网络质量测试用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
@@ -4247,11 +4270,11 @@
     "category": "工具",
     "summary": "铃声管理工具，用于设置与导入自定义铃声。",
     "features": [
-      "自定义铃声",
-      "铃声管理",
-      "导入音频"
+      "铃声导入",
+      "铃声设置",
+      "本地管理"
     ],
-    "suitable": "需要自定义铃声的用户",
+    "suitable": "铃声自定义用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
@@ -4269,24 +4292,25 @@
   },
   "Bili": {
     "category": "视频",
-    "summary": "哔哩哔哩的第三方/国际版本客户端，用于浏览 B 站视频、番剧与弹幕内容。",
+    "summary": "哔哩哔哩的第三方/国际版本客户端，去除区域限制或提供增强功能，浏览 B 站内容更自由（第三方版本，稳定性以实际为准）。",
     "features": [
-      "视频与番剧浏览",
-      "弹幕与评论",
-      "第三方客户端"
+      "B 站内容完整浏览",
+      "去除部分区域限制",
+      "第三方增强功能"
     ],
-    "suitable": "哔哩哔哩用户",
+    "suitable": "需要增强版 B 站的用户",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "第三方客户端存在账号限制风险，风险自负。",
     "minOS": "11.0",
     "minOSSource": "ipa"
   },
   "小米计算器": {
-    "category": "效率",
-    "summary": "小米计算器是计算器工具，支持科学计算、汇率换算等（以应用内功能为准）。",
+    "category": "工具",
+    "summary": "小米计算器是计算器工具，支持科学计算、汇率与单位换算，界面简洁。",
     "features": [
-      "基础与科学计算",
-      "单位/汇率换算",
+      "科学计算",
+      "汇率/单位换算",
       "简洁界面"
     ],
     "suitable": "日常计算用户",
@@ -4297,13 +4321,13 @@
   },
   "应用锁": {
     "category": "工具",
-    "summary": "应用锁用于给应用加密码/面容保护，防止他人打开。",
+    "summary": "应用锁用于给应用加密码/面容保护，防止他人打开指定应用（巨魔环境系统级实现）。",
     "features": [
-      "应用加密",
-      "密码/面容解锁",
-      "隐私保护"
+      "应用加锁保护",
+      "面容/密码验证",
+      "巨魔环境"
     ],
-    "suitable": "注重隐私的用户",
+    "suitable": "隐私保护用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -4338,42 +4362,42 @@
     "minOSSource": "ipa"
   },
   "ProCCD": {
-    "category": "创作",
-    "summary": "ProCCD 是复古 CCD 相机风格拍照应用，提供胶片滤镜与复古氛围效果。",
+    "category": "修图",
+    "summary": "ProCCD 是复古 CCD 相机风格拍摄应用，模拟老式数码相机的色彩、噪点与界面，出片自带千禧年质感。",
     "features": [
-      "CCD 复古风格",
-      "胶片滤镜",
-      "氛围拍照"
+      "CCD 复古色彩模拟",
+      "复古 UI 取景器",
+      "直出无后期的年代感"
     ],
-    "suitable": "喜欢复古摄影的用户",
+    "suitable": "复古摄影爱好者",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "PoPo日记": {
-    "category": "效率",
-    "summary": "PoPo日记是私密日记/笔记应用，支持加密锁、分类与图文记录。",
+    "category": "生活",
+    "summary": "PoPo日记是私密日记/笔记应用，支持密码锁定、心情记录与多媒体内容，界面清新。",
     "features": [
-      "私密日记与笔记",
-      "密码/面容保护",
-      "图文记录与分类"
+      "私密密码日记",
+      "心情与多媒体记录",
+      "界面清新"
     ],
-    "suitable": "写日记与笔记的用户",
+    "suitable": "日记记录用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "天天计算器": {
-    "category": "效率",
-    "summary": "天天计算器是计算器应用，支持基础与科学计算、历史记录。",
+    "category": "工具",
+    "summary": "天天计算器是计算器应用，支持基础与科学计算、汇率换算（具体以应用内说明为准）。",
     "features": [
-      "基础/科学计算",
-      "计算历史",
-      "简洁界面"
+      "基础科学计算",
+      "汇率换算",
+      "历史记录"
     ],
-    "suitable": "日常计算用户",
+    "suitable": "日常计算需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -4395,27 +4419,27 @@
   },
   "拦截猫": {
     "category": "工具",
-    "summary": "拦截猫是电话/短信骚扰拦截工具，基于规则识别并拦截骚扰。",
+    "summary": "拦截猫是电话/短信骚扰拦截工具，基于规则库过滤骚扰电话与垃圾短信，规则可自定义。",
     "features": [
       "骚扰电话拦截",
-      "短信过滤",
-      "规则管理"
+      "垃圾短信过滤",
+      "自定义规则"
     ],
-    "suitable": "受骚扰困扰的用户",
+    "suitable": "骚扰拦截需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "小象超市": {
-    "category": "购物",
-    "summary": "小象超市是美团的生鲜与日用品即时零售应用，支持线上下单与配送。",
+    "category": "生活",
+    "summary": "小象超市是美团的生鲜与日用品即时零售应用，前置仓模式实现最快 30 分钟送达，价格透明。",
     "features": [
-      "生鲜日百购买",
-      "即时配送",
-      "优惠活动"
+      "生鲜日用即时达",
+      "前置仓模式",
+      "价格透明便宜"
     ],
-    "suitable": "即时零售用户",
+    "suitable": "生鲜即时零售用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -4433,13 +4457,13 @@
   },
   "滚动截屏Pro": {
     "category": "工具",
-    "summary": "滚动截屏工具，支持长页面截图拼接与编辑。",
+    "summary": "滚动截屏工具，支持长页面截图拼接与编辑，网页/聊天记录长图拼接无缝。",
     "features": [
-      "滚动长截图",
-      "拼接与编辑",
-      "保存分享"
+      "长页面滚动拼接",
+      "截图标记编辑",
+      "导出长图"
     ],
-    "suitable": "需要长截图的用户",
+    "suitable": "长截图需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -4460,28 +4484,28 @@
     "minOSSource": "ipa"
   },
   "盒马": {
-    "category": "购物",
-    "summary": "盒马是阿里巴巴的新零售生鲜应用，支持生鲜食品、餐饮与日用品配送。",
+    "category": "生活",
+    "summary": "盒马是阿里巴巴的新零售生鲜应用，门店+App 双场景，提供生鲜食品、日日鲜与 30 分钟送达服务。",
     "features": [
-      "生鲜与食品购买",
-      "门店配送",
-      "会员优惠"
+      "生鲜日日鲜",
+      "30 分钟送达",
+      "门店自提与配送"
     ],
-    "suitable": "生鲜到家用户",
+    "suitable": "生鲜采购用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "12.2",
     "minOSSource": "ipa"
   },
   "美颜相机": {
-    "category": "创作",
-    "summary": "美颜相机是自拍与照片美化应用，提供美颜、滤镜、贴纸与修图。",
+    "category": "修图",
+    "summary": "美颜相机是自拍与照片美化应用，提供美颜、瘦脸、妆效与风格化滤镜，实时美颜效果自然。",
     "features": [
-      "自拍美颜",
-      "滤镜与贴纸",
-      "修图与拼图"
+      "实时美颜自拍",
+      "风格妆效模板",
+      "全身瘦与 proportion 调节"
     ],
-    "suitable": "自拍与修图用户",
+    "suitable": "自拍美颜用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -4503,13 +4527,13 @@
   },
   "腾讯新闻": {
     "category": "资讯",
-    "summary": "腾讯新闻是综合新闻资讯应用，提供时事、财经、体育与视频新闻。",
+    "summary": "腾讯新闻是综合新闻资讯应用，提供时事、财经、体育与地方新闻，权威媒体与自媒体并存，推送及时。",
     "features": [
-      "实时新闻资讯",
-      "专题报道",
-      "视频与直播"
+      "权威媒体资讯源",
+      "专题直播报道",
+      "个性化订阅推送"
     ],
-    "suitable": "新闻资讯用户",
+    "suitable": "新闻资讯阅读用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -4517,13 +4541,13 @@
   },
   "超级应用锁": {
     "category": "工具",
-    "summary": "超级应用锁提供应用加密与隐藏功能，保护隐私应用。",
+    "summary": "超级应用锁提供应用加密与隐藏功能，保护隐私应用不被随意打开或发现。",
     "features": [
-      "应用加密与隐藏",
-      "密码/面容保护",
-      "隐私安全"
+      "应用加密",
+      "应用隐藏",
+      "隐私保护"
     ],
-    "suitable": "注重隐私的用户",
+    "suitable": "隐私保护用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -4544,14 +4568,14 @@
     "minOSSource": "ipa"
   },
   "LocalDevVPN": {
-    "category": "网络",
-    "summary": "LocalDevVPN 是本地开发/网络调试用的 VPN 辅助工具。",
+    "category": "工具",
+    "summary": "LocalDevVPN 是本地开发/网络调试用的 VPN 通道工具，为开发者提供本地回环调试能力。",
     "features": [
-      "本地网络调试",
-      "VPN 连接辅助",
-      "开发测试场景"
+      "本地 VPN 通道",
+      "开发者调试",
+      "回环代理"
     ],
-    "suitable": "开发者与网络调试用户",
+    "suitable": "iOS 开发者",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -4572,70 +4596,71 @@
     "minOSSource": "ipa"
   },
   "Picsart": {
-    "category": "创作",
-    "summary": "Picsart 是图片与视频编辑应用，提供滤镜、拼贴、特效与模板。",
+    "category": "修图",
+    "summary": "Picsart 是图片与视频编辑应用，提供滤镜、贴纸、抠图与拼图全家桶能力，社区模板丰富，创作自由度高。",
     "features": [
-      "照片编辑与特效",
-      "拼贴与模板",
-      "绘画与贴纸"
+      "滤镜贴纸全家桶",
+      "AI 抠图与批量编辑",
+      "社区模板与教程"
     ],
-    "suitable": "创意图片编辑用户",
+    "suitable": "图片创作爱好者",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "Stash": {
-    "category": "网络",
-    "summary": "Stash 是 iOS 网络代理客户端，支持规则分流、多协议与脚本。",
+    "category": "工具",
+    "summary": "Stash 是 iOS 网络代理客户端，兼容 Clash 规则生态，规则配置灵活，同时提供测试面板与连接统计。",
     "features": [
-      "多协议代理",
-      "规则与脚本",
-      "订阅管理"
+      "Clash 规则兼容",
+      "分流规则灵活",
+      "连接测试面板"
     ],
-    "suitable": "网络代理用户",
+    "suitable": "Clash 生态用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "王者荣耀视距": {
-    "category": "游戏",
-    "summary": "王者荣耀视野/视距修改类辅助工具，属于第三方修改，存在账号与安全风险。",
+    "category": "工具",
+    "summary": "王者荣耀视野/视距修改类辅助工具，属于第三方修改，存在封号风险，风险自负。",
     "features": [
-      "扩展视野类辅助",
+      "视野范围调整",
       "第三方修改",
-      "使用前请评估封号风险"
+      "风险自负"
     ],
-    "suitable": "相关游戏玩家",
+    "suitable": "了解风险的王者荣耀玩家",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "使用第三方修改工具存在账号封禁风险，风险自负。",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "1.1.1.1": {
-    "category": "网络",
-    "summary": "1.1.1.1 是 Cloudflare 的 DNS 应用，提供加密 DNS 与网络诊断。",
+    "category": "工具",
+    "summary": "1.1.1.1 是 Cloudflare 推出的 DNS 加速应用，一键切换 WARP 加密通道提升 DNS 解析速度与隐私保护。",
     "features": [
-      "加密 DNS",
-      "隐私保护",
-      "网络诊断"
+      "Cloudflare WARP 通道",
+      "DNS 加速与加密",
+      "一键开关"
     ],
-    "suitable": "关注 DNS 与隐私的用户",
+    "suitable": "想提升 DNS 隐私与速度的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "快连": {
-    "category": "网络",
-    "summary": "快连（LetsVPN）是网络加速/代理连接工具，用于优化跨网络访问。",
+    "category": "工具",
+    "summary": "快连（LetsVPN）是网络加速/代理连接应用，一键连接、节点选择简单，面向普通用户的网络加速方案。",
     "features": [
       "一键连接",
-      "网络加速",
-      "多节点选择"
+      "全球节点选择",
+      "操作简单"
     ],
-    "suitable": "需要网络加速的用户",
+    "suitable": "普通网络加速用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -4652,52 +4677,54 @@
     "minOSSource": "ipa"
   },
   "AssppPro": {
-    "category": "系统",
-    "summary": "Asspp Pro 是 App Store 旧版本下载/降级工具，支持多区账号。",
+    "category": "工具",
+    "summary": "Asspp Pro 是 App Store 多账号管理工具，可同时登录多个 Apple ID 下载/更新应用，区域账号切换方便。",
     "features": [
-      "下载 App 历史版本",
-      "多区/多账号",
-      "版本管理"
+      "多 Apple ID 管理",
+      "应用下载与更新",
+      "区域账号切换"
     ],
-    "suitable": "需要旧版应用的用户",
+    "suitable": "多区 Apple ID 用户",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "第三方多账号工具存在账号风险，风险自负。",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "爱啪思道AssppPro改版": {
-    "category": "系统",
-    "summary": "Asspp Pro 的修改版本，用于下载 App Store 历史版本，具体改动以来源说明为准。",
+    "category": "工具",
+    "summary": "Asspp Pro 的修改版本，用于下载历史版本应用与多账号管理（修改版本，稳定性以实际为准）。",
     "features": [
-      "下载旧版 App",
-      "改版功能",
-      "第三方修改"
+      "历史版本下载",
+      "多账号管理",
+      "修改版增强"
     ],
-    "suitable": "需要旧版应用的用户",
+    "suitable": "旧版应用需求用户",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "第三方修改版存在账号风险，风险自负。",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "TrollDecrypt": {
-    "category": "越狱",
-    "summary": "TrollDecrypt 是巨魔环境的砸壳工具，可解密应用并导出 IPA。",
+    "category": "工具",
+    "summary": "TrollDecrypt 是巨魔环境的砸壳工具，无需越狱即可导出已安装应用的解密 IPA，供研究分析或重签使用。",
     "features": [
-      "应用砸壳解密",
-      "导出 IPA",
-      "巨魔环境"
+      "免越狱砸壳导出 IPA",
+      "应用列表一键选择",
+      "导出供研究/重签"
     ],
-    "suitable": "应用分析与备份用户",
+    "suitable": "需要砸壳导出 IPA 的用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "Filos": {
-    "category": "文件",
-    "summary": "Filos 是文件管理应用，提供文件浏览与整理功能（具体以应用内说明为准）。",
+    "category": "工具",
+    "summary": "Filos 是文件管理应用，提供文件浏览与管理能力（具体功能以应用内说明为准）。",
     "features": [
       "文件浏览",
       "文件管理",
-      "以应用内说明为准"
+      "传输分享"
     ],
     "suitable": "文件管理用户",
     "aiGenerated": true,
@@ -4707,28 +4734,29 @@
     "system": "iOS 15"
   },
   "Nugget": {
-    "category": "系统",
-    "summary": "Nugget 是 iOS 系统个性化工具，可在部分系统版本上修改字体、壁纸、状态栏与系统选项。",
+    "category": "工具",
+    "summary": "Nugget 是 iOS 系统个性化工具，基于 Sparse Restore 漏洞修改设备配置，可解锁灵动岛/启用隐藏特性/修改机型标识等（桌面端概念移植）。",
     "features": [
-      "字体/壁纸/状态栏自定义",
-      "系统选项调整",
-      "支持备份恢复"
+      "解锁隐藏系统特性",
+      "修改设备标识配置",
+      "无需越狱"
     ],
-    "suitable": "系统美化与折腾用户",
+    "suitable": "系统个性化玩家",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "修改系统配置有变砖风险，操作前请备份，风险自负。",
     "minOS": "16.0",
     "minOSSource": "ipa"
   },
   "BlackHole": {
     "category": "音乐",
-    "summary": "音频播放/电台类应用，具体功能以应用内说明为准。",
+    "summary": "BlackHole 是开源音乐流媒体客户端，聚合多个公开音源进行搜索播放，支持歌单导入与离线缓存，无广告无内购。",
     "features": [
-      "音频播放",
-      "音乐收听",
-      "以应用内说明为准"
+      "开源免费无广告",
+      "多音源聚合搜索",
+      "歌单导入与离线缓存"
     ],
-    "suitable": "音频用户",
+    "suitable": "喜欢开源音乐客户端的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "12.0",
@@ -4736,27 +4764,27 @@
   },
   "洛雪音乐": {
     "category": "音乐",
-    "summary": "洛雪音乐（LX Music）是开源的音乐聚合播放器，可搜索并播放多平台音源。",
+    "summary": "洛雪音乐（LX Music）是开源音乐播放工具，支持自定义音源接口聚合播放与下载，桌面/移动端全平台覆盖。",
     "features": [
-      "多平台音乐搜索",
-      "歌单与播放",
-      "开源无广告体验"
+      "开源可自定义音源",
+      "多源聚合搜索播放",
+      "歌单导入与桌面歌词"
     ],
-    "suitable": "喜欢折腾音乐源的用户",
+    "suitable": "喜欢自建音源的技术用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "12.0",
     "minOSSource": "ipa"
   },
   "墨迹天气": {
-    "category": "天气",
-    "summary": "墨迹天气是天气查询应用，提供实时天气、预报与空气质量信息。",
+    "category": "生活",
+    "summary": "墨迹天气是天气查询应用，提供实时天气、分钟级降水预报与空气质量，生活指数与提醒功能丰富。",
     "features": [
-      "实时天气与预报",
-      "空气质量",
-      "生活指数与预警"
+      "分钟级降雨预报",
+      "空气质量与指数",
+      "天气提醒推送"
     ],
-    "suitable": "关注天气的用户",
+    "suitable": "日常天气查询用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -4764,27 +4792,27 @@
   },
   "笔趣书阁": {
     "category": "阅读",
-    "summary": "笔趣书阁是小说聚合阅读应用，聚合网络小说书源供阅读。",
+    "summary": "笔趣书阁是小说聚合阅读应用，聚合网络小说书源，支持换源阅读与离线缓存（内容来自网络聚合）。",
     "features": [
-      "多书源小说阅读",
-      "书架与历史",
-      "缓存下载"
+      "多书源聚合",
+      "换源阅读",
+      "离线缓存"
     ],
-    "suitable": "网文阅读用户",
+    "suitable": "网文聚合阅读用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "今日水印相机": {
-    "category": "创作",
-    "summary": "今日水印相机是拍照记录工具，支持时间、地点与工作水印，适合外勤打卡。",
+    "category": "工具",
+    "summary": "今日水印相机是拍照记录工具，支持时间、地点、经纬度与自定义水印，工作打卡与工程记录常用。",
     "features": [
-      "拍照水印（时间/地点）",
-      "工作记录",
-      "团队打卡"
+      "时间地点水印",
+      "自定义水印模板",
+      "批量拍照记录"
     ],
-    "suitable": "外勤与工程记录用户",
+    "suitable": "工程/考勤拍照记录用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -4792,41 +4820,42 @@
   },
   "抖音pro": {
     "category": "视频",
-    "summary": "抖音的第三方修改/增强版本，基于抖音客户端，具体功能以来源说明为准。",
+    "summary": "抖音的第三方修改/增强版本，基于抖音客户端解锁会员皮肤、去广告等能力（第三方修改，存在封号风险）。",
     "features": [
-      "基于抖音客户端",
-      "第三方增强功能",
-      "使用前请评估账号安全风险"
+      "去广告与界面增强",
+      "会员能力解锁",
+      "功能与官方一致"
     ],
-    "suitable": "需要额外功能的抖音用户",
+    "suitable": "想体验增强功能的用户",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "修改版应用存在账号封禁风险，风险自负。",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "小账本": {
-    "category": "效率",
-    "summary": "小账本是简洁的个人记账工具，用于记录日常收支。",
+    "category": "生活",
+    "summary": "小账本是简洁的个人记账工具，用于记录日常收支与统计，界面轻量上手快。",
     "features": [
       "日常收支记录",
       "分类统计",
-      "简洁易用"
+      "轻量简洁"
     ],
-    "suitable": "轻量记账用户",
+    "suitable": "个人记账用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "剪映": {
-    "category": "创作",
-    "summary": "剪映是视频剪辑应用，支持剪切拼接、字幕、特效与模板，适合短视频创作。",
+    "category": "修图",
+    "summary": "剪映是字节旗下视频剪辑应用，剪切拼接、字幕、转场、特效与模板一键成片能力完善，上手门槛低。",
     "features": [
-      "视频剪辑与拼接",
-      "字幕、贴纸与特效",
-      "一键成片模板"
+      "一键成片模板",
+      "智能字幕识别",
+      "特效转场曲库"
     ],
-    "suitable": "短视频创作者",
+    "suitable": "短视频剪辑用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -4834,53 +4863,55 @@
   },
   "闲鱼分身": {
     "category": "购物",
-    "summary": "闲鱼的分身/多开版本，可在同一设备运行多个账号（以应用内说明为准）。",
+    "summary": "闲鱼的分身/多开版本，可在同一设备运行多个闲鱼账号，适合卖家多店管理。",
     "features": [
-      "多账号同时登录",
-      "基于闲鱼",
-      "第三方修改，注意账号安全"
+      "多账号同时在线",
+      "消息独立通知",
+      "无需切换登录"
     ],
-    "suitable": "需要多账号的闲鱼用户",
+    "suitable": "多账号卖家",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "第三方分身存在账号风控风险，风险自负。",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "网易云音乐Pro": {
     "category": "音乐",
-    "summary": "网易云音乐的增强/修改版本，基于网易云音乐客户端，具体功能以来源说明为准。",
+    "summary": "网易云音乐的增强版本，在原客户端基础上解锁会员音质与下载等付费能力（第三方修改，存在封号风险）。",
     "features": [
-      "基于网易云音乐客户端",
-      "第三方增强功能",
-      "使用前请评估账号安全"
+      "会员音质解锁",
+      "歌曲免费下载",
+      "界面与功能增强"
     ],
-    "suitable": "需要额外功能的用户",
+    "suitable": "想体验会员功能的用户",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "修改版应用存在账号封禁风险，风险自负。",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "植物大战僵尸杂交版": {
     "category": "游戏",
-    "summary": "植物大战僵尸杂交版是玩家改版的塔防游戏，加入杂交植物与全新关卡玩法。",
+    "summary": "植物大战僵尸杂交版是玩家改版的塔防游戏，将原版植物与僵尸杂交出全新单位与玩法，关卡设计脑洞大。",
     "features": [
-      "植物塔防",
-      "杂交植物新玩法",
-      "多关卡挑战"
+      "杂交植物新单位",
+      "魔改关卡玩法",
+      "原版塔防基础"
     ],
-    "suitable": "塔防游戏爱好者",
+    "suitable": "植物大战僵尸爱好者",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
   "Asspp应用降级": {
-    "category": "系统",
-    "summary": "Asspp 应用降级功能，用于下载安装 App Store 历史版本。",
+    "category": "工具",
+    "summary": "Asspp 的应用降级功能，通过 iTunes 目录接口获取旧版本应用并下载安装。",
     "features": [
-      "应用降级",
-      "下载旧版本",
-      "多区账号"
+      "旧版本应用下载",
+      "多版本可选",
+      "配合签名/巨魔安装"
     ],
     "suitable": "需要旧版应用的用户",
     "aiGenerated": true,
@@ -4890,13 +4921,13 @@
   },
   "清除残留": {
     "category": "工具",
-    "summary": "清理应用残留文件与缓存，释放设备存储空间。",
+    "summary": "清理应用残留文件与缓存，释放设备存储空间（巨魔环境可清理更深目录）。",
     "features": [
-      "残留文件扫描",
-      "缓存清理",
-      "释放空间"
+      "残留清理",
+      "缓存释放",
+      "空间回收"
     ],
-    "suitable": "存储空间紧张的用户",
+    "suitable": "空间清理用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "12.2",
@@ -4927,56 +4958,56 @@
     "minOSSource": "ipa"
   },
   "Cowabunga": {
-    "category": "系统",
-    "summary": "Cowabunga 是 iOS 系统美化/自定义工具，可修改主题、控制中心与系统外观。",
+    "category": "工具",
+    "summary": "Cowabunga 是老牌 iOS 主题美化工具，基于 MacDirtyCow/KFD 漏洞，可换图标、锁屏、开机动画与系统声音， tweaks 丰富。",
     "features": [
-      "系统界面自定义",
-      "主题与图标",
-      "控制中心调整"
+      "图标与锁屏主题",
+      "开机动画与声音替换",
+      "MDC/KFD 双通道"
     ],
-    "suitable": "喜欢个性化系统的用户",
+    "suitable": "iOS 美化玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
     "minOSSource": "ipa"
   },
   "彩虹氛围灯": {
-    "category": "系统",
-    "summary": "彩虹氛围灯/屏幕边缘灯效工具（越狱/巨魔或特定环境，以应用内说明为准）。",
+    "category": "工具",
+    "summary": "彩虹氛围灯/屏幕边缘灯效工具，在屏幕边缘显示流动彩虹灯效（来电/充电/音乐场景，巨魔环境）。",
     "features": [
-      "氛围灯效",
-      "屏幕边缘灯",
-      "系统美化"
+      "屏幕边缘灯效",
+      "来电充电联动",
+      "巨魔环境常驻"
     ],
-    "suitable": "屏幕氛围效果需求用户",
+    "suitable": "喜欢灯效氛围的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
   "TrollInstaller": {
-    "category": "越狱",
-    "summary": "TrollStore 安装器，用于在支持的 iOS 版本上安装 TrollStore。",
+    "category": "工具",
+    "summary": "TrollStore 安装器，用于在支持的 iOS 版本上通过漏洞安装 TrollStore 主程序。",
     "features": [
-      "安装 TrollStore",
-      "漏洞利用辅助",
-      "适配特定系统版本"
+      "TrollStore 安装器",
+      "漏洞通道安装",
+      "官方发布"
     ],
-    "suitable": "想安装巨魔的用户",
+    "suitable": "首次安装巨魔的用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "9.0",
     "minOSSource": "ipa"
   },
   "respringapp一键注销": {
-    "category": "系统",
-    "summary": "一键注销（Respring）工具，用于快速刷新 SpringBoard。",
+    "category": "工具",
+    "summary": "一键注销（Respring）工具，快速刷新系统界面，系统修改后生效常用。",
     "features": [
-      "一键 Respring",
-      "刷新桌面",
-      "系统辅助"
+      "一键注销",
+      "快速刷新",
+      "调试常用"
     ],
-    "suitable": "越狱/巨魔用户",
+    "suitable": "系统修改玩家",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
@@ -4984,12 +5015,13 @@
   },
   "Coda": {
     "category": "工具",
-    "summary": "Coda 是编辑/工作区类工具应用（具体功能以应用内说明为准）。",
+    "summary": "Coda 是代码编辑/工作区类工具应用，提供代码高亮与文件编辑能力（具体以应用内说明为准）。",
     "features": [
-      "编辑/工作区",
-      "以应用内说明为准"
+      "代码编辑",
+      "语法高亮",
+      "文件管理"
     ],
-    "suitable": "工具用户",
+    "suitable": "移动端代码编辑用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
@@ -4997,10 +5029,10 @@
   },
   "SlayTheSpire2": {
     "category": "游戏",
-    "summary": "杀戮尖塔2（Slay the Spire 2）是卡牌构筑 Roguelike 游戏续作，组牌探索地牢。",
+    "summary": "杀戮尖塔2 是热门策略卡牌肉鸽游戏的续作，构筑卡组挑战地牢，随机事件与流派组合耐玩度高。",
     "features": [
       "卡牌构筑",
-      "Roguelike 随机冒险",
+      "肉鸽随机事件",
       "策略战斗"
     ],
     "suitable": "卡牌策略玩家",
@@ -5025,14 +5057,14 @@
     "system": "iOS 17.0"
   },
   "me.baba.trollwatcher.lite": {
-    "category": "系统",
-    "summary": "TrollWatcher Lite（bundle id 标识）后台监控/守护工具，用于 TrollStore 环境。",
+    "category": "工具",
+    "summary": "TrollWatcher Lite（bundleId: me.baba.trollwatcher.lite），巨魔环境下的轻量系统监控工具。",
     "features": [
-      "后台守护",
-      "状态监控",
-      "TrollStore 环境"
+      "轻量系统监控",
+      "基础状态查看",
+      "巨魔直装"
     ],
-    "suitable": "巨魔用户",
+    "suitable": "设备状态查看用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "15.0",
@@ -5040,15 +5072,16 @@
   },
   "MemModify江湖修改器": {
     "category": "工具",
-    "summary": "内存修改器（游戏修改类工具，请仅用于合法学习与调试）。",
+    "summary": "内存修改器（游戏修改类工具），用于单机游戏数值搜索与修改，请仅用于单机合法用途。",
     "features": [
-      "内存搜索与修改",
-      "游戏调试",
-      "以应用内说明为准"
+      "内存数值搜索",
+      "修改与锁定",
+      "单机游戏用途"
     ],
-    "suitable": "游戏修改与调试用户",
+    "suitable": "单机游戏修改玩家",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "仅限单机游戏合法用途，联网游戏作弊可能导致封号。",
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
@@ -5068,13 +5101,13 @@
   },
   "酷我音乐": {
     "category": "音乐",
-    "summary": "酷我音乐是在线音乐应用，提供歌曲、电台、有声书与 MV 内容。",
+    "summary": "酷我音乐是在线音乐平台，以蝰蛇音效与曲库全著称，提供无损下载、K 歌彩铃与有声内容，老人与车载场景适配好。",
     "features": [
-      "在线音乐与电台",
-      "无损音质",
-      "有声书与 MV"
+      "蝰蛇音效与无损音质",
+      "全品类曲库与电台",
+      "车载模式适配"
     ],
-    "suitable": "综合音频用户",
+    "suitable": "家庭与车载听歌用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "10.0",
@@ -5092,15 +5125,16 @@
   },
   "WhatsApp多开": {
     "category": "社交",
-    "summary": "WhatsApp 多开版本，可在同一台设备登录多个 WhatsApp 账号。",
+    "summary": "WhatsApp 的多开版本，可在同一设备运行多个 WhatsApp 账号，消息独立推送。",
     "features": [
-      "多开分身",
-      "多账号",
-      "消息收发"
+      "多账号同时在线",
+      "消息独立推送",
+      "无需切换登录"
     ],
-    "suitable": "需要多账号的用户",
+    "suitable": "WhatsApp 多账号用户",
     "aiGenerated": true,
     "source": "ai-curated",
+    "riskNote": "第三方多开与插件存在账号风控风险，风险自负。",
     "minOS": "15.1",
     "minOSSource": "ipa"
   },
@@ -5119,26 +5153,30 @@
     "minOSSource": "ipa"
   },
   "手机端刷入IPCCInstaller": {
-    "category": "网络",
-    "summary": "手机端刷入 IPCC 运营商配置文件的工具，用于更新/替换运营商配置。",
+    "category": "工具",
+    "summary": "手机端刷入 IPCC 运营商配置文件的工具，无需电脑即可更新运营商配置。",
     "features": [
-      "刷入 IPCC 配置",
-      "运营商配置管理",
-      "以应用内说明为准"
+      "手机端直刷 IPCC",
+      "无需电脑",
+      "运营商配置更新"
     ],
-    "suitable": "网络折腾用户",
+    "suitable": "运营商配置用户",
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "14.0",
     "minOSSource": "ipa"
   },
   "3uFPSync": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "3u 系列设备同步工具（与爱思助手生态相关），用于 iOS 设备文件/数据同步（具体以应用内说明为准）。",
+    "features": [
+      "设备文件同步",
+      "数据管理",
+      "以应用内说明为准"
+    ],
+    "suitable": "设备同步需求用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "小熊播放器": {
     "category": "其他",
@@ -5149,56 +5187,76 @@
     "source": "uncollected"
   },
   "com.tencent.mqq": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "社交",
+    "summary": "QQ 的原始 bundleId 标识条目（com.tencent.mqq），即腾讯 QQ 本体，功能与 QQ 一致。",
+    "features": [
+      "单聊群聊与语音视频",
+      "QQ 空间与频道",
+      "文件互传"
+    ],
+    "suitable": "日常社交用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "Nagram": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "社交",
+    "summary": "Nagram 是基于 Telegram 的第三方增强客户端，在官方功能基础上提供本地收藏增强、界面自定义与消息处理等扩展功能。",
+    "features": [
+      "基于 Telegram 官方源码",
+      "界面与功能深度自定义",
+      "增强转发与消息管理"
+    ],
+    "suitable": "Telegram 重度用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "电视直播TV": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "视频",
+    "summary": "电视直播应用，聚合央视、卫视与地方频道直播源，适合大屏/车机场景看电视。",
+    "features": [
+      "央视卫视直播聚合",
+      "频道切换换台快",
+      "适合投屏与车机"
+    ],
+    "suitable": "电视直播观众",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "uz影视": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "视频",
+    "summary": "UZ 影视是聚合影视播放应用，支持自定义影视源与网盘挂载，追剧、收藏与播放进度同步功能完善。",
+    "features": [
+      "自定义影视源",
+      "网盘挂载播放",
+      "追剧收藏同步"
+    ],
+    "suitable": "聚合影视源用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "京东": {
     "category": "购物",
-    "summary": "京东是国内主流自营电商平台，主打正品行货与高效物流配送。",
+    "summary": "京东是国内主流自营电商平台，主打正品行货与高效物流配送，家电数码品类优势明显，Plus 会员权益丰富。",
     "features": [
       "自营正品保障",
       "京东物流次日达",
       "家电数码优势品类"
     ],
-    "suitable": "适合重视正品与物流速度的用户",
+    "suitable": "重视正品与物流速度的用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "京东3": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "购物",
+    "summary": "京东的版本标注条目（京东3），功能与京东官方应用一致：自营正品与高效物流。",
+    "features": [
+      "自营正品保障",
+      "京东物流次日达",
+      "家电数码优势品类"
+    ],
+    "suitable": "网购用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "绿鸡ios": {
     "category": "其他",
@@ -5210,12 +5268,17 @@
     "system": "iOS 16.2–16.5"
   },
   "WDBFontOverwrite": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "WDBFontOverwrite 是基于 MacDirtyCow 漏洞的系统字体替换工具，可换系统全局字体（含中文），操作前请备份原字体。",
+    "features": [
+      "系统全局字体替换",
+      "MDC 漏洞实现免越狱",
+      "内置多套字体"
+    ],
+    "suitable": "字体美化玩家",
+    "aiGenerated": true,
+    "source": "ai-curated",
+    "riskNote": "替换系统字体有白苹果风险，操作前务必备份，风险自负。"
   },
   "XMusic": {
     "category": "其他",
@@ -5234,12 +5297,16 @@
     "source": "uncollected"
   },
   "twoyi两仪": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "TwoYi（两仪）是安卓容器/模拟器，可在部分机型上运行轻量 Android 环境（性能与兼容性有限）。",
+    "features": [
+      "运行轻量 Android",
+      "容器隔离",
+      "应用双开场景"
+    ],
+    "suitable": "尝鲜安卓容器的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "WQ": {
     "category": "其他",
@@ -5250,12 +5317,16 @@
     "source": "uncollected"
   },
   "AppStoreTools": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "App Store 相关工具合集，用于应用历史版本下载与降级安装（具体以应用内说明为准）。",
+    "features": [
+      "历史版本下载",
+      "降级安装",
+      "以应用内说明为准"
+    ],
+    "suitable": "需要旧版应用的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "Andromeda": {
     "category": "其他",
@@ -5266,80 +5337,112 @@
     "source": "uncollected"
   },
   "ExtractApp提取App": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "从设备提取已安装应用的 IPA 安装包，导出后可重签或用 TrollStore 安装。",
+    "features": [
+      "已装应用导出 IPA",
+      "批量提取",
+      "导出本地管理"
+    ],
+    "suitable": "IPA 提取需求用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "QPE助手": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "QPE 助手，eSIM/双卡蜂窝网络配置辅助工具（具体以应用内说明为准）。",
+    "features": [
+      "eSIM 配置",
+      "双卡辅助",
+      "以应用内说明为准"
+    ],
+    "suitable": "eSIM 双卡用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "IPCCReplacer": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "IPCC 运营商配置文件替换工具，用于更新/切换运营商配置，修复信号与 VoLTE 问题。",
+    "features": [
+      "IPCC 配置替换",
+      "运营商设置更新",
+      "信号修复"
+    ],
+    "suitable": "信号异常排查用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "MuffinStore": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "MuffinStore 是 App Store 辅助工具，无需登录 Apple ID 即可从 App Store 目录下载应用与历史版本。",
+    "features": [
+      "免 Apple ID 下载",
+      "历史版本获取",
+      "应用目录浏览"
+    ],
+    "suitable": "不想登录 Apple ID 的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "Surge": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "Surge 是 iOS/macOS 专业网络调试与代理工具，规则引擎强大，面板统计细致，开发者与网络工程师首选。",
+    "features": [
+      "专业规则引擎",
+      "流量面板统计",
+      "MITM 抓包调试"
+    ],
+    "suitable": "开发者与网络工程师",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "TrollCleanTool": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "TrollCleanTool 是巨魔环境清理工具，清理系统缓存与巨魔应用残留数据（具体以应用内说明为准）。",
+    "features": [
+      "系统缓存清理",
+      "巨魔应用残留清理",
+      "存储空间回收"
+    ],
+    "suitable": "空间清理需求用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "TrollWatcher": {
-    "category": "系统",
-    "summary": "TrollWatcher 是巨魔环境下的后台监控/守护工具。",
+    "category": "工具",
+    "summary": "TrollWatcher 是巨魔环境下的系统监控工具，查看设备运行状态与资源占用（具体以应用内说明为准）。",
     "features": [
-      "后台守护",
-      "状态监控",
-      "TrollStore 环境"
+      "系统状态监控",
+      "资源占用查看",
+      "巨魔直装"
     ],
-    "suitable": "巨魔用户",
+    "suitable": "喜欢监控设备状态的用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "UI速度AnimationSpeed": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "调整系统 UI 动画速度的工具，可加快系统过渡动画（越狱/巨魔环境）。",
+    "features": [
+      "动画速度调节",
+      "全局生效",
+      "巨魔环境"
+    ],
+    "suitable": "追求系统手感的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "WiFi开关": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "Wi-Fi 快捷开关工具，一键开关 Wi-Fi，无需进设置层层点按（巨魔环境快捷工具）。",
+    "features": [
+      "Wi-Fi 一键开关",
+      "快捷操作",
+      "巨魔环境"
+    ],
+    "suitable": "快捷开关需求用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "UiHaruX初春": {
     "category": "其他",
@@ -5350,78 +5453,114 @@
     "source": "uncollected"
   },
   "巨魔Roothide": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "面向 roothide 越狱环境的巨魔相关工具/适配版本（具体以应用内说明为准）。",
+    "features": [
+      "roothide 环境适配",
+      "巨魔相关工具",
+      "以应用内说明为准"
+    ],
+    "suitable": "roothide 越狱用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "自动亮度开关": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "自动亮度快捷开关工具，一键开关屏幕自动亮度调节，无需进设置层层点按。",
+    "features": [
+      "自动亮度一键开关",
+      "快捷操作",
+      "状态栏/桌面入口"
+    ],
+    "suitable": "快捷开关需求用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "电话助手CallAssist": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected",
+    "category": "工具",
+    "summary": "电话助手（CallAssist），来电辅助工具，提供来电信息显示与快捷能力。",
+    "features": [
+      "来电辅助",
+      "信息显示",
+      "快捷操作"
+    ],
+    "suitable": "通话辅助需求用户",
+    "aiGenerated": true,
+    "source": "ai-curated",
     "system": "iOS 14–15"
   },
   "通话录音": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "通话录音工具（巨魔生态），基于 TrollStore 实现系统级通话录音，自动录制来电/去电并本地保存（具体支持范围以应用内说明为准）。",
+    "features": [
+      "通话自动录音",
+      "录音回放与导出",
+      "本地保存"
+    ],
+    "suitable": "有通话录音需求的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "蜂窝网络数据CellularInfo": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected",
+    "category": "工具",
+    "summary": "蜂窝网络数据信息查看工具（CellularInfo 系列），显示流量使用、信号强度与运营商数据。",
+    "features": [
+      "流量使用统计",
+      "信号强度",
+      "运营商信息"
+    ],
+    "suitable": "流量监控用户",
+    "aiGenerated": true,
+    "source": "ai-curated",
     "system": "iOS 15.0–27"
   },
   "巨魔安装器9": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "巨魔安装器（版本 9 标注），用于在支持的 iOS 版本安装 TrollStore（具体通道以应用内说明为准）。",
+    "features": [
+      "TrollStore 安装器",
+      "漏洞通道",
+      "以应用内说明为准"
+    ],
+    "suitable": "首次安装巨魔的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "QuantumultX": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "Quantumult X 是 iOS 端功能强大的网络代理工具，支持分流、重写、MITM 与脚本，规则生态丰富，是高级玩家的常用选择。",
+    "features": [
+      "分流与重写规则",
+      "MITM 与脚本",
+      "节点测速订阅"
+    ],
+    "suitable": "网络代理高级用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "巨魔注入器": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "TrollFools（巨魔注入器）是 TrollStore 生态的插件注入工具，可将 dylib/deb 插件注入任意已安装 App，实现去广告、功能增强等改造，注入可随时还原。",
+    "features": [
+      "向任意 App 注入插件",
+      "图形化操作可还原",
+      "支持 dylib/deb"
+    ],
+    "suitable": "想给应用加插件的玩家",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "AudioRecorder通话录音": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected",
+    "category": "工具",
+    "summary": "AudioRecorder 的通话录音版本，自动录制系统通话并本地保存（具体支持范围以应用内说明为准）。",
+    "features": [
+      "通话自动录音",
+      "录音管理",
+      "本地保存"
+    ],
+    "suitable": "通话录音需求用户",
+    "aiGenerated": true,
+    "source": "ai-curated",
     "system": "iOS 14–17.0"
   },
   "HBB专用自签名注入工具v": {
@@ -5449,12 +5588,16 @@
     "source": "uncollected"
   },
   "placard": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "Placard 在灵动岛/刘海区域显示自定义横幅内容（天气、音乐、自定义文字等），巨魔环境常驻生效。",
+    "features": [
+      "灵动岛自定义横幅",
+      "天气/音乐显示",
+      "巨魔常驻"
+    ],
+    "suitable": "灵动岛玩法用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "微信纯净多开版": {
     "category": "其他",
@@ -5465,60 +5608,89 @@
     "source": "uncollected"
   },
   "巨魔分屏2038年到期": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "巨魔分屏的特别版本（证书标注 2038 年到期），功能与分屏工具一致，授权期更长。",
+    "features": [
+      "双应用同屏",
+      "授权期长（2038）",
+      "TrollStore 直装"
+    ],
+    "suitable": "多任务用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "com.developlab.batteryinfo": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "电池信息查看工具（bundleId: com.developlab.batteryinfo），查看电池健康度、循环次数与容量数据。",
+    "features": [
+      "电池健康数据",
+      "循环次数",
+      "充电监控"
+    ],
+    "suitable": "关注电池健康的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "巨魔砸壳TrollDecrypt": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "TrollDecrypt（巨魔砸壳）是巨魔环境的砸壳工具，无需越狱即可导出已安装应用的解密 IPA，供研究分析或重签使用。",
+    "features": [
+      "免越狱砸壳导出 IPA",
+      "应用列表一键选择",
+      "导出供研究/重签"
+    ],
+    "suitable": "需要砸壳导出 IPA 的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "cyanide": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "Cyanide 是越狱/巨魔生态相关工具（具体功能与支持范围以应用内说明为准，使用前请确认兼容性）。",
+    "features": [
+      "系统级工具",
+      "巨魔/越狱环境",
+      "以应用内说明为准"
+    ],
+    "suitable": "高级玩家",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "Delta1": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "游戏",
+    "summary": "Delta 模拟器的衍生/更新版本，功能与 Delta 一致，用于运行复古游戏 ROM（具体以应用内说明为准）。",
+    "features": [
+      "复古游戏模拟",
+      "多平台支持",
+      "手柄适配"
+    ],
+    "suitable": "复古游戏玩家",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "QQ多开": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "社交",
+    "summary": "QQ 多开版本，可在同一台设备同时登录多个 QQ 账号，多账号消息独立推送，无需来回切换登录。",
+    "features": [
+      "多账号同时在线",
+      "消息独立推送",
+      "无需反复登录切换"
+    ],
+    "suitable": "需要同时使用多个 QQ 的用户",
+    "aiGenerated": true,
+    "source": "ai-curated",
+    "riskNote": "第三方多开与插件存在账号风控风险，风险自负。"
   },
   "抖音官替": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "视频",
+    "summary": "抖音的官方替代安装包（官替），由社区从官方渠道提取重签，功能与官方一致，供 TrollStore 直接安装。",
+    "features": [
+      "官方版本功能一致",
+      "TrollStore 直装免签",
+      "短视频与直播完整可用"
+    ],
+    "suitable": "使用 TrollStore 的短视频用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "vxqy": {
     "category": "其他",
@@ -5529,28 +5701,40 @@
     "source": "uncollected"
   },
   "智能驾考": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "智能驾考是驾照考试学习应用，提供科目一/科目四题库练习与模拟考试。",
+    "features": [
+      "科一科四题库",
+      "模拟考试",
+      "错题练习"
+    ],
+    "suitable": "驾考学员",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "58同城": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "生活",
+    "summary": "58 同城是本地生活信息平台，提供房产租售、招聘、二手车、本地服务等分类信息发布与查询。",
+    "features": [
+      "房产租房信息",
+      "招聘求职",
+      "本地服务对接"
+    ],
+    "suitable": "本地信息服务用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "58车商通": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "生活",
+    "summary": "58 车商通是面向二手车商的经营工具，提供车源发布、获客与门店管理能力（58 同城车产业配套）。",
+    "features": [
+      "车源发布管理",
+      "多平台同步获客",
+      "门店经营数据"
+    ],
+    "suitable": "二手车商",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "68": {
     "category": "其他",
@@ -5561,44 +5745,64 @@
     "source": "uncollected"
   },
   "QQ浏览器": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "工具",
+    "summary": "QQ 浏览器是腾讯旗下浏览器，内核与微信/腾讯体系打通，文件管理与小说视频内容生态丰富。",
+    "features": [
+      "网页浏览与搜索",
+      "文件管理器",
+      "小说视频内容"
+    ],
+    "suitable": "腾讯系浏览器用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "ntPlayer": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "视频",
+    "summary": "ntPlayer 是 iOS 端 IPTV/网络视频播放器，支持 m3u 直播源与 EPG 节目单，适合电视直播观影。",
+    "features": [
+      "m3u 直播源支持",
+      "EPG 节目单",
+      "多码率切换"
+    ],
+    "suitable": "IPTV 用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "ProCam": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "修图",
+    "summary": "ProCam 是专业相机拍摄应用，提供手动曝光、RAW 格式与多焦段拍摄能力，把 iPhone 相机玩出单反手感。",
+    "features": [
+      "手动曝光/ISO/快门",
+      "RAW 拍摄",
+      "多焦段与夜景模式"
+    ],
+    "suitable": "手机摄影进阶用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "VSCO": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "修图",
+    "summary": "VSCO 是以胶片滤镜著称的摄影编辑应用，预设质感专业，内置拍摄与后期调色工具，社区氛围文艺。",
+    "features": [
+      "胶片质感滤镜",
+      "专业调色参数",
+      "内置相机拍摄"
+    ],
+    "suitable": "胶片摄影风格用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "VidHub砸壳": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "视频",
+    "summary": "VidHub 的砸壳版本（脱壳提取），用于研究分析应用结构，功能与原版一致。",
+    "features": [
+      "脱壳提取版本",
+      "供研究分析使用",
+      "功能与原版一致"
+    ],
+    "suitable": "应用研究分析用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "先安装输入": {
     "category": "其他",
@@ -5609,329 +5813,344 @@
     "source": "uncollected"
   },
   "活字印刷术Letterpress": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
-  },
-  "TRApp通话录音": {
     "category": "工具",
-    "summary": "TRApp 通话录音（巨魔录音机）汉化版，TrollStore 生态下的通话录音工具。",
+    "summary": "活字印刷术（Letterpress）是字体/文字排版相关工具，用于自定义系统文字排版效果（具体以应用内说明为准）。",
     "features": [
-      "通话录音",
-      "中文界面",
-      "录音导出"
+      "字体排版",
+      "文字效果自定义",
+      "以应用内说明为准"
     ],
-    "suitable": "适合有通话录音需求的用户",
+    "suitable": "字体排版用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
-  "TRApp": {
+  "TRApp通话录音": {
     "category": "工具",
-    "summary": "TrollRecorder（巨魔录音机）主程序，TrollStore 生态下的通话录音工具，自动录制通话并管理录音文件。",
+    "summary": "TRApp 通话录音（巨魔录音机）汉化版，TrollStore 环境下的系统级通话录音工具，中文界面，自动录制通话并管理录音文件。",
     "features": [
       "通话自动录音",
-      "录音回放与导出",
-      "TrollStore 安装"
+      "中文界面",
+      "录音导出与管理"
     ],
-    "suitable": "适合有通话录音需求的用户",
+    "suitable": "有通话录音需求的用户",
     "aiGenerated": true,
     "source": "ai-curated",
+    "osNote": "适用于 iOS 15.0 – 17.0，TrollStore 直装"
+  },
+  "TRApp": {
+    "category": "工具",
+    "summary": "TrollRecorder（巨魔录音机）主程序，基于 TrollStore 的系统级通话录音工具，自动录制来电/去电与第三方 App 通话，录音本地保存。",
+    "features": [
+      "来电去电自动录音",
+      "录音列表管理与回放",
+      "本地保存不上传"
+    ],
+    "suitable": "有通话录音需求的用户",
+    "aiGenerated": true,
+    "source": "ai-curated",
+    "osNote": "适用于 iOS 15.0 – 17.0，TrollStore 直装",
     "system": "iOS 15–17.0"
   },
   "巨魔录音机": {
     "category": "工具",
-    "summary": "TrollRecorder（巨魔录音机）是 TrollStore 生态下的通话录音工具，可在支持的 iOS 版本上自动录制通话并保存录音文件。",
+    "summary": "TrollRecorder（巨魔录音机）是基于 TrollStore 的系统级录音工具，无需越狱即可实现来电/去电自动通话录音，同时支持 FaceTime、微信及其他第三方 App 通话录音。基于事件驱动设计，功耗影响极小，重启后依然常驻生效，录音仅保存在本地不上传云端。",
     "features": [
-      "通话自动录音",
-      "录音列表管理与回放",
-      "免越狱 TrollStore 安装"
+      "来电去电自动录音",
+      "支持第三方 App 通话录音",
+      "本地保存不上传"
     ],
-    "suitable": "适合 iOS15-17 有通话录音需求的用户",
+    "suitable": "有通话录音需求的用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "osNote": "适用于 iOS 15.0 – 17.0，TrollStore 直装（不支持 iOS 14）；不提供 Dopamine / palera1n / unc0ver / checkra1n 越狱版"
   },
   "QQ音乐": {
     "category": "音乐",
-    "summary": "QQ 音乐是腾讯的在线音乐平台，提供海量曲库、歌单与数字专辑。",
+    "summary": "QQ 音乐是腾讯的在线音乐平台，曲库覆盖华语与海外版权，提供高品 lossless 与杜比全景声，歌单、电台与数字专辑体系完善。",
     "features": [
-      "正版曲库",
-      "歌单与排行榜",
-      "MV 与直播"
+      "千万级正版曲库",
+      "无损与杜比音质",
+      "歌单推荐与评论社区"
     ],
-    "suitable": "日常听歌用户",
+    "suitable": "注重曲库与音质的音乐用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "酷狗音乐": {
     "category": "音乐",
-    "summary": "酷狗音乐是在线音乐播放应用，提供曲库、排行榜与 K 歌功能。",
+    "summary": "酷狗音乐是老牌在线音乐平台，曲库庞大，提供蝰蛇母带与超品音质，K 歌、铃声制作与听歌识曲等配套功能齐全。",
     "features": [
-      "在线听歌",
-      "音效与下载",
+      "海量曲库与蝰蛇音效",
+      "听歌识曲与铃声制作",
       "K 歌与直播"
     ],
-    "suitable": "音乐爱好者",
+    "suitable": "曲库需求广的听歌用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "喜马拉雅": {
     "category": "音乐",
-    "summary": "喜马拉雅是国内主流音频平台，提供有声书、播客、相声评书与儿童内容。",
+    "summary": "喜马拉雅是国内主流音频平台，有声书、播客、相声评书与儿童内容全覆盖，支持倍速、定时关闭与车载模式。",
     "features": [
       "海量有声书与播客",
       "通勤离线收听",
       "倍速与定时关闭"
     ],
-    "suitable": "适合听书听播客的用户",
+    "suitable": "听书听播客的通勤用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "百度输入法": {
     "category": "输入法",
-    "summary": "百度输入法是百度推出的中文输入法，支持拼音、语音、手写与滑行输入，词库丰富。",
+    "summary": "百度输入法是百度推出的中文输入法，支持拼音、语音、手写与滑行输入，AI 助聊与方言语音识别能力强。",
     "features": [
       "语音输入识别率高",
       "海量皮肤与表情",
       "AI 助聊与滑行输入"
     ],
-    "suitable": "适合追求输入效率的用户",
+    "suitable": "追求输入效率的用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "章鱼输入法": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "输入法",
+    "summary": "章鱼输入法是中文输入法应用，主打趣味皮肤与颜文字表情，支持拼音九键/26 键输入。",
+    "features": [
+      "趣味皮肤表情",
+      "九键/26 键切换",
+      "颜文字联想"
+    ],
+    "suitable": "喜欢个性化输入法的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "腾讯视频": {
     "category": "视频",
-    "summary": "腾讯视频是腾讯旗下的长视频平台，提供热播剧、电影、综艺、动漫等正版内容。",
+    "summary": "腾讯视频是腾讯旗下的长视频平台，热播剧、电影、综艺、动漫正版版权丰富，蓝光画质与独播内容是主要优势。",
     "features": [
       "热播剧集与独播综艺",
       "蓝光画质与倍速播放",
-      "会员免广告"
+      "会员免广告与离线缓存"
     ],
-    "suitable": "适合追剧观影用户",
+    "suitable": "追剧观影用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "爱奇艺": {
     "category": "视频",
-    "summary": "爱奇艺是国内主流长视频平台，拥有大量影视剧、综艺与动漫正版版权内容。",
+    "summary": "爱奇艺是国内主流长视频平台，拥有大量影视剧、综艺与动漫正版版权内容，独播剧集与 4K 画质是核心优势。",
     "features": [
       "独家剧集与综艺",
       "4K 画质与杜比音效",
-      "离线缓存"
+      "离线缓存与投屏"
     ],
-    "suitable": "适合影视爱好者",
+    "suitable": "影视爱好者",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "优酷": {
     "category": "视频",
-    "summary": "优酷是阿里旗下长视频平台，提供剧集、综艺、电影与体育直播内容。",
+    "summary": "优酷是阿里旗下长视频平台，提供剧集、综艺、电影与体育直播内容，港剧与历史人文类内容储备丰富。",
     "features": [
       "剧集综艺正版片库",
-      "会员跳广告",
-      "多端投屏"
+      "港剧与人文纪录片",
+      "会员跳广告与投屏"
     ],
-    "suitable": "适合日常追剧用户",
+    "suitable": "日常追剧用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "芒果TV": {
     "category": "视频",
-    "summary": "芒果TV 是湖南广电旗下视频平台，以自制综艺和青春剧集为特色。",
+    "summary": "芒果TV 是湖南广电旗下视频平台，以自制综艺和青春剧集为特色，《歌手》《大侦探》等王牌综艺独家播出。",
     "features": [
       "湖南卫视综艺同步",
       "独家自制剧综",
       "弹幕互动"
     ],
-    "suitable": "适合综艺爱好者",
+    "suitable": "综艺爱好者",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "拼多多": {
     "category": "购物",
-    "summary": "拼多多是国内主流电商应用，以拼团低价和百亿补贴为特色，覆盖全品类商品。",
+    "summary": "拼多多是国内主流电商应用，以拼团低价和百亿补贴为特色，覆盖全品类商品，多多果园等互动玩法增强粘性。",
     "features": [
       "拼团购买更优惠",
       "百亿补贴大牌好价",
-      "多多果园等互动玩法"
+      "多多果园互动玩法"
     ],
-    "suitable": "适合追求性价比购物的用户",
+    "suitable": "追求性价比购物的用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "天猫": {
     "category": "购物",
-    "summary": "天猫是阿里巴巴旗下品牌电商平台，汇聚品牌官方旗舰店，正品与售后有保障。",
+    "summary": "天猫是阿里巴巴旗下品牌电商平台，汇聚品牌官方旗舰店，正品与售后有保障，大促活动集中。",
     "features": [
       "品牌官方旗舰店",
       "正品保障与积分",
       "大促活动集中"
     ],
-    "suitable": "适合购买品牌正品的用户",
+    "suitable": "购买品牌正品的用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "转转": {
     "category": "购物",
-    "summary": "转转是二手交易平台，主打手机数码验机交易与闲置回收。",
+    "summary": "转转是二手交易平台，主打手机数码官方验机交易与闲置回收，担保交易流程完善。",
     "features": [
       "官方验机二手手机",
       "闲置回收估价",
       "担保交易"
     ],
-    "suitable": "适合买卖二手数码的用户",
+    "suitable": "买卖二手数码的用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "得物": {
     "category": "购物",
-    "summary": "得物是潮流商品交易平台，以先鉴别后发货的球鞋潮品交易为特色。",
+    "summary": "得物是潮流商品交易平台，以「先鉴别后发货」的球鞋潮品交易为特色，潮流服饰、数码与收藏品品类扩展迅速。",
     "features": [
       "先鉴别后发货",
       "球鞋潮服交易",
-      "潮流社区"
+      "潮流社区内容"
     ],
-    "suitable": "适合潮流商品买家",
+    "suitable": "潮流商品买家",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "唯品会": {
     "category": "购物",
-    "summary": "唯品会是品牌特卖电商平台，主打品牌折扣商品与正品保障。",
+    "summary": "唯品会是品牌特卖电商平台，主打品牌折扣商品与正品保障，服饰鞋包品类折扣力度大。",
     "features": [
       "品牌特卖低价",
       "正品保障",
       "超级VIP免邮"
     ],
-    "suitable": "适合品牌折扣购物用户",
+    "suitable": "品牌折扣购物用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "苏宁易购": {
     "category": "购物",
-    "summary": "苏宁易购是综合零售电商平台，家电数码品类优势明显，支持门店自提。",
+    "summary": "苏宁易购是综合零售电商平台，家电数码品类优势明显，支持门店自提与以旧换新。",
     "features": [
       "家电数码专场",
       "以旧换新",
       "本地仓次日达"
     ],
-    "suitable": "适合购买家电的用户",
+    "suitable": "购买家电的用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "美团": {
     "category": "生活",
-    "summary": "美团是本地生活服务平台，提供外卖、到店餐饮、酒店旅行与休闲娱乐服务。",
+    "summary": "美团是本地生活服务平台，提供外卖、到店餐饮、酒店旅行与休闲娱乐服务，覆盖日常消费全场景。",
     "features": [
       "外卖点餐配送",
       "到店优惠团购",
       "酒店机票预订"
     ],
-    "suitable": "适合本地生活消费用户",
+    "suitable": "本地生活消费用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "大众点评": {
     "category": "生活",
-    "summary": "大众点评是本地生活点评平台，提供商户评价、优惠团购与榜单推荐。",
+    "summary": "大众点评是本地生活点评平台，提供商户评分、网友点评、优惠团购与榜单推荐，探店决策参考价值高。",
     "features": [
       "商户评分与网友点评",
       "团购代金券",
       "必吃榜/必玩榜"
     ],
-    "suitable": "适合探店决策参考的用户",
+    "suitable": "探店决策参考的用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "阿里云盘": {
     "category": "工具",
-    "summary": "阿里云盘是阿里推出的云存储服务，以不限速上传下载为特色。",
+    "summary": "阿里云盘是阿里推出的云存储服务，以不限速上传下载为特色，图片视频在线预览体验好。",
     "features": [
       "上传下载不限速",
       "在线预览图片视频",
       "文件分享"
     ],
-    "suitable": "适合需要快速传输文件的用户",
+    "suitable": "需要快速传输文件的用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "夸克": {
     "category": "工具",
-    "summary": "夸克是阿里推出的轻量浏览器，主打简洁界面、网盘资源播放与学习工具箱。",
+    "summary": "夸克是阿里推出的轻量浏览器，主打无广告简洁浏览，网盘资源在线播放、扫描与学习工具箱是特色。",
     "features": [
       "无广告简洁浏览",
       "网盘资源在线播放",
-      "扫描/学习工具箱"
+      "扫描/网盘/学习工具箱"
     ],
-    "suitable": "适合学生与轻浏览用户",
+    "suitable": "学生与轻浏览用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "UC浏览器": {
     "category": "工具",
-    "summary": "UC浏览器是老牌移动浏览器，主打省流、小说阅读与视频播放体验。",
+    "summary": "UC浏览器是老牌移动浏览器，主打省流、小说阅读与视频播放体验，首页资讯流与视频悬浮播放是特色。",
     "features": [
       "网页浏览省流",
       "小说追更模式",
-      "视频悬浮播放"
+      "视频悬浮小窗"
     ],
-    "suitable": "适合移动端浏览用户",
+    "suitable": "移动端浏览用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "七猫小说": {
     "category": "阅读",
-    "summary": "七猫小说是免费网文阅读应用，提供大量免费正版小说与听书服务。",
+    "summary": "七猫小说是免费网文阅读应用，提供大量免费正版小说与听书服务，签到福利体系完善，书城分类全。",
     "features": [
       "免费正版小说",
       "听书模式",
       "书架云同步"
     ],
-    "suitable": "适合网文阅读爱好者",
+    "suitable": "网文阅读爱好者",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "微信读书": {
     "category": "阅读",
-    "summary": "微信读书是腾讯旗下阅读应用，正版出版书籍与网文结合，支持社交化读书互动。",
+    "summary": "微信读书是腾讯旗下阅读应用，正版出版书籍与网文结合，阅读时长换书币、好友共读与划线社交是特色。",
     "features": [
       "正版书库与出版书",
       "阅读时长换书币",
-      "好友共读排行"
+      "好友共读与想法"
     ],
-    "suitable": "适合喜欢正版电子书的用户",
+    "suitable": "喜欢正版电子书的用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "起点读书": {
     "category": "阅读",
-    "summary": "起点读书是阅文集团旗下网文平台，汇集起点中文网的正版网络小说。",
+    "summary": "起点读书是阅文集团旗下网文平台，汇集起点中文网的正版网络小说，追更、月票与作者互动生态完善。",
     "features": [
       "起点正版网文",
-      "追更提醒",
+      "追更提醒与月票",
       "听书与漫画"
     ],
-    "suitable": "适合追更网文的用户",
+    "suitable": "追更网文的用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "QQ阅读": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "阅读",
+    "summary": "QQ 阅读是阅文集团旗下正版阅读应用，涵盖起点/晋江等平台的海量正版网文与出版书籍，会员与听书体系完善。",
+    "features": [
+      "阅文正版书库",
+      "出版书与网文全覆盖",
+      "听书与护眼模式"
+    ],
+    "suitable": "正版电子书读者",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "有道词典": {
     "category": "工具",
@@ -5970,28 +6189,40 @@
     "source": "ai-curated"
   },
   "腾讯文档": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "办公",
+    "summary": "腾讯文档是腾讯推出的在线协作文档平台，支持 Word/Excel/PPT 式文档多人实时协作，微信/QQ 可直接打开分享。",
+    "features": [
+      "多人实时协作",
+      "微信/QQ 直接打开",
+      "收集表与表格"
+    ],
+    "suitable": "办公协作用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "WPS Office": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "办公",
+    "summary": "WPS Office 是金山办公的移动办公套件，文档/表格/演示/PDF 全覆盖，与云文档同步，移动端办公首选之一。",
+    "features": [
+      "文档表格演示全覆盖",
+      "PDF 阅读与转换",
+      "云文档多端同步"
+    ],
+    "suitable": "移动办公用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "腾讯地图": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "出行小工具",
+    "summary": "腾讯地图是腾讯旗下导航应用，提供驾车步行导航、实时路况与街景查看，与微信生态小程序打通。",
+    "features": [
+      "驾车步行导航",
+      "实时路况",
+      "微信生态互通"
+    ],
+    "suitable": "日常导航用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "豆瓣": {
     "category": "资讯",
@@ -6006,20 +6237,28 @@
     "source": "ai-curated"
   },
   "虎牙直播": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "视频",
+    "summary": "虎牙直播是国内游戏直播平台，以电竞赛事与游戏主播见长，腾讯系资源丰富，画质与流畅度表现出色。",
+    "features": [
+      "电竞赛事直播",
+      "游戏主播生态",
+      "蓝光画质直播"
+    ],
+    "suitable": "游戏直播观众",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "斗鱼": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "视频",
+    "summary": "斗鱼是国内游戏直播平台，英雄联盟、王者荣耀等游戏赛事直播全面，主播生态与弹幕氛围活跃。",
+    "features": [
+      "游戏赛事直播",
+      "主播与弹幕互动",
+      "赛事与娱乐分区"
+    ],
+    "suitable": "游戏直播观众",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "飞书": {
     "category": "办公",
@@ -6035,13 +6274,13 @@
   },
   "携程": {
     "category": "出行小工具",
-    "summary": "携程是综合性旅行服务平台，提供机票、酒店、火车票与度假产品预订。",
+    "summary": "携程是综合性旅行服务平台，提供机票、酒店、火车票与度假产品预订，会员权益与行程管理完善。",
     "features": [
       "机票酒店预订",
       "行程管理",
       "会员权益"
     ],
-    "suitable": "适合差旅出行用户",
+    "suitable": "差旅出行用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
@@ -6058,22 +6297,26 @@
     "source": "ai-curated"
   },
   "好看视频": {
-    "category": "其他",
-    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
-    "features": [],
-    "suitable": "",
-    "aiGenerated": false,
-    "source": "uncollected"
+    "category": "视频",
+    "summary": "好看视频是百度旗下的短视频应用，聚合影视解说、生活与知识类短视频，推荐流以大众向内容为主。",
+    "features": [
+      "短视频推荐流",
+      "影视解说内容",
+      "百度账号互通"
+    ],
+    "suitable": "大众短视频用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   },
   "B站": {
     "category": "视频",
-    "summary": "哔哩哔哩（B站）是视频弹幕社区，涵盖番剧、动画、游戏、知识、生活等多元内容。",
+    "summary": "哔哩哔哩（B站）是视频弹幕社区，涵盖番剧动画、游戏知识、生活科技等全品类内容，弹幕互动与 UP 主生态是核心特色。",
     "features": [
-      "番剧、国创与纪录片",
-      "UP 主视频与弹幕互动",
-      "直播与会员内容"
+      "番剧动画正版版权",
+      "弹幕互动社区",
+      "高清画质与离线缓存"
     ],
-    "suitable": "二次元与多元视频爱好者",
+    "suitable": "年轻内容消费者与二次元用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
@@ -6097,21 +6340,22 @@
       "跑腿代购服务",
       "超级吃货卡红包"
     ],
-    "suitable": "适合点外卖的用户",
+    "suitable": "点外卖的用户",
     "aiGenerated": true,
     "source": "ai-curated"
   },
   "TrollRecorder": {
     "category": "工具",
-    "summary": "TrollRecorder（巨魔录音机），TrollStore 生态下的通话录音工具，无需越狱即可录制系统通话。",
+    "summary": "TrollRecorder（巨魔录音机）是基于 TrollStore 的系统级录音工具，无需越狱即可实现来电/去电自动通话录音，同时支持 FaceTime、微信及其他第三方 App 通话录音。事件驱动设计功耗极小，重启后依然常驻生效，录音仅保存在本地不上传云端。",
     "features": [
-      "通话录音",
-      "录音文件管理",
-      "支持 iOS15-17"
+      "来电去电自动录音",
+      "支持第三方 App 通话录音",
+      "本地保存不上传"
     ],
-    "suitable": "适合有通话录音需求的用户",
+    "suitable": "有通话录音需求的用户",
     "aiGenerated": true,
-    "source": "ai-curated"
+    "source": "ai-curated",
+    "osNote": "适用于 iOS 15.0 – 17.0，TrollStore 直装（不支持 iOS 14）"
   },
   "微信qy": {
     "category": "社交",

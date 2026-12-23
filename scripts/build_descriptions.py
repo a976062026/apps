@@ -19,6 +19,7 @@ from pathlib import Path
 
 from descriptions_ai import APPS
 from descriptions_web import WEB, MANUAL as WEB_MANUAL
+from descriptions_v2 import V2
 
 ROOT = Path(__file__).resolve().parent.parent
 ICONS_JSON = ROOT / "icons.json"
@@ -104,6 +105,7 @@ def main():
 
     apps_clean = {clean(k): v for k, v in APPS.items()}
     web_clean = {clean(k): v for k, v in WEB.items()}
+    v2_clean = {clean(k): v for k, v in V2.items()}
 
     # web 覆盖层中手工整理的 key（如微信多开变体「微信qy」）无同名 IPA 条目，也要生成
     for k in web_clean:
@@ -114,6 +116,7 @@ def main():
     curated = 0
     web_hits = 0
     uncollected = 0
+    v2_hits = 0
     with_min = 0
     with_sys = 0
 
@@ -121,11 +124,24 @@ def main():
         # 屏蔽词命中的资源（如虚拟定位）不生成/保留简介条目
         if any(path_blocked(p) for p in paths_by_key.get(key, [])):
             continue
+        v2_entry = v2_clean.get(clean(key))
         web_entry = web_clean.get(clean(key))
         entry = apps_clean.get(clean(key))
         os_note = None
         risk_note = None
-        if web_entry is not None:
+        if v2_entry is not None:
+            # V2 覆盖层优先：按「定义 + 具体特性 + 适用」模板重写的版本（来源仍标 ai-curated）
+            cat = v2_entry.get("category", "其他")
+            summary = v2_entry.get("summary", "")
+            feats = v2_entry.get("features", [])
+            suitable = v2_entry.get("suitable", "")
+            os_note = v2_entry.get("osNote")
+            risk_note = v2_entry.get("riskNote")
+            source = "ai-curated"
+            curated_ok = True
+            curated += 1
+            v2_hits += 1
+        elif web_entry is not None:
             # web 覆盖层优先：公开文章人工核对内容（source=web-article）
             cat = web_entry.get("category", "其他")
             summary = web_entry.get("summary", "")
