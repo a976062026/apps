@@ -10698,5 +10698,425 @@
     "file": "374759cc.png",
     "name": "巨魔录音机",
     "source": "源6"
+  },
+  "/named/QQ音乐": {
+    "file": "a7c7e05f.png",
+    "name": "QQ音乐",
+    "source": "appstore",
+    "track": "QQ音乐 - 听我想听",
+    "artist": "Tencent Technology (Shenzhen) Company Limited"
+  },
+  "/named/网易云音乐": {
+    "file": "83b23472.png",
+    "name": "网易云音乐",
+    "source": "appstore",
+    "track": "网易云音乐-数亿音乐畅听",
+    "artist": "杭州网易云音乐科技有限公司"
+  },
+  "/named/酷狗音乐": {
+    "file": "c18a2ef7.png",
+    "name": "酷狗音乐",
+    "source": "appstore",
+    "track": "酷狗音乐 - 就是歌多",
+    "artist": "Guangzhou KuGou Technology CO. , LTD"
+  },
+  "/named/酷我音乐": {
+    "file": "b83cd5d3.png",
+    "name": "酷我音乐",
+    "source": "appstore",
+    "track": "酷我音乐-好音质用酷我",
+    "artist": "Kuwo Tianjin Co., Ltd."
+  },
+  "/named/喜马拉雅": {
+    "file": "67b81e11.png",
+    "name": "喜马拉雅",
+    "source": "appstore",
+    "track": "喜马拉雅「听书社区」电台有声小说相声评书",
+    "artist": "Xi Da (Shanghai) Network Technology Co., Ltd."
+  },
+  "/named/百度输入法": {
+    "file": "dfc6465a.png",
+    "name": "百度输入法",
+    "source": "appstore",
+    "track": "百度输入法-语音手写拼音打字皮肤",
+    "artist": "Baidu (China) Co., Ltd"
+  },
+  "/named/搜狗输入法": {
+    "file": "50d0c0de.png",
+    "name": "搜狗输入法",
+    "source": "appstore",
+    "track": "搜狗输入法-语音变声斗图表情",
+    "artist": "Beijing Sogou Technology Development Co.,Ltd."
+  },
+  "/named/讯飞输入法": {
+    "file": "e314d644.png",
+    "name": "讯飞输入法",
+    "source": "appstore",
+    "track": "讯飞输入法-斗图表情包字体美化键盘",
+    "artist": "科大讯飞股份有限公司"
+  },
+  "/named/章鱼输入法": {
+    "file": "af0fb5c7.png",
+    "name": "章鱼输入法",
+    "source": "appstore",
+    "track": "章鱼输入法",
+    "artist": "北京智慧章鱼科技有限公司"
+  },
+  "/named/腾讯视频": {
+    "file": "24253fba.png",
+    "name": "腾讯视频",
+    "source": "appstore",
+    "track": "腾讯视频-《喜人奇妙夜3》独播",
+    "artist": "Tencent Technology (Shenzhen) Company Limited"
+  },
+  "/named/爱奇艺": {
+    "file": "66d54001.png",
+    "name": "爱奇艺",
+    "source": "appstore",
+    "track": "爱奇艺-《两京十五日》成毅领衔全网独播",
+    "artist": "iQiYi"
+  },
+  "/named/优酷": {
+    "file": "5b13779c.png",
+    "name": "优酷",
+    "source": "appstore",
+    "track": "优酷视频-《疾风劲草》全网独播",
+    "artist": "Youku.com Inc."
+  },
+  "/named/芒果TV": {
+    "file": "2444c997.png",
+    "name": "芒果TV",
+    "source": "appstore",
+    "track": "芒果TV",
+    "artist": "快乐阳光"
+  },
+  "/named/哔哩哔哩": {
+    "file": "2861078b.png",
+    "name": "哔哩哔哩",
+    "source": "appstore",
+    "track": "哔哩哔哩-弹幕番剧直播高清视频",
+    "artist": "bilibili"
+  },
+  "/named/抖音": {
+    "file": "5bbbac0c.png",
+    "name": "抖音",
+    "source": "appstore",
+    "track": "抖音",
+    "artist": "Beijing Douyin Technology Co., Ltd."
+  },
+  "/named/快手": {
+    "file": "5cfb2ed8.png",
+    "name": "快手",
+    "source": "appstore",
+    "track": "快手",
+    "artist": "Beijing Kwai Technology Co., Ltd."
+  },
+  "/named/拼多多": {
+    "file": "501366d6.png",
+    "name": "拼多多",
+    "source": "appstore",
+    "track": "拼多多 - 多多买菜，百亿补贴",
+    "artist": "上海寻梦信息技术有限公司"
+  },
+  "/named/京东": {
+    "file": "5b005353.png",
+    "name": "京东",
+    "source": "appstore",
+    "track": "京东-又好又便宜",
+    "artist": "Beijing Jingdong Century Trading Co., Ltd."
+  },
+  "/named/淘宝": {
+    "file": "5e36a92e.png",
+    "name": "淘宝",
+    "source": "appstore",
+    "track": "淘宝-双旦礼遇季！",
+    "artist": "浙江淘宝网络有限公司"
+  },
+  "/named/天猫": {
+    "file": "5b7dcfbd.png",
+    "name": "天猫",
+    "source": "appstore",
+    "track": "天猫 - 大牌折上折，下单返2%",
+    "artist": "浙江天猫网络有限公司"
+  },
+  "/named/闲鱼": {
+    "file": "619e2411.png",
+    "name": "闲鱼",
+    "source": "appstore",
+    "track": "闲鱼 - 上闲鱼，赚一笔 !",
+    "artist": "浙江阿里巴巴闲鱼网络科技有限公司"
+  },
+  "/named/转转": {
+    "file": "61fe0c01.png",
+    "name": "转转",
+    "source": "appstore",
+    "track": "转转-二手官方验",
+    "artist": "Zhuanzhuan Co.,Ltd."
+  },
+  "/named/得物": {
+    "file": "5ce403ca.png",
+    "name": "得物",
+    "source": "appstore",
+    "track": "得物 - 得到美好事物",
+    "artist": "Shanghai Dewu Information Group Co., Ltd."
+  },
+  "/named/唯品会": {
+    "file": "b20d9bae.png",
+    "name": "唯品会",
+    "source": "appstore",
+    "track": "唯品会",
+    "artist": "Guangzhou Vipshop E-Commerce Co.,Ltd."
+  },
+  "/named/苏宁易购": {
+    "file": "85a28e6d.png",
+    "name": "苏宁易购",
+    "source": "appstore",
+    "track": "苏宁易购",
+    "artist": "Suning Commerce Group Co.,Ltd."
+  },
+  "/named/美团": {
+    "file": "60499856.png",
+    "name": "美团",
+    "source": "appstore",
+    "track": "美团-问美团，都安排",
+    "artist": "美团"
+  },
+  "/named/大众点评": {
+    "file": "862ae3b7.png",
+    "name": "大众点评",
+    "source": "appstore",
+    "track": "大众点评 - 吃喝玩乐指南",
+    "artist": "Hanhai Information Technology (Shanghai) Co.Ltd"
+  },
+  "/named/百度网盘": {
+    "file": "03806dcf.png",
+    "name": "百度网盘",
+    "source": "appstore",
+    "track": "百度网盘",
+    "artist": "Beijing Duyou Science and Technology Co.,Ltd."
+  },
+  "/named/阿里云盘": {
+    "file": "acd36d88.png",
+    "name": "阿里云盘",
+    "source": "appstore",
+    "track": "阿里云盘",
+    "artist": "Hangzhou DuanquNetwork Media Technology Co., Ltd."
+  },
+  "/named/迅雷": {
+    "file": "62088038.png",
+    "name": "迅雷",
+    "source": "appstore",
+    "track": "迅雷-高速传输,网盘,4K原画",
+    "artist": "深圳市迅雷网络技术有限公司"
+  },
+  "/named/夸克": {
+    "file": "5b8498d3.png",
+    "name": "夸克",
+    "source": "appstore",
+    "track": "夸克-AI旗舰应用",
+    "artist": "广州市动悦信息技术有限公司"
+  },
+  "/named/UC浏览器": {
+    "file": "9267aadc.png",
+    "name": "UC浏览器",
+    "source": "appstore",
+    "track": "UC浏览器-随心搜·畅快看",
+    "artist": "UCWeb Mobile Private Limited"
+  },
+  "/named/番茄小说": {
+    "file": "a1d2656e.png",
+    "name": "番茄小说",
+    "source": "appstore",
+    "track": "番茄小说 - 热门漫剧全本小说电子书阅读器",
+    "artist": "Beijing Zhending Technology Co., Ltd."
+  },
+  "/named/七猫小说": {
+    "file": "29a041e1.png",
+    "name": "七猫小说",
+    "source": "appstore",
+    "track": "七猫小说-看小说电子书的阅读神器",
+    "artist": "Shanghai Seven-Cat Culture Media Co.,Ltd."
+  },
+  "/named/微信读书": {
+    "file": "a038cfaf.png",
+    "name": "微信读书",
+    "source": "appstore",
+    "track": "微信读书",
+    "artist": "Tencent Technology (Shenzhen) Company Limited"
+  },
+  "/named/起点读书": {
+    "file": "03939b12.png",
+    "name": "起点读书",
+    "source": "appstore",
+    "track": "起点读书-看小说听书的阅读神器",
+    "artist": "起点中文网"
+  },
+  "/named/QQ阅读": {
+    "file": "a75060bf.png",
+    "name": "QQ阅读",
+    "source": "appstore",
+    "track": "QQ阅读",
+    "artist": "Tencent Mobile Games"
+  },
+  "/named/有道词典": {
+    "file": "6b0e81db.png",
+    "name": "有道词典",
+    "source": "appstore",
+    "track": "网易有道词典-专业查词翻译学习助手",
+    "artist": "Beijing NetEase Youdao Computer System Co.,Ltd"
+  },
+  "/named/百度翻译": {
+    "file": "03afba8d.png",
+    "name": "百度翻译",
+    "source": "appstore",
+    "track": "百度翻译-AI英语学习词典与翻译官",
+    "artist": "Beijing Baidu Netcom Science & Technology Co.,Ltd"
+  },
+  "/named/有道云笔记": {
+    "file": "4beff00d.png",
+    "name": "有道云笔记",
+    "source": "appstore",
+    "track": "有道云笔记-笔记扫描效率办公",
+    "artist": "杭州网易竹邮科技有限公司"
+  },
+  "/named/腾讯文档": {
+    "file": "1fcc67fa.png",
+    "name": "腾讯文档",
+    "source": "appstore",
+    "track": "腾讯文档",
+    "artist": "Tencent Technology (Shenzhen) Company Limited"
+  },
+  "/named/WPS Office": {
+    "file": "2ce35c03.png",
+    "name": "WPS Office",
+    "source": "appstore",
+    "track": "WPS Office - 智能AI办公助手",
+    "artist": "金山办公软件"
+  },
+  "/named/高德地图": {
+    "file": "65b37998.png",
+    "name": "高德地图",
+    "source": "appstore",
+    "track": "高德地图-高德打车,导航公交地铁出行",
+    "artist": "AutoNavi Information Technology Co. Ltd."
+  },
+  "/named/百度地图": {
+    "file": "fe53c515.png",
+    "name": "百度地图",
+    "source": "appstore",
+    "track": "百度地图-想出门，先问百度地图",
+    "artist": "Beijing Baidu Netcom Science & Technology Co.,Ltd"
+  },
+  "/named/腾讯地图": {
+    "file": "1e7ebb38.png",
+    "name": "腾讯地图",
+    "source": "appstore",
+    "track": "腾讯地图-AI路线规划,导航公交打车地铁出行",
+    "artist": "Tencent Mobile Games"
+  },
+  "/named/微博": {
+    "file": "5cee713e.png",
+    "name": "微博",
+    "source": "appstore",
+    "track": "微博",
+    "artist": "SINA Corporation"
+  },
+  "/named/知乎": {
+    "file": "5e9f340d.png",
+    "name": "知乎",
+    "source": "appstore",
+    "track": "知乎",
+    "artist": "Beijing Zhizhetianxia Technology Co., Ltd."
+  },
+  "/named/小红书": {
+    "file": "778561c5.png",
+    "name": "小红书",
+    "source": "appstore",
+    "track": "小红书 - 你的生活兴趣社区",
+    "artist": "Xingin"
+  },
+  "/named/豆瓣": {
+    "file": "6143a2fb.png",
+    "name": "豆瓣",
+    "source": "appstore",
+    "track": "豆瓣",
+    "artist": "Beijing Douwang Technology Company Limited"
+  },
+  "/named/虎牙直播": {
+    "file": "d25be77c.png",
+    "name": "虎牙直播",
+    "source": "appstore",
+    "track": "虎牙直播-游戏互动直播平台",
+    "artist": "广州虎牙信息科技有限公司"
+  },
+  "/named/斗鱼": {
+    "file": "5c653cae.png",
+    "name": "斗鱼",
+    "source": "appstore",
+    "track": "斗鱼-超高清游戏直播视频娱乐平台",
+    "artist": "Wuhan Ouyue Online TV Co.,Ltd."
+  },
+  "/named/钉钉": {
+    "file": "61450761.png",
+    "name": "钉钉",
+    "source": "appstore",
+    "track": "钉钉",
+    "artist": "DingTalk Technology Co., Ltd."
+  },
+  "/named/飞书": {
+    "file": "623e14ce.png",
+    "name": "飞书",
+    "source": "appstore",
+    "track": "飞书 - 字节跳动旗下 AI 工作平台",
+    "artist": "Beijing Feishu Technology Co., Ltd."
+  },
+  "/named/携程": {
+    "file": "5c208fdb.png",
+    "name": "携程",
+    "source": "appstore",
+    "track": "携程旅行-订酒店机票火车票",
+    "artist": "Shanghai Ctrip Commerce Co.,Ltd"
+  },
+  "/named/Keep": {
+    "file": "ed2bb746.png",
+    "name": "Keep",
+    "source": "appstore",
+    "track": "Keep - AI 运动教练",
+    "artist": "Keep"
+  },
+  "/named/好看视频": {
+    "file": "62e34acb.png",
+    "name": "好看视频",
+    "source": "appstore",
+    "track": "好看视频",
+    "artist": "Beijing Baidu Netcom Science & Technology Co.,Ltd"
+  },
+  "/named/B站": {
+    "file": "2861078b.png",
+    "name": "B站",
+    "source": "appstore",
+    "track": "哔哩哔哩",
+    "artist": "bilibili"
+  },
+  "/named/12306": {
+    "file": "0c7af12e.png",
+    "name": "12306",
+    "source": "appstore",
+    "track": "铁路12306",
+    "artist": "中国铁道科学研究院"
+  },
+  "/named/饿了么": {
+    "file": "37ea0805.png",
+    "name": "饿了么",
+    "source": "appstore",
+    "track": "淘宝闪购-饿了么官方",
+    "artist": "Shanghai Rajax"
+  },
+  "/named/TrollRecorder": {
+    "file": "8241627f.png",
+    "name": "TrollRecorder",
+    "source": "appstore",
+    "track": "TrollRecorder",
+    "artist": "TrollRecorder"
   }
 }

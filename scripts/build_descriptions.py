@@ -78,14 +78,8 @@ def main():
         nk = norm(clean(v.get("name", "")))
         paths_by_key.setdefault(nk, []).append(k)
 
-    for nk in paths_by_key:
-        if nk not in keys and not any(path_blocked(p) for p in paths_by_key[nk]):
-            keys.append(nk)
-
-    apps_clean = {clean(k): v for k, v in APPS.items()}
-    web_clean = {clean(k): v for k, v in WEB.items()}
-
     # 屏蔽词（与 apps.json blocked_keywords 一致）：命中的资源不生成简介条目
+    # 注意：path_blocked 供下方 genexpr 闭包引用，必须先于循环定义
     blocked_kws = []
     apps_cfg = ROOT / "apps.json"
     if apps_cfg.exists():
@@ -96,6 +90,20 @@ def main():
 
     def path_blocked(p):
         return any(kw and kw in p for kw in blocked_kws)
+
+    for nk in paths_by_key:
+        if nk not in keys and not any(path_blocked(p) for p in paths_by_key[nk]):
+            keys.append(nk)
+
+    # 命名条目（/named/ 官方图标挂载的常见应用名）也生成简介 key
+    for k, v in icons.items():
+        if k.startswith("/named/"):
+            nk = norm(clean(v.get("name", "")))
+            if nk and nk not in keys:
+                keys.append(nk)
+
+    apps_clean = {clean(k): v for k, v in APPS.items()}
+    web_clean = {clean(k): v for k, v in WEB.items()}
 
     result = {}
     curated = 0

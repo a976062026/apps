@@ -461,20 +461,6 @@
     "minOS": "15.0",
     "minOSSource": "ipa"
   },
-  "Debs": {
-    "category": "越狱",
-    "summary": "deb 插件包集合/管理工具，用于安装与管理越狱插件包。",
-    "features": [
-      "deb 包安装",
-      "插件管理",
-      "越狱环境"
-    ],
-    "suitable": "越狱用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "15.0",
-    "minOSSource": "ipa"
-  },
   "王者视距": {
     "category": "游戏",
     "summary": "王者荣耀视野/视距修改类辅助工具，属于第三方修改，存在账号与安全风险。",
@@ -3513,20 +3499,6 @@
     "minOS": "10.0",
     "minOSSource": "ipa"
   },
-  "DebManager": {
-    "category": "越狱",
-    "summary": "DebManager 用于管理/安装 deb 插件包（需越狱环境）。",
-    "features": [
-      "deb 包管理",
-      "插件安装",
-      "越狱环境"
-    ],
-    "suitable": "越狱用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "15.0",
-    "minOSSource": "ipa"
-  },
   "CopyLog": {
     "category": "工具",
     "summary": "CopyLog 是剪贴板历史工具，可记录并快速调用复制过的文本。",
@@ -4099,20 +4071,6 @@
     "aiGenerated": true,
     "source": "ai-curated",
     "minOS": "16.0",
-    "minOSSource": "ipa"
-  },
-  "Serotonin": {
-    "category": "越狱",
-    "summary": "Serotonin 是 iOS 16/17 半越狱/插件注入工具，可在受支持版本上使用 tweak。",
-    "features": [
-      "半越狱/插件注入",
-      "TrollStore 配合",
-      "支持特定版本"
-    ],
-    "suitable": "越狱插件用户",
-    "aiGenerated": true,
-    "source": "ai-curated",
-    "minOS": "15.5",
     "minOSSource": "ipa"
   },
   "org.resonance.store": {
@@ -5173,5 +5131,986 @@
     "source": "ai-curated",
     "minOS": "14.0",
     "minOSSource": "ipa"
+  },
+  "3uFPSync": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "小熊播放器": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "com.tencent.mqq": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "Nagram": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "电视直播TV": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "uz影视": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "京东": {
+    "category": "购物",
+    "summary": "京东是国内主流自营电商平台，主打正品行货与高效物流配送。",
+    "features": [
+      "自营正品保障",
+      "京东物流次日达",
+      "家电数码优势品类"
+    ],
+    "suitable": "适合重视正品与物流速度的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "京东3": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "绿鸡ios": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected",
+    "system": "iOS 16.2–16.5"
+  },
+  "WDBFontOverwrite": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "XMusic": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "直板也要玻璃": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "twoyi两仪": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "WQ": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "AppStoreTools": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "Andromeda": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "ExtractApp提取App": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "QPE助手": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "IPCCReplacer": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "MuffinStore": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "Surge": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "TrollCleanTool": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "TrollWatcher": {
+    "category": "系统",
+    "summary": "TrollWatcher 是巨魔环境下的后台监控/守护工具。",
+    "features": [
+      "后台守护",
+      "状态监控",
+      "TrollStore 环境"
+    ],
+    "suitable": "巨魔用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "UI速度AnimationSpeed": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "WiFi开关": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "UiHaruX初春": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "巨魔Roothide": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "自动亮度开关": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "电话助手CallAssist": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected",
+    "system": "iOS 14–15"
+  },
+  "通话录音": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "蜂窝网络数据CellularInfo": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected",
+    "system": "iOS 15.0–27"
+  },
+  "巨魔安装器9": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "QuantumultX": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "巨魔注入器": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "AudioRecorder通话录音": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected",
+    "system": "iOS 14–17.0"
+  },
+  "HBB专用自签名注入工具v": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "com.tencent.xin": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "GlassForSlabs": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "placard": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "微信纯净多开版": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "巨魔分屏2038年到期": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "com.developlab.batteryinfo": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "巨魔砸壳TrollDecrypt": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "cyanide": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "Delta1": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "QQ多开": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "抖音官替": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "vxqy": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "智能驾考": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "58同城": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "58车商通": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "68": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "QQ浏览器": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "ntPlayer": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "ProCam": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "VSCO": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "VidHub砸壳": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "先安装输入": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "活字印刷术Letterpress": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "TRApp通话录音": {
+    "category": "工具",
+    "summary": "TRApp 通话录音（巨魔录音机）汉化版，TrollStore 生态下的通话录音工具。",
+    "features": [
+      "通话录音",
+      "中文界面",
+      "录音导出"
+    ],
+    "suitable": "适合有通话录音需求的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "TRApp": {
+    "category": "工具",
+    "summary": "TrollRecorder（巨魔录音机）主程序，TrollStore 生态下的通话录音工具，自动录制通话并管理录音文件。",
+    "features": [
+      "通话自动录音",
+      "录音回放与导出",
+      "TrollStore 安装"
+    ],
+    "suitable": "适合有通话录音需求的用户",
+    "aiGenerated": true,
+    "source": "ai-curated",
+    "system": "iOS 15–17.0"
+  },
+  "巨魔录音机": {
+    "category": "工具",
+    "summary": "TrollRecorder（巨魔录音机）是 TrollStore 生态下的通话录音工具，可在支持的 iOS 版本上自动录制通话并保存录音文件。",
+    "features": [
+      "通话自动录音",
+      "录音列表管理与回放",
+      "免越狱 TrollStore 安装"
+    ],
+    "suitable": "适合 iOS15-17 有通话录音需求的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "QQ音乐": {
+    "category": "音乐",
+    "summary": "QQ 音乐是腾讯的在线音乐平台，提供海量曲库、歌单与数字专辑。",
+    "features": [
+      "正版曲库",
+      "歌单与排行榜",
+      "MV 与直播"
+    ],
+    "suitable": "日常听歌用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "酷狗音乐": {
+    "category": "音乐",
+    "summary": "酷狗音乐是在线音乐播放应用，提供曲库、排行榜与 K 歌功能。",
+    "features": [
+      "在线听歌",
+      "音效与下载",
+      "K 歌与直播"
+    ],
+    "suitable": "音乐爱好者",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "喜马拉雅": {
+    "category": "音乐",
+    "summary": "喜马拉雅是国内主流音频平台，提供有声书、播客、相声评书与儿童内容。",
+    "features": [
+      "海量有声书与播客",
+      "通勤离线收听",
+      "倍速与定时关闭"
+    ],
+    "suitable": "适合听书听播客的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "百度输入法": {
+    "category": "输入法",
+    "summary": "百度输入法是百度推出的中文输入法，支持拼音、语音、手写与滑行输入，词库丰富。",
+    "features": [
+      "语音输入识别率高",
+      "海量皮肤与表情",
+      "AI 助聊与滑行输入"
+    ],
+    "suitable": "适合追求输入效率的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "章鱼输入法": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "腾讯视频": {
+    "category": "视频",
+    "summary": "腾讯视频是腾讯旗下的长视频平台，提供热播剧、电影、综艺、动漫等正版内容。",
+    "features": [
+      "热播剧集与独播综艺",
+      "蓝光画质与倍速播放",
+      "会员免广告"
+    ],
+    "suitable": "适合追剧观影用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "爱奇艺": {
+    "category": "视频",
+    "summary": "爱奇艺是国内主流长视频平台，拥有大量影视剧、综艺与动漫正版版权内容。",
+    "features": [
+      "独家剧集与综艺",
+      "4K 画质与杜比音效",
+      "离线缓存"
+    ],
+    "suitable": "适合影视爱好者",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "优酷": {
+    "category": "视频",
+    "summary": "优酷是阿里旗下长视频平台，提供剧集、综艺、电影与体育直播内容。",
+    "features": [
+      "剧集综艺正版片库",
+      "会员跳广告",
+      "多端投屏"
+    ],
+    "suitable": "适合日常追剧用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "芒果TV": {
+    "category": "视频",
+    "summary": "芒果TV 是湖南广电旗下视频平台，以自制综艺和青春剧集为特色。",
+    "features": [
+      "湖南卫视综艺同步",
+      "独家自制剧综",
+      "弹幕互动"
+    ],
+    "suitable": "适合综艺爱好者",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "拼多多": {
+    "category": "购物",
+    "summary": "拼多多是国内主流电商应用，以拼团低价和百亿补贴为特色，覆盖全品类商品。",
+    "features": [
+      "拼团购买更优惠",
+      "百亿补贴大牌好价",
+      "多多果园等互动玩法"
+    ],
+    "suitable": "适合追求性价比购物的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "天猫": {
+    "category": "购物",
+    "summary": "天猫是阿里巴巴旗下品牌电商平台，汇聚品牌官方旗舰店，正品与售后有保障。",
+    "features": [
+      "品牌官方旗舰店",
+      "正品保障与积分",
+      "大促活动集中"
+    ],
+    "suitable": "适合购买品牌正品的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "转转": {
+    "category": "购物",
+    "summary": "转转是二手交易平台，主打手机数码验机交易与闲置回收。",
+    "features": [
+      "官方验机二手手机",
+      "闲置回收估价",
+      "担保交易"
+    ],
+    "suitable": "适合买卖二手数码的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "得物": {
+    "category": "购物",
+    "summary": "得物是潮流商品交易平台，以先鉴别后发货的球鞋潮品交易为特色。",
+    "features": [
+      "先鉴别后发货",
+      "球鞋潮服交易",
+      "潮流社区"
+    ],
+    "suitable": "适合潮流商品买家",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "唯品会": {
+    "category": "购物",
+    "summary": "唯品会是品牌特卖电商平台，主打品牌折扣商品与正品保障。",
+    "features": [
+      "品牌特卖低价",
+      "正品保障",
+      "超级VIP免邮"
+    ],
+    "suitable": "适合品牌折扣购物用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "苏宁易购": {
+    "category": "购物",
+    "summary": "苏宁易购是综合零售电商平台，家电数码品类优势明显，支持门店自提。",
+    "features": [
+      "家电数码专场",
+      "以旧换新",
+      "本地仓次日达"
+    ],
+    "suitable": "适合购买家电的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "美团": {
+    "category": "生活",
+    "summary": "美团是本地生活服务平台，提供外卖、到店餐饮、酒店旅行与休闲娱乐服务。",
+    "features": [
+      "外卖点餐配送",
+      "到店优惠团购",
+      "酒店机票预订"
+    ],
+    "suitable": "适合本地生活消费用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "大众点评": {
+    "category": "生活",
+    "summary": "大众点评是本地生活点评平台，提供商户评价、优惠团购与榜单推荐。",
+    "features": [
+      "商户评分与网友点评",
+      "团购代金券",
+      "必吃榜/必玩榜"
+    ],
+    "suitable": "适合探店决策参考的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "阿里云盘": {
+    "category": "工具",
+    "summary": "阿里云盘是阿里推出的云存储服务，以不限速上传下载为特色。",
+    "features": [
+      "上传下载不限速",
+      "在线预览图片视频",
+      "文件分享"
+    ],
+    "suitable": "适合需要快速传输文件的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "夸克": {
+    "category": "工具",
+    "summary": "夸克是阿里推出的轻量浏览器，主打简洁界面、网盘资源播放与学习工具箱。",
+    "features": [
+      "无广告简洁浏览",
+      "网盘资源在线播放",
+      "扫描/学习工具箱"
+    ],
+    "suitable": "适合学生与轻浏览用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "UC浏览器": {
+    "category": "工具",
+    "summary": "UC浏览器是老牌移动浏览器，主打省流、小说阅读与视频播放体验。",
+    "features": [
+      "网页浏览省流",
+      "小说追更模式",
+      "视频悬浮播放"
+    ],
+    "suitable": "适合移动端浏览用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "七猫小说": {
+    "category": "阅读",
+    "summary": "七猫小说是免费网文阅读应用，提供大量免费正版小说与听书服务。",
+    "features": [
+      "免费正版小说",
+      "听书模式",
+      "书架云同步"
+    ],
+    "suitable": "适合网文阅读爱好者",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "微信读书": {
+    "category": "阅读",
+    "summary": "微信读书是腾讯旗下阅读应用，正版出版书籍与网文结合，支持社交化读书互动。",
+    "features": [
+      "正版书库与出版书",
+      "阅读时长换书币",
+      "好友共读排行"
+    ],
+    "suitable": "适合喜欢正版电子书的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "起点读书": {
+    "category": "阅读",
+    "summary": "起点读书是阅文集团旗下网文平台，汇集起点中文网的正版网络小说。",
+    "features": [
+      "起点正版网文",
+      "追更提醒",
+      "听书与漫画"
+    ],
+    "suitable": "适合追更网文的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "QQ阅读": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "有道词典": {
+    "category": "工具",
+    "summary": "有道词典是网易推出的翻译学习应用，支持中英日韩等多语种查词与整句翻译。",
+    "features": [
+      "多语种查词翻译",
+      "拍照翻译",
+      "单词本与背词"
+    ],
+    "suitable": "适合外语学习用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "百度翻译": {
+    "category": "工具",
+    "summary": "百度翻译支持多语种文本、拍照、语音翻译，日常跨语言沟通工具。",
+    "features": [
+      "多语种互译",
+      "拍照/语音翻译",
+      "离线翻译包"
+    ],
+    "suitable": "适合需要翻译的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "有道云笔记": {
+    "category": "办公",
+    "summary": "有道云笔记是网易推出的云笔记应用，支持多端同步、Markdown 与文档扫描。",
+    "features": [
+      "多端云同步",
+      "Markdown 编辑",
+      "文档扫描 OCR"
+    ],
+    "suitable": "适合笔记记录与资料整理用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "腾讯文档": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "WPS Office": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "腾讯地图": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "豆瓣": {
+    "category": "资讯",
+    "summary": "豆瓣是国内的书籍、电影、音乐评分社区，可查看评分评论并记录个人观影读书足迹。",
+    "features": [
+      "影视书籍评分参考",
+      "小组兴趣社区",
+      "个人标记记录"
+    ],
+    "suitable": "适合选片选书时参考评分的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "虎牙直播": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "斗鱼": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "飞书": {
+    "category": "办公",
+    "summary": "飞书是字节推出的办公协作平台，集即时消息、云文档、日历与视频会议于一体。",
+    "features": [
+      "多维表格与云文档",
+      "飞书会议",
+      "开放集成机器人"
+    ],
+    "suitable": "适合团队协作办公",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "携程": {
+    "category": "出行小工具",
+    "summary": "携程是综合性旅行服务平台，提供机票、酒店、火车票与度假产品预订。",
+    "features": [
+      "机票酒店预订",
+      "行程管理",
+      "会员权益"
+    ],
+    "suitable": "适合差旅出行用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "Keep": {
+    "category": "工具",
+    "summary": "Keep 是运动健身应用，提供跑步记录、健身课程与智能硬件联动。",
+    "features": [
+      "跑步骑行轨迹记录",
+      "跟练健身课程",
+      "体脂秤等硬件联动"
+    ],
+    "suitable": "适合居家健身与跑步爱好者",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "好看视频": {
+    "category": "其他",
+    "summary": "暂无该应用的简介信息，请以 App 内实际功能为准。",
+    "features": [],
+    "suitable": "",
+    "aiGenerated": false,
+    "source": "uncollected"
+  },
+  "B站": {
+    "category": "视频",
+    "summary": "哔哩哔哩（B站）是视频弹幕社区，涵盖番剧、动画、游戏、知识、生活等多元内容。",
+    "features": [
+      "番剧、国创与纪录片",
+      "UP 主视频与弹幕互动",
+      "直播与会员内容"
+    ],
+    "suitable": "二次元与多元视频爱好者",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "12306": {
+    "category": "出行小工具",
+    "summary": "铁路12306是中国铁路官方售票应用，支持火车票购买、退改签与候补下单。",
+    "features": [
+      "官方火车票购票",
+      "候补购票",
+      "电子客票进站"
+    ],
+    "suitable": "适合火车出行用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "饿了么": {
+    "category": "生活",
+    "summary": "饿了么是阿里旗下本地生活外卖平台（现与淘宝闪购整合），提供餐饮外卖、跑腿代购与超市便利配送。",
+    "features": [
+      "餐饮外卖送到家",
+      "跑腿代购服务",
+      "超级吃货卡红包"
+    ],
+    "suitable": "适合点外卖的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "TrollRecorder": {
+    "category": "工具",
+    "summary": "TrollRecorder（巨魔录音机），TrollStore 生态下的通话录音工具，无需越狱即可录制系统通话。",
+    "features": [
+      "通话录音",
+      "录音文件管理",
+      "支持 iOS15-17"
+    ],
+    "suitable": "适合有通话录音需求的用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   }
 }
