@@ -105,6 +105,11 @@ def main():
     apps_clean = {clean(k): v for k, v in APPS.items()}
     web_clean = {clean(k): v for k, v in WEB.items()}
 
+    # web 覆盖层中手工整理的 key（如微信多开变体「微信qy」）无同名 IPA 条目，也要生成
+    for k in web_clean:
+        if k not in keys:
+            keys.append(k)
+
     result = {}
     curated = 0
     web_hits = 0
@@ -119,6 +124,7 @@ def main():
         web_entry = web_clean.get(clean(key))
         entry = apps_clean.get(clean(key))
         os_note = None
+        risk_note = None
         if web_entry is not None:
             # web 覆盖层优先：公开文章人工核对内容（source=web-article）
             cat = web_entry.get("category", "其他")
@@ -126,6 +132,7 @@ def main():
             feats = web_entry.get("features", [])
             suitable = web_entry.get("suitable", "")
             os_note = web_entry.get("osNote")
+            risk_note = web_entry.get("riskNote")
             source = "manual" if clean(key) in WEB_MANUAL else "web-article"
             curated_ok = True
             web_hits += 1
@@ -169,6 +176,9 @@ def main():
         }
         if os_note:
             item["osNote"] = os_note
+        if risk_note:
+            # 红字风险提示（详情页以红色字体展示）
+            item["riskNote"] = risk_note
         if minvers:
             item["minOS"] = sorted(minvers, key=ver_tuple)[-1]
             item["minOSSource"] = "ipa"
