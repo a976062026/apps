@@ -845,3 +845,14 @@ V2 = {
             ["多账号同时在线", "消息独立推送", "无需切换登录"], "WhatsApp 多账号用户",
             riskNote="第三方多开与插件存在账号风控风险，风险自负。"),
 }
+
+# 别名 → 规范应用。别名 key 本身不写内容，build_descriptions.py 会把规范条目
+# （含 minOS/system 等提取字段）完整复制过去。用于版本号/后缀变体（如 IPCCReplacer308）。
+DESC_ALIASES = {
+    "IPCCReplacer308": "IPCCReplacer",
+    "IPCCReplacer_308": "IPCCReplacer",
+    "IPCCReplacer307": "IPCCReplacer",
+    "IPCCReplacer_307": "IPCCReplacer",
+    "IPCCReplacer308巨魔玩家": "IPCCReplacer",
+    "IPCCReplacer307巨魔玩家": "IPCCReplacer",
+}

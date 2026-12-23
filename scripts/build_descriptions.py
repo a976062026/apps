@@ -19,7 +19,7 @@ from pathlib import Path
 
 from descriptions_ai import APPS
 from descriptions_web import WEB, MANUAL as WEB_MANUAL
-from descriptions_v2 import V2
+from descriptions_v2 import V2, DESC_ALIASES
 
 ROOT = Path(__file__).resolve().parent.parent
 ICONS_JSON = ROOT / "icons.json"
@@ -111,6 +111,11 @@ def main():
     for k in web_clean:
         if k not in keys:
             keys.append(k)
+
+    # 别名 key（如 IPCCReplacer308 → IPCCReplacer）也要生成，最后复制规范条目内容
+    for alias in DESC_ALIASES:
+        if alias not in keys:
+            keys.append(alias)
 
     result = {}
     curated = 0
@@ -228,6 +233,14 @@ def main():
             item["system"] = " / ".join(pretty)
             with_sys += 1
         result[key] = item
+
+    # 别名 key：完整复制规范条目（含 minOS/system 等提取字段），保证别名与规范应用展示一致
+    for alias, canon in DESC_ALIASES.items():
+        if canon in result:
+            result[alias] = dict(result[canon])
+        elif alias in result:
+            # 规范条目被屏蔽词过滤等未生成时，别名也不应出现
+            del result[alias]
 
     OUT.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"生成 {len(result)} 条简介：web 文章 {web_hits}，AI 整理 {curated}，未收录 {uncollected}")

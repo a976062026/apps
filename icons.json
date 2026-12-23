@@ -11118,5 +11118,20 @@
     "source": "appstore",
     "track": "TrollRecorder",
     "artist": "TrollRecorder"
+  },
+  "/iOS神器/苹果/巨魔玩家/IPCCReplacer/IPCCReplacer308_巨魔玩家.tipa": {
+    "file": "c91a6755.png",
+    "name": "IPCCReplacer",
+    "source": "源2"
+  },
+  "/其他资源/01/iOS资源/巨魔专用/IPCCReplacer/IPCCReplacer_307.tipa": {
+    "file": "28be4e69.png",
+    "name": "IPCCReplacer",
+    "source": "源1"
+  },
+  "/iOS资源/巨魔专用/IPCCReplacer/IPCCReplacer_307.tipa": {
+    "file": "b2475a76.png",
+    "name": "IPCCReplacer",
+    "source": "源4"
   }
 }

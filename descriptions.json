@@ -6392,5 +6392,77 @@
     "aiGenerated": true,
     "source": "web-article",
     "riskNote": "微信多开与插件存在账号风控风险，风险自负。"
+  },
+  "IPCCReplacer308": {
+    "category": "工具",
+    "summary": "IPCC 运营商配置文件替换工具，用于更新/切换运营商配置，修复信号与 VoLTE 问题。",
+    "features": [
+      "IPCC 配置替换",
+      "运营商设置更新",
+      "信号修复"
+    ],
+    "suitable": "信号异常排查用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "IPCCReplacer_308": {
+    "category": "工具",
+    "summary": "IPCC 运营商配置文件替换工具，用于更新/切换运营商配置，修复信号与 VoLTE 问题。",
+    "features": [
+      "IPCC 配置替换",
+      "运营商设置更新",
+      "信号修复"
+    ],
+    "suitable": "信号异常排查用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "IPCCReplacer307": {
+    "category": "工具",
+    "summary": "IPCC 运营商配置文件替换工具，用于更新/切换运营商配置，修复信号与 VoLTE 问题。",
+    "features": [
+      "IPCC 配置替换",
+      "运营商设置更新",
+      "信号修复"
+    ],
+    "suitable": "信号异常排查用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "IPCCReplacer_307": {
+    "category": "工具",
+    "summary": "IPCC 运营商配置文件替换工具，用于更新/切换运营商配置，修复信号与 VoLTE 问题。",
+    "features": [
+      "IPCC 配置替换",
+      "运营商设置更新",
+      "信号修复"
+    ],
+    "suitable": "信号异常排查用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "IPCCReplacer308巨魔玩家": {
+    "category": "工具",
+    "summary": "IPCC 运营商配置文件替换工具，用于更新/切换运营商配置，修复信号与 VoLTE 问题。",
+    "features": [
+      "IPCC 配置替换",
+      "运营商设置更新",
+      "信号修复"
+    ],
+    "suitable": "信号异常排查用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
+  },
+  "IPCCReplacer307巨魔玩家": {
+    "category": "工具",
+    "summary": "IPCC 运营商配置文件替换工具，用于更新/切换运营商配置，修复信号与 VoLTE 问题。",
+    "features": [
+      "IPCC 配置替换",
+      "运营商设置更新",
+      "信号修复"
+    ],
+    "suitable": "信号异常排查用户",
+    "aiGenerated": true,
+    "source": "ai-curated"
   }
 }
